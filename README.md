@@ -24,7 +24,7 @@ The Machine Learning section is religiously built upon the [Introduction to Stat
 1) [[Prior and posterior distribution]]
 2) [[Normal distirbution]]
 3) [[Maximum Likelihood Estimation]]
-4) [[Convergence in probability]]
+4) [[Probability and statistics/Convergence in probability]]
 5) [[Homoschedasticity]]
 ###### Technical notes
 

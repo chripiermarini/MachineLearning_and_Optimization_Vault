@@ -33,7 +33,7 @@ $$
 3 important properties to remember for the MoM estimator. Let's assume that $\hat{\theta}$ is the MoM estimator. Under appropriate conditions on the model, we may state the following: 
 
 1) $\theta$ exists with probability tending to 1
-2) The estimate is consistent: $\hat{\theta}_n \rightarrow \theta$ ([[Convergence in probability]]) 
+2) The estimate is consistent: $\hat{\theta}_n \rightarrow \theta$ ([[Probability and statistics/Convergence in probability]]) 
 3) The estimate is asymptotically Normal:
 $$
 \sqrt{n}(\hat{\theta}_n - \theta) \xrightarrow{d} \mathcal{N}(0, \Sigma)

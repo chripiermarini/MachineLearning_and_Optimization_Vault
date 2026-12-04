@@ -5,4 +5,72 @@ There are two main paradigms:
 1) *On-policy* learning, learning about policy $\pi$ from experience sampled from policy itself;
 2) *Off-policy* learning from experience sampled from $\mu$ (in general, other agents).
 
-[Minute](https://www.youtube.com/watch?v=0g4j2k_Ggc4) 6:26
+As we saw in [[Dynamic programming]], we alternated policy evaluation and policy improvement to work in model-free scenarios.
+
+# Monte Carlo control
+
+The policy iteration is now performed using Monte-Carlo policy evaluation. There then two problems:
+
+1) As we are trying to be model-free, we cannot use the state-value function. Greedy policy improvement over $V(s)$ requires the model of MDP. The alternative is to use $Q(s,a)$. which is model-free, hence:
+$$
+\pi'(s) = \arg\max_a Q(S,a) 
+$$
+2) There is an exploration issue, for which we do not guarantee to explore all the states. That is because we are acting greedily, hence in a scenario of limited choices, a first correct choice pushes us to choose the same action again. The other actions are never explored then. 
+
+In order to avoid being stuck in the same point, we already saw the **$\epsilon$-Greedy Exploration**, for which all the $m$ actions are tried with non-zero probs, for which with probability $1-\epsilon$ we visit the greedy action, and with prob $\epsilon$ an action at random:
+$$
+\pi(a|s) = \epsilon/m + 1- \epsilon \text{ if best action } \epsilon/m \text{ otherwise.} 
+$$
+It can be proven that *we always improve the policy by using the epsilon-greedy exploration* (proof on book).
+
+So, for the Monte-Carlo exploration model, we would use *Monte-Carlo policy evaluation* as evaluation and *epsilon-greedy policy* as policy improvement. Of course, length of training is higher but at least asymptotically we explore each states.
+
+##### What guarantees to compute the optimal policy? 
+
+We need to make sure that policy is improved, but also we need to guarantee some exploration. For this, it exists a certain **GLIE** (Greedy in the Limit with Infinite Exploration) idea:
+
+1) All state-action pairs are explored infinitely many times, hence $\lim_{k \rightarrow \infty}N_k(s,a) = \infty$ .
+2) The policy converges on a greedy policy, hence $\lim_{k \rightarrow \infty} \pi_k(a|s) = \mathbb{1}(a = \arg \max Q_k(s, a'))$.
+
+*To do this, we can just impose a decaying $\epsilon$ over time.*
+
+In this scenario, the initial value of the *action-state value function* does not matter, but in the future we will see algorithms which are stochastic and hence the starting value actually matters.
+###### Theorem
+
+GLIE Monte-Carlo control converges to the optimal action-value.
+# Temporal Difference learning
+
+Lower variance, **online** and incomplete sequences, as we saw in [[Model free prediction]]. If we try TD learning instead of MC directly, we can improve our policy at every single step. 
+
+This algorithm is called **SARSA.**
+##### SARSA
+
+It stands for " State, Action to Reward to State ' , Action' ". 
+
+$$
+Q(S,A) \leftarrow Q(S,A) + \alpha(R + \gamma Q(S',A') - Q(S,A))
+$$
+For every single time-step, we update the value function by applying one state of SARSA, and then we move to the policy improvement. Pseudocode for SARSA in main book.
+
+Furthermore, it is proved that SARSA converges, given a sequence of stepsizes such that the sum of alphas is infinite but the sum of squared alphas is finite. 
+
+##### n-step SARSA
+
+Just like the previous version of Temporal Difference, we can also employ $n$-step SARSA, where we considered multiple forwarding steps to compute the value function at state $s_t$:
+
+$$
+\begin{aligned}
+&n = 1 \quad &q_t^{(2)} = R_{t+1} + \gamma Q(s_{t+1}) \\
+&n = 2 \quad &q_t^{(2)} = R_{t+1} + \gamma R_{t+2} + \gamma^{2}Q(s_{t+2})
+\end{aligned}
+$$
+
+This evolution is also called **SARSA($\lambda$)**.
+
+##### Forward-view SARSA
+
+$$
+Q(S,A) \leftarrow Q(S,A) + \alpha(q^{\lambda} - Q(S,A))
+$$
+
+where $q^{\lambda} = (1 - \lambda)\sum_{n=1}^{\infty}\lambda^{n-1}q^{(n)}$ 

@@ -1,7 +1,7 @@
 Tags:
 - #reinforcement-learning 
 
-Model-free prediction involves situations in which we cannot model the [[Finite Markov Decision processes]], and still want to solve the problem.
+Model-free prediction involves situations in which we cannot model the [[Finite Markov Decision processes]], and still want to solve the problem. In practice, the absence of MDP model means, in terms of the Bellman's equations, that we do not have access to the Reward function $R(s,a)$ and the state-probability function $P(s'|s,a)$. 
 
 The main two types of algorithms are the *Monte-Carlo learning* and the *Temporal-Difference Learning*.
 
@@ -20,12 +20,12 @@ Major caveat: it requires finite processes, all episodes must terminate.
 We use the *empirical mean* return for each possible state. Recall that the return is the proximal reward plus the sum of discounted rewards:
 
 $$
-G_t = R_t + \gamma R_{t+1} + \gamma^{2} R_{t+2} + \dots + \gamma^{n} R_{t+n}
+G_t = R_{t+1} + \gamma R_{t+2} + \gamma^{2} R_{t+3} + \dots + \gamma^{n} R_{t+n+1}
 $$
 
 ##### First-visit Monte-Carlo Policy evaluation
 
-We average the expected return computed the first time we visit each state. By employing the law of large numbers, we expect the sample average to converge to the actual average:
+We average the sampled returns computed the first time we visit each state. By employing the law of large numbers, we expect the sample average to converge to the actual average:
 
 $$
 V(s) \rightarrow v_{\pi}(s) \text{ as } N(s)\rightarrow \infty
@@ -44,7 +44,7 @@ Very important here is [[Incremental computation of rewards]].
 Apart from the above formula explaining how incremental updates can be computes, for non-stationary problem we can also use a *running mean*, i.e. forget about old episodes:
 
 $$
-V(s_t) \leftarrow V(s_t) - \alpha(G_t - V(s_t))
+V(s_t) \leftarrow V(s_t) + \alpha(G_t - V(s_t))
 $$
 # Temporal Difference (TD) methods
 
@@ -57,6 +57,8 @@ V(s_t) \leftarrow V(s_t) + \alpha(R_{t+1} + \gamma V(s_{t+1}) - V(s_t)))
 $$
 
 The TD target is actually $R_{t+1} + \gamma V(s_{t+1})$. Essentially, we adjust *online* the actual expected reward, and hence, we adjust the value function at a specific state. 
+
+In the terminal state, $V(\text{terminal}) = 0$.
 
 # Difference between TD and MC
 
@@ -74,3 +76,9 @@ $$
 while the TD method converges to the solution with max likelihood Markov model.
 
 TD exploits Markov property, while MC does not. TD is then more efficient in Markov environments, while MC is more effective in non-effective Markov environments. 
+
+##### Important questions
+
+1) **Why are we using V in the prediction and Q in the control?**:
+   The reason is simple: if we used the V function, *we would need the reward and the state transition probabilities to allow the agent to understand which action is the best*. This is not possible, as we don't have the MDP in model free. Hence, to optimize, we need to to use the Q function, which provides an estimate of the expected return for each action taken at each step. 
+   That said, the V function is enough to perform prediction, instead of control: the V function is more efficient (only $|S|$ values to estimate instead of $|S| \times |A|$), and provides the exact requested information. Q could be fitting as well, but it is not required.

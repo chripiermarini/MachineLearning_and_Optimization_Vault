@@ -1,11 +1,23 @@
-Tags: 
-- #probability-and-statistics 
-- #convergence
-
-Convergence in probability is one of the most important and useful concepts to understand if, by collecting an increasing amount of samples from a population, the estimate of the parameter of a specific model becomes 'reliable' and moves more towards the true value of the parameter.
-
-For the specific case of the *convergence in probability*, the mathematical condition that holds is the following:
+Convergence in probability is especially important for the **Weak Law of Large Numbers**. By definition, $X_n \to X$ in probability if, for every $\varepsilon > 0$,
 
 $$
-\lim_{n\rightarrow \infty}P( |\hat{\theta}_n - \theta| > \epsilon) = 0
+\lim_{n \to \infty} \mathbb{P}\left(|X_n - X| > \varepsilon\right) = 0
 $$
+That is, for large $n$ it is unlikely that $X_n$ lies outside the $\varepsilon$-neighbourhood of $X$ **at that particular step**. This does not prevent a trajectory from leaving the neighbourhood again later, possibly infinitely often.
+###### Example
+
+Let $X_n \in \{0,1\}$ be **independent**, with $\mathbb{P}(X_n = 1) = 1/n$. For every $0 < \varepsilon < 1$,
+$$
+\mathbb{P}\left(|X_n - 0| > \varepsilon\right) = \frac{1}{n} \longrightarrow 0
+$$
+so $X_n \to 0$ in probability. However,
+
+$$
+\sum_{n=1}^{\infty} \mathbb{P}(X_n = 1) = \sum_{n=1}^{\infty} \frac{1}{n} = \infty
+$$
+Since the events are independent, the second Borel–Cantelli lemma implies that, with probability one, infinitely many of the events $\{X_n = 1\}$ occur. Therefore $X_n$ does **not** converge to $0$ almost surely.
+
+Related:
+
+- [[Law of large numbers]]
+- [[Almost sure convergence]]

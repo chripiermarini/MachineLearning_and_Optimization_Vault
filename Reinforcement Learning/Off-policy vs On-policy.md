@@ -1,7 +1,8 @@
 Tags:
 - #reinforcement-learning 
 -  [[Model-free control]]
-- [[Model free prediction]]
+-  [[Model free prediction]]
+
 To explain the difference between on-policy and off-policy learning, we need two concepts:
 
 1. The **behaviour policy** $\mu$: the policy the agent follows to act and gather data.

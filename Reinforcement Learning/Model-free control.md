@@ -1,3 +1,8 @@
+Tags:
+- #reinforcement-learning 
+- #reinforcement-learning-model 
+- #model-free
+
 We studied in [[Model free prediction]] the techniques that allow us to understand value functions in future state in model-free scenarios. The idea now is to understand how to compute the optimal policy (behaviour) in this scenario.
 
 There are two main paradigms:

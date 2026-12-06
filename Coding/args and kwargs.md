@@ -18,7 +18,6 @@ Tags:
 2) `**kwargs` gathers the extra positional arguments with names and puts them into a **dictionary**:
 
 ```Python
-
 def crea_diz(**roba):
 	print(roba)
 	

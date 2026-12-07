@@ -60,6 +60,11 @@ The TD target is actually $R_{t+1} + \gamma V(s_{t+1})$. Essentially, we adjust 
 
 In the terminal state, $V(\text{terminal}) = 0$.
 
+##### The value of $\alpha$ 
+
+$\alpha$ is an important parameter for the variation of the value function at each step. Specifically, the parameter controls the speed at which the value function at each step variates over time. 
+
+The higher the $\alpha$, the faster the value function converges towards the target policy. Still, speed gets paid in noise sensitivity. Specifically, the last sample never stabilizes itself. The higher the randomness of the environment, the higher the probability that the value function would jump from one value to another.
 # Difference between TD and MC
 
 TD can learn *without* the final outcome and it can learn *before* knowing the final outcome. Still, there is a *bias-variance* tradeoff, where specifically the return $G_t$ is *unbiased* estimate of $v_{\pi}(s_t)$.

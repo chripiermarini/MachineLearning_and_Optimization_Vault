@@ -34,7 +34,6 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 2. [[Technical notes from unsupervised learning exercises]]
 3. [[Technical notes from simulation exercises]]
 4. [[Agentic coding]]
-5. 
 
 ----
 #### List of resources

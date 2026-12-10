@@ -50,15 +50,14 @@ Lower variance, **online** and incomplete sequences, as we saw in [[Model free p
 This algorithm is called **SARSA.**
 ##### SARSA
 
-It stands for " State, Action to Reward to State ' , Action' ". 
+The name comes from the fact that we use/are using all the elements around a reward at time $t+1$, meaning state, action, reward, next state, next action. We do that as we actually use an estimate of the action-value function at the current state and at the successor state:  
 
 $$
 Q(S,A) \leftarrow Q(S,A) + \alpha(R + \gamma Q(S',A') - Q(S,A))
 $$
 For every single time-step, we update the value function by applying one state of SARSA, and then we move to the policy improvement. Pseudocode for SARSA in main book.
 
-Furthermore, it is proved that SARSA converges, given a sequence of stepsizes such that the sum of alphas is infinite but the sum of squared alphas is finite. 
-
+Furthermore, it is proved that SARSA converges, given a sequence of stepsizes such that the sum of alphas is infinite but the sum of squared alphas is finite. Still, convergence properties are clearly to the policy employed.
 ##### n-step SARSA
 
 Just like the previous version of Temporal Difference, we can also employ $n$-step SARSA, where we considered multiple forwarding steps to compute the value function at state $s_t$:
@@ -79,3 +78,15 @@ Q(S,A) \leftarrow Q(S,A) + \alpha(q^{\lambda} - Q(S,A))
 $$
 
 where $q^{\lambda} = (1 - \lambda)\sum_{n=1}^{\infty}\lambda^{n-1}q^{(n)}$ 
+
+##### Q-learning
+
+Q-learning is on of the most used algorithms to perform off-policy TD control, and it is a slight modification from SARSA algorithm. Recall that the SARSA algorithm updates the value function at a specific state and action pair with a scaled sum of the reward taken plus the difference between the value function at next state and next action, minus the current state-action value function.
+
+The Q-learning algorithm modifies this choice: specifically, it does not use $Q(S',A')$, but rather $\max_a Q(S',a)$. Hence, the $Q(s,a)$ update becomes the following:
+
+$$
+Q(S,A) \leftarrow Q(S,A) + \alpha \left[R + \gamma\max_{a}Q(S',a) - Q(S,A)\right]
+$$
+ 
+This simple modification directly approximates $q_*$ the optimal action-value function and dramatically simplifies the analysis of the algorithm and enables convergence proofs

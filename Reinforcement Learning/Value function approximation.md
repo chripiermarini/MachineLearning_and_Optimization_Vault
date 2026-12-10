@@ -65,4 +65,37 @@ We might want to represent the feature space using *table lookup features*, whic
 $$
 x(S) = \left(\mathbb{1}(S = s_1) \dots \mathbb{1}(S = s_n) \right)^T
 $$
-Minuto 31:04
+
+# Incremental prediction algorithms
+
+We now have all the ingredients to compute the apply incremental online methods. In practice, we substitute a *target* for $v_{\pi}(s)$. 
+
+The formal form of the update of the value-function approximator function is the following:
+
+$$
+\Delta w = \alpha(v_\pi(S) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+$$
+As we don't have the actual value, the model-free methods we have studied in [[Model-free control]] are adapted in the following way:
+
+- In Monte Carlo control, we use the overall return at time $t$ (based on the successive rewards and state) to compute the parameter update:
+$$
+\Delta w = \alpha(G_t - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+$$
+Even when using non-linear value function approximation, Monte Carlo evaluation converges to a local optimum. The specific is that $G_t$ is an unbiased estimate of the true $v_\pi$. 
+
+- In TD control, we have use at each step the reward at that step plus the value of the value function at the successive step (i.e. the TD target is $R_t + \gamma \hat{v}(S_{t+1}, \textbf{w})$ ). Hence, we have the following:
+$$
+\Delta w = \alpha(R_t + \gamma \hat{v}(S_{t+1}, \textbf{w}) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+$$
+- In TD(lambda) control, we will use the $\lambda$-return.
+$$
+\Delta w = \alpha(R_t + \gamma \hat{v}(S_{t+1}, \textbf{w}) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+$$
+
+We can always see that there is some kind of relationship between this and supervised learning, as we can match the single state and the return (biased or unbiased).
+
+# Control with value function approximation
+
+We then can modify the policy iteration (divided in policy evaluation and policy improvement), and employ the *approximate* policy evaluation $\hat{q}( \cdot, \cdot, \textbf{w}) \approx q_{\pi}$.   
+
+Minuto 53:37

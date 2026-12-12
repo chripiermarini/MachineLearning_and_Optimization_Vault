@@ -1,4 +1,3 @@
-
 Bootstrap is a powerful tool used to quantify the uncertainty associated with a given estimator or statistical learning method, without requiring any distributional assumption on the underlying data.
 
 The idea is to generate $B$ bootstrap datasets by sampling **with replacement** from the original training dataset, each of the same size $n$ as the original.  For each bootstrap dataset, we recompute the estimate of the parameter of  interest, obtaining $\hat\alpha^{*1}, \hat\alpha^{*2}, \dots, \hat\alpha^{*B}$.

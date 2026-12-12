@@ -98,4 +98,44 @@ We can always see that there is some kind of relationship between this and super
 
 We then can modify the policy iteration (divided in policy evaluation and policy improvement), and employ the *approximate* policy evaluation $\hat{q}( \cdot, \cdot, \textbf{w}) \approx q_{\pi}$.   
 
-Minuto 53:37
+So the main step is to move from the single value function $v(s,\pi)$ to the action-value function approximation $\hat{q}$. 
+
+The update of the parameter $\textbf{w}$ is similar to the one with the simple state-value function, substituting what we did with the action-value function.
+
+$$
+\Delta w = \alpha(q_\pi(S, A) - \hat{q}(S,A,  \textbf{w})) \nabla_w \hat{q}(S, A, \textbf{w})
+$$
+Like prediction, we must substitute a *target* for $q_\pi(S,A)$, and we can apply the same function as above for MC, TD and TD($\lambda$).
+
+On a practical note: **bootstrapping** generally works for this kind of problem. Usually, Monte Carlo suffers from the fact that the variance of the rewards usually kills the estimation. TD works fine, but in general TD(0) might be too biased. Usually, TD($\lambda$) works better, but the lambda parameter must be selected optimally.
+
+![[Screenshot 2026-12-12 alle 09.51.08.png]]
+
+
+Really useful is **Gradient Q-learning**.
+
+# Batch Reinforcement Learning
+
+So far, value function approximators are updated using simple gradient descent. It is simple and appealing, but not sample efficient, as it just uses one sample of 'experience' and then the data point is thrown away. 
+
+We might want to employ also batches of data, and basically compute the optimal value function approximation using *experience* consisting of $<state, value>$ pairs:
+
+$$
+D = {<v_1^\pi, s_1>, \dots,}
+$$
+
+And basically we compute the optimal policy using **Least Squares**. We basically generate the dataset using experience, and then computing the Least Squares solution using the state, value pairs (maybe after modifying the order, as the data is not inherently i.i.d.). 
+
+Check **DQN (Deep Q-Network)**.
+#### Linear Least Squares Prediction
+
+Maybe we want to use a linear function approximation, in a batch settings. In that case, we know that, at the minimum of $LS(w)$, the expected update must be zero, i.e. $\mathbb{E}_D[\Delta \textbf{w}] = 0$. After some simple calculation, knowing that the value function approx. is linear, we have 
+
+$$
+\textbf{w} = \left( x(s)^Tx(s)\right)^{-1}x(s)v^\pi.
+$$
+(Formula must be corrected, but basically the sense is that we have closed form solutions for the LS problem, when applied in batch settings).
+
+TD, MC and TD($\lambda$) can be used effectively in this instance, and actually the approach is called **Least Squares Policy Iteration (LSPI)**, as the policy evaluation is done by least squares Q-learning.
+
+(Finish by checking Chain Walk).

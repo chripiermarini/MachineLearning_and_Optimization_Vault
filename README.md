@@ -1,7 +1,21 @@
 This is a personal Obsidian folder containing all my personal notes regarding Machine Learning, Optimization and various applied mathematics topics.
 
 In the following, I will put some hyperlinks referring to the main topics of each field. A full list of resources is available below.
+
+The vault is organized in five areas, each one with its own folder and README:
+
+- [[Classical Machine Learning/README|Classical Machine Learning]]
+- [[Optimization/README|Optimization]]
+- [[Reinforcement Learning/README|Reinforcement Learning]]
+- [[Probability and statistics/README|Probability and statistics]]
+- [[Coding/README|Coding]]
+
+`Papers/` and `Pictures/` are kept at the top level and shared by all areas.
+See also [[How to read a paper]] for the paper-reading method.
+
 ###### Classical Machine learning
+
+Area index: [[Classical Machine Learning/README]]
 
 The Machine Learning section is religiously built upon the [Introduction to Statistical Learning course](https://www.youtube.com/watch?v=LvySJGj-88U&list=PLoROMvodv4rPP6braWoRt5UCXYZ71GZIQ) and book from Hastie/Tibshirani. 
 
@@ -14,19 +28,28 @@ The Machine Learning section is religiously built upon the [Introduction to Stat
 7) [[Tree-based methods]]
 ###### Mathematical optimization
 
+Area index: [[Optimization/README]]
+
 1) [[Elements of multi-objective optimization]]
 ###### Reinforcement learning
+
+Area index: [[Reinforcement Learning/README]]
 
 1) [[Reinforcement Learning overview]]
 2) [[Finite Markov Decision processes]]
 
 ###### Statistics
+
+Area index: [[Probability and statistics/README]]
+
 1) [[Prior and posterior distribution]]
-2) [[Normal distirbution]]
+2) [[Normal distribution]]
 3) [[Maximum Likelihood Estimation]]
 4) [[Probability and statistics/Convergence in probability]]
-5) [[Homoschedasticity]]
+5) [[Homoscedasticity]]
 ###### Technical notes
+
+Area index: [[Coding/README]]
 
 Here I gather notes regarding coding best practices, use of libraries, and in general, practical tips and findings from study.
 

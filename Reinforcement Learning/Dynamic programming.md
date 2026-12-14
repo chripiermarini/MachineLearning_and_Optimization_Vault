@@ -1,4 +1,4 @@
-Family of algorithms which are of limited use in practical scenarios as they assume deterministic and perfect model. Still, they provide a strong foundation for understanding many of the real algorithms use to compute optimal agent policies. 
+Family of algorithms which are of limited use in practical scenarios as they assume a perfect model of the environment. Still, they provide a strong foundation for understanding many of the real algorithms use to compute optimal agent policies. 
 
 Usually, RL algorithms actually focus on alternating two steps: the first one being *policy evaluation* and the second one *policy improvement*.
 

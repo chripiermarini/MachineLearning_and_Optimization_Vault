@@ -64,7 +64,7 @@ In the terminal state, $V(\text{terminal}) = 0$.
 
 $\alpha$ is an important parameter for the variation of the value function at each step. Specifically, the parameter controls the speed at which the value function at each step variates over time. 
 
-The higher the $\alpha$, the faster the value function converges towards the target policy. Still, speed gets paid in noise sensitivity. Specifically, the last sample never stabilizes itself. The higher the randomness of the environment, the higher the probability that the value function would jump from one value to another.
+The higher the $\alpha$, the faster the value function converges towards the target. Still, speed gets paid in noise sensitivity. Specifically, the last sample never stabilizes itself. The higher the randomness of the environment, the higher the probability that the value function would jump from one value to another.
 # Difference between TD and MC
 
 TD can learn *without* the final outcome and it can learn *before* knowing the final outcome. Still, there is a *bias-variance* tradeoff, where specifically the return $G_t$ is *unbiased* estimate of $v_{\pi}(s_t)$.
@@ -80,7 +80,7 @@ $$
 $$
 while the TD method converges to the solution with max likelihood Markov model.
 
-TD exploits Markov property, while MC does not. TD is then more efficient in Markov environments, while MC is more effective in non-effective Markov environments. 
+TD exploits Markov property, while MC does not. TD is then more efficient in Markov environments, while MC is more effective in non-Markov environments. 
 
 ##### Important questions
 

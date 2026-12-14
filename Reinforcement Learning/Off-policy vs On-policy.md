@@ -1,7 +1,7 @@
 Tags:
 - #reinforcement-learning 
 -  [[Model-free control]]
--  [[Model free prediction]]
+-  [[Model-free prediction]]
 
 To explain the difference between on-policy and off-policy learning, we need two concepts:
 

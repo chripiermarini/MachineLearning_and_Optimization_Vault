@@ -21,7 +21,7 @@ Whatever it is the algorithm that we apply for classification, we still need to 
 	
 	***TL;DR***: *in practice, precision represents the capability of the model to filter out bad/negative signal. Recall represents the capability of the model to capture properly good signal.*
 
-3) *F1-Score*: finally, an aggregated metric which is computed as follows:
+4) *F1-Score*: finally, an aggregated metric which is computed as follows:
    
 $$
 \text{F1\_score} = 2 \cdot \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
@@ -38,7 +38,7 @@ $$ It basically represents the harmonic mean applied on the main classification 
    
 3) We select a threshold value, $t$, that will increase from 0 to 1. All the data points which probability is higher than $t$ are labeled positives, negative otherwise. 
    
-4) We compute the Recall and the Specificity for that particular t. This becomes a point in the graph.
+4) We compute the Recall (True Positive Rate) and the False Positive Rate ($1 -$ Specificity) for that particular t. This becomes a point in the graph.
    
 5) We finally repeat such procedure for all values from $t=0$ to $t=1$. 
 

@@ -29,6 +29,6 @@ Both issues are amplified with smaller datasets: less data for training makes pr
 
 There are multiple possible validation techniques, which are describing in the following:
 
-1. [[LOOCV (*Leave-one out Cross Validation*)]]
+1. [[K-fold Cross-validation|LOOCV (Leave-one out Cross Validation)]] (covered as a special case of K-fold CV)
 2. [[K-fold Cross-validation]]
 3. [[Bootstrap method]] (this one is primarily used to assess the variance of a specific statistic using simulation)

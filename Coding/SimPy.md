@@ -50,8 +50,8 @@ Output:
 ```
 A starts at t=0
 B starts at t=2
-B ends at t=5
 A ends at t=5
+B ends at t=5
 ```
 
 The two processes coexist in simulated time; SimPy interleaves them automatically based on when each `yield` wakes up. This is exactly the mechanism behind an origin generator spawning a new package process on every arrival — each package lives its lifecycle in parallel with all previously spawned packages, none waiting on the others.

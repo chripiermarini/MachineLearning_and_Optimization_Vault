@@ -28,10 +28,10 @@ Once the model is fit, the focus shifts to correctly computing and interpreting 
 
 ##### Estimating the regression coefficients in a classification task
 
-In a similar fashion of the regression task, we compute the optimal coefficients by minimizing a predefined objective function, the *likelihood function*:
+In a similar fashion of the regression task, we compute the optimal coefficients by optimizing (maximizing) a predefined objective function, the *likelihood function*:
 
 $$
-p(x) = \prod_{i: y_i = 1}p(x_i)\prod_{i': y_i = 0}(1-p(x_{i'}))
+\ell(\beta_0, \beta_1) = \prod_{i: y_i = 1}p(x_i)\prod_{i': y_i = 0}(1-p(x_{i'}))
 $$
 
 This function represent the likelihood that the model provides the highest probabilities to the correct class for each datapoint. Of course, we want to compute the coefficients that maximise this value, hence the name of the technique *maximum likelihood*.
@@ -69,7 +69,7 @@ If we had more than two classes, we can also build a linear function for each cl
 
 $$p(Y = k \mid X) = \frac{e^{\beta_{0,k} + \beta_{1,k} X_1 + \beta_{2,k} X_2 + \dots + \beta_{p,k} X_p}}{\sum_{l=1}^{K} e^{\beta_{0,l} + \beta_{1,l} X_1 + \beta_{2,l} X_2 + \dots + \beta_{p,l} X_p}}$$
 
-This function is also called the *softmax* function, and the corresponding model is called *multivariate logistic regression*.
+This function is also called the *softmax* function, and the corresponding model is called *multinomial logistic regression* (with the *softmax coding*).
 
 Note that each class k now has its own set of coefficients, beta_{0,k}, beta_{1,k}, up to beta_{p,k}, rather than a single shared set of coefficients as in the two-class case. The denominator sums the exponentiated linear function over all K classes, which ensures that the probabilities across all classes sum to 1:
 
@@ -77,7 +77,7 @@ $$\sum_{k=1}^{K} p(Y = k \mid X) = 1$$
 
 For K = 2 classes, this formula reduces exactly to the standard logistic regression formula, since one class's coefficients can be fixed at zero as a reference category without loss of generality.
 
-If we wanted to compute the model a multiclass (i.e. $K > 2$) classification model, we might want to use another extension of the logistic model, which is the *multinomial logistic regression*. For this model, we select one class for baseline (e.g. $K$), and we define 
+If we wanted to compute the model a multiclass (i.e. $K > 2$) classification model, we might also use the equivalent (baseline) formulation of the *multinomial logistic regression*. For this formulation, we select one class for baseline (e.g. $K$), and we define 
 
 $$p(Y = k \mid X = x) = \frac{e^{\beta_{0,k} + \beta_{1,k} X_1 + \beta_{2,k} X_2 + \dots + \beta_{p,k} X_p}}{1+ \sum_{l=1}^{K-1} e^{\beta_{0,l} + \beta_{1,l} X_1 + \beta_{2,l} X_2 + \dots + \beta_{p,l} X_p}}$$
 for $k = 1, \dots, K - 1$, and 

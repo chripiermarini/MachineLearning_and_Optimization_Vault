@@ -1,6 +1,6 @@
 ##### Model regularization
 
-Shrinkage methods try to minimize the number of coefficients which value is non-zero, in order to reduce the model to only the relevant features for our task. In linear regression, this means that in a multiple linear regression we are trying to minimise the number of non-zero $\beta_i$ parameters.
+Shrinkage methods shrink the coefficient estimates towards zero (and, for the lasso, set some of them exactly to zero), in order to reduce the model to only the relevant features for our task. In linear regression, this means that in a multiple linear regression we are shrinking the $\beta_i$ parameters.
 
 The main good point about these techniques is that, by shrinking the number of parameters towards zero, they basically reduce the variance of the model, as its 'flexibility' is reduced. 
 
@@ -12,7 +12,7 @@ Recall the, in a linear regression model, the least squares approach aims at min
 $$
 \text{RSS} = \sum_{i=1}^{n} \left( y_i - \beta_0 - \sum_{j=1}^{p}\beta_jx_j\right)^{2}
 $$
-The idea is to *penalise* choosing coefficients which value is non-zero. Given that we want to minimise, the *Ridge regression* approach adds to the RSS a *tuning parameter* times the sum of squared parameters:
+The idea is to *penalise* choosing coefficients with large values. Given that we want to minimise, the *Ridge regression* approach adds to the RSS a *tuning parameter* times the sum of squared parameters:
 
 $$
 \text{Ridge\_RSS} = \text{RSS} + \lambda \sum_{j=1}^{p}\beta_j^{2}

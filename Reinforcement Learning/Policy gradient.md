@@ -46,12 +46,12 @@ How do we compute such gradient? As we mentioned earlier there are three main me
 
 1) **Finite difference**: very easy but also very naive, as we basically compute the function variation in a neighbourhood of a point, towards all possible directions:
    $$
-   \delta J(\theta)/\delta\theta \approx \frac{J(\theta + \epsilon) - J(\theta)}{J(\theta)}.
+   \frac{\partial J(\theta)}{\partial \theta_k} \approx \frac{J(\theta + \epsilon u_k) - J(\theta)}{\epsilon}, \quad u_k \text{ unit vector along dimension } k.
    $$
    Very easy, straightforward, but also computationally expensive. 
 2) **Score function**: we now compute the gradient analytically, and assume that the policy is differentiable whenever it is non-zero. We now compute the following identity:
    $$
-   \nabla_{\theta}\pi(s,a) = \pi_{\theta} \cdot \frac{\nabla_{\theta}\pi_{\theta}(s,a)}{\pi_{\theta}(s,a)} \\ = \pi_{\theta}(s,a)\nabla_{\theta}\log \pi_{\theta}(s,a).
+   \nabla_{\theta}\pi_{\theta}(s,a) = \pi_{\theta}(s,a) \cdot \frac{\nabla_{\theta}\pi_{\theta}(s,a)}{\pi_{\theta}(s,a)} \\ = \pi_{\theta}(s,a)\nabla_{\theta}\log \pi_{\theta}(s,a).
    $$
 In Machine Learning, the function $\nabla_{\theta}\log \pi_{\theta}(s,a)$ is quite known as *score function*.
 
@@ -60,7 +60,7 @@ In Machine Learning, the function $\nabla_{\theta}\log \pi_{\theta}(s,a)$ is qui
 We will also se a **Softmax policy** as a running example, and weight actions using linear combination of features $\phi(s,a)^{T}\theta$. Hence, the probability of action is proportional to exponentiated weight
 
 $$
-\pi_{\theta}(s,a) \approx e^{\phi(s,a)^T\theta}
+\pi_{\theta}(s,a) \propto e^{\phi(s,a)^T\theta}
 $$
 The score function for this policy is basically the following
 
@@ -131,7 +131,7 @@ $$
 
 But then, how do we estimate the advantage function? Using, two approximators, one for the state-value function and another for the action-value function. 
 
-Still, the most frequent variant is using the TD error $\delta^{\pi_\theta} = r + \gamma v^{\pi_\theta}(s') - V^{\pi_\theta}(s)$. This TD error is an unbiased estimate of the advantage function, so we can use the TD error to compute the policy gradient:
+Still, the most frequent variant is using the TD error $\delta^{\pi_\theta} = r + \gamma V^{\pi_\theta}(s') - V^{\pi_\theta}(s)$. This TD error is an unbiased estimate of the advantage function, so we can use the TD error to compute the policy gradient:
 
 $$
 \nabla_\theta J(\theta) = \mathbb{E}_{\pi_\theta}[\nabla_\theta \log \pi_\theta(s,a) \delta^{\pi_\theta}] 

@@ -8,7 +8,7 @@ $$
 Other two important metrics are the *R-squared* or fraction of variance explained, which, as the name suggests, computes how much of the variance is actually explained by the model itself.  It can be shown that, the in the simple regression settings, the R-squared is equal to the square of the *linear correlation* between data, which formula is the following:
 
 $$
-r = \frac{\sum_{i=1}^{n}(x_{i} - \bar{x})(y_{i} - \bar{y})}{\sqrt{\sum_{i=1}^{n}(x_{i} - \bar{x})^{2}\sum_{i=1}^{n}(y_{i} - \bar{x})^{2}}}
+r = \frac{\sum_{i=1}^{n}(x_{i} - \bar{x})(y_{i} - \bar{y})}{\sqrt{\sum_{i=1}^{n}(x_{i} - \bar{x})^{2}\sum_{i=1}^{n}(y_{i} - \bar{y})^{2}}}
 $$
 
 Additional notes based on exercises:

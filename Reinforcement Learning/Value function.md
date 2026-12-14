@@ -5,7 +5,7 @@ Critical concept is the Value function $V_{\pi}$, which represent, given a state
 Recalling the definition of the return $G_t$, we can then formalize the value function as follows:
 
 $$
-v_{\pi}(s) = \mathbb{E}_{\pi}[G_t | s_t] = \mathbb{E}_{\pi}[ \sum_{k = t+1}^{T} \gamma_{k-t-1} * R_k
+v_{\pi}(s) = \mathbb{E}_{\pi}[G_t | s_t] = \mathbb{E}_{\pi}[ \sum_{k = t+1}^{T} \gamma^{k-t-1} R_k
 | s_t]  
 $$
 

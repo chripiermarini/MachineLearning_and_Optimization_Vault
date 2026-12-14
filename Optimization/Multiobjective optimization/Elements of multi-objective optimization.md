@@ -51,9 +51,9 @@ $$
 \begin{aligned}
 \min_{x} \quad & f_1(x) \\
 \text{s.t.} \quad & f_2(x) \leq \textbf{c}_1 \\
-&f_2(x) \leq \textbf{c}_2 \\
+&f_3(x) \leq \textbf{c}_2 \\
 &\vdots \\
-&f_{m-1}(x) \leq \textbf{c}_{m-1} \\
+&f_{m}(x) \leq \textbf{c}_{m-1} \\
 &x \in \mathcal{X}
 \end{aligned}
 \end{equation}
@@ -76,7 +76,7 @@ $$
 $$
 \begin{equation}
 \begin{aligned}
-&\min_{x} \quad & f_1(x) \\
+&\min_{x} \quad & f_2(x) \\
 &\text{s.t.} &x \in \mathcal{X} \\
 & &f_1(x) \leq y^*_1
 \end{aligned}

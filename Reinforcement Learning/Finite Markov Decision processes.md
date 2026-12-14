@@ -47,5 +47,5 @@ The formal definition for goals and rewards is tied to the actual role of the ab
 Of course, knowing that at each state we do not know the exact sum of returns for each state-action pair, we can just estimate it using the *expected return*, as the sum of all the returns, where future returns are discounted by a factor:
 
 $$
-G_t = \sum_{k = t+1}^{T} \gamma_{k-t-1} * R_k
+G_t = \sum_{k = t+1}^{T} \gamma^{k-t-1} R_k
 $$

@@ -1,4 +1,4 @@
-*Equal variance across classes (homoschedasticity)*: this is the assumption that specifically distinguishes LDA (shared covariance) from QDA (class-specific covariance). It is **not** the same thing as comparing kurtosis across classes — kurtosis (tail heaviness relative to variance) and variance (spread) are distinct properties. The correct test here is:
+*Equal variance across classes (homoscedasticity)*: this is the assumption that specifically distinguishes LDA (shared covariance) from QDA (class-specific covariance). It is **not** the same thing as comparing kurtosis across classes — kurtosis (tail heaviness relative to variance) and variance (spread) are distinct properties. The correct test here is:
 
 | Test                                               | Null hypothesis                | Notes                                                                       |
 | -------------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------- |

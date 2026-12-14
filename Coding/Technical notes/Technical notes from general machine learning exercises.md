@@ -26,9 +26,9 @@ Please check how the 'Kfold' object works in Python from *sklearn*.
 When using discrete set of values as predictors, it might be useful to encode the discrete features (e.g. names, colors, whatever) in different possible formats. One easy format would be *one hot encoding*, for which we create one column for each value that the categorical feature can have, and then we set either True or False. Easy to use technique, does not create any ordering relation for the models (meaning, if we put 1,2,3,4 for each possibly entry, we might confuse the model into believing there is a similarity between the 2nd and 3rd class), might be expensive if the number of possible entries is too high.
 ##### Random Forest and Bagging
 
-The Random Forest method takes two important parameters as input: 
+The Random Forest method takes some important parameters as input: 
 
 1) *max_depth*, which is the maximum depth (number of splits) for each tree that is trained;
 2) *n_estimators*, which is the number of different trees that is trained/compose the forest;
-3) *learning rate*, which is the shrinking parameter.
+3) *learning rate*, which is the shrinking parameter (only for boosting models, e.g. `GradientBoostingClassifier`: Random Forest does not have it).
 4) *bootstrap*, which is True as default.

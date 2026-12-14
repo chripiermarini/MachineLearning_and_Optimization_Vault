@@ -133,10 +133,10 @@ As an example:
 
 ```Python
 def dist(x,y):
-	return jnp.sqrt(jnp.sum((x-y)**2)
+	return jnp.sqrt(jnp.sum((x-y)**2))
 
 def single_pairs(f):
-	return jnp.vmap(f, in_axes = (None, 0))
+	return jax.vmap(f, in_axes = (None, 0))
 
 array = jnp.array([1,2,4])
 single_pairs(dist)(array, array)
@@ -146,6 +146,6 @@ In this instance, what happens is that we are mapping along the first dimension 
 
 Hence, it will compute 
 $$
-single\_pairs_i = (x_1 - y_i)^{2} + (x_2 - y_i)^{2} + (x_3 - y_i)^{2}
+single\_pairs_i = \sqrt{(x_1 - y_i)^{2} + (x_2 - y_i)^{2} + (x_3 - y_i)^{2}}
 $$
 # Tracing and specializing on data values

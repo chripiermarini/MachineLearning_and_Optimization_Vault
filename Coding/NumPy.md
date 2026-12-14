@@ -21,4 +21,4 @@ Provides the number of points of the entire array, including all dimensions.
 
 ##### .column_stack()
 
-Given multiple 2D arrays, you cans tack them horizontally using np.column_stack(arr1, arr2)
+Given multiple 1D (or 2D) arrays, you can stack them as columns using `np.column_stack((arr1, arr2))` (it takes a single tuple of arrays).

@@ -10,7 +10,7 @@ K-fold cross-validation is a powerful technique to get a more unbiased estimate 
 *LOOCV* is a nice special case, meaning that for least-squares or polynomial regression, we have a closed form where we have $$CV_{(n)} = \frac{1}{n}\sum_{i=1}^{n}\left(\frac{y_i - \hat{y}_i}{1 - h_i}\right)^2$$
 ##### Cross-validation for classification problems
 
-Usually equal, with the main difference being having the $MSE_i$ substituted by the $\text{Err}_k$ , where $\text{Err}_k = \sum_{i\in C_k}I(y_i \neq y_i)/n_k$ . The estimated standard deviation of $CV_k$ is similar to the previous formula (using of course the classification error).
+Usually equal, with the main difference being having the $MSE_i$ substituted by the $\text{Err}_k$ , where $\text{Err}_k = \sum_{i\in C_k}I(y_i \neq \hat{y}_i)/n_k$ . The estimated standard deviation of $CV_k$ is similar to the previous formula (using of course the classification error).
 
 Cross-validation is a form of procedure which can be mistakenly applied in multiple situations. Let's picture this situation:
 

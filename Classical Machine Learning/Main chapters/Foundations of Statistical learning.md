@@ -80,7 +80,7 @@ Given a fitted model $\hat{f}(x)$ to some training data, we would like to assess
 There exists a plethora of different metrics, still one of the most relevant metrics is the **Mean Squared Error**:
 
 $$
-\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_{i} - \hat{f}(x))^2
+\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_{i} - \hat{f}(x_{i}))^2
 $$
 
 This metric works fine as penalises predictions which are far from true realizations. Still, mistakes are extremely penalised. 

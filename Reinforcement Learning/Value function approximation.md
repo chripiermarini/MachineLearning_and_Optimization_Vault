@@ -12,7 +12,7 @@ The solution is **value function approximation**: the main idea is to use parame
 
 $$
 \hat{v}(s,\textbf{w}) \approx v_{\pi}(s)\\
-\text{ or } \hat{1}(s, a, \textbf{w}) \approx q_{\pi}(s,a)\\
+\text{ or } \hat{q}(s, a, \textbf{w}) \approx q_{\pi}(s,a)\\
 $$
 What that function could be? Possibly, a neural network, and update the parameter w using MC or TD.
 
@@ -75,21 +75,21 @@ The formal form of the update of the value-function approximator function is the
 $$
 \Delta w = \alpha(v_\pi(S) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
-As we don't have the actual value, the model-free methods we have studied in [[Model-free control]] are adapted in the following way:
+As we don't have the actual value, the model-free methods we have studied in [[Model-free prediction]] are adapted in the following way:
 
-- In Monte Carlo control, we use the overall return at time $t$ (based on the successive rewards and state) to compute the parameter update:
+- In Monte Carlo prediction, we use the overall return at time $t$ (based on the successive rewards and state) to compute the parameter update:
 $$
 \Delta w = \alpha(G_t - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
 Even when using non-linear value function approximation, Monte Carlo evaluation converges to a local optimum. The specific is that $G_t$ is an unbiased estimate of the true $v_\pi$. 
 
-- In TD control, we have use at each step the reward at that step plus the value of the value function at the successive step (i.e. the TD target is $R_t + \gamma \hat{v}(S_{t+1}, \textbf{w})$ ). Hence, we have the following:
+- In TD prediction, we have use at each step the reward at that step plus the value of the value function at the successive step (i.e. the TD target is $R_{t+1} + \gamma \hat{v}(S_{t+1}, \textbf{w})$ ). Hence, we have the following:
 $$
-\Delta w = \alpha(R_t + \gamma \hat{v}(S_{t+1}, \textbf{w}) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+\Delta w = \alpha(R_{t+1} + \gamma \hat{v}(S_{t+1}, \textbf{w}) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
-- In TD(lambda) control, we will use the $\lambda$-return.
+- In TD(lambda) prediction, we will use the $\lambda$-return.
 $$
-\Delta w = \alpha(R_t + \gamma \hat{v}(S_{t+1}, \textbf{w}) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
+\Delta w = \alpha(G_t^{\lambda} - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
 
 We can always see that there is some kind of relationship between this and supervised learning, as we can match the single state and the return (biased or unbiased).
@@ -121,7 +121,7 @@ So far, value function approximators are updated using simple gradient descent. 
 We might want to employ also batches of data, and basically compute the optimal value function approximation using *experience* consisting of $<state, value>$ pairs:
 
 $$
-D = {<v_1^\pi, s_1>, \dots,}
+\mathcal{D} = \{\langle s_1, v_1^\pi \rangle, \dots, \langle s_T, v_T^\pi \rangle\}
 $$
 
 And basically we compute the optimal policy using **Least Squares**. We basically generate the dataset using experience, and then computing the Least Squares solution using the state, value pairs (maybe after modifying the order, as the data is not inherently i.i.d.). 
@@ -132,8 +132,8 @@ Check **DQN (Deep Q-Network)**.
 Maybe we want to use a linear function approximation, in a batch settings. In that case, we know that, at the minimum of $LS(w)$, the expected update must be zero, i.e. $\mathbb{E}_D[\Delta \textbf{w}] = 0$. After some simple calculation, knowing that the value function approx. is linear, we have 
 
 $$
-\textbf{w} = \left( x(s)^Tx(s)\right)^{-1}x(s)v^\pi.
+\textbf{w} = \left( X^TX\right)^{-1}X^Tv^\pi.
 $$
-(Formula must be corrected, but basically the sense is that we have closed form solutions for the LS problem, when applied in batch settings).
+(Closed form solution of the LS problem in batch settings: $X$ is the matrix whose rows are the feature vectors $x(s_t)^T$, and $v^\pi$ is the vector of targets.)
 
 TD, MC and TD($\lambda$) can be used effectively in this instance, and actually the approach is called **Least Squares Policy Iteration (LSPI)**, as the policy evaluation is done by least squares Q-learning.

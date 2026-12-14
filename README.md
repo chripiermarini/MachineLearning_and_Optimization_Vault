@@ -16,7 +16,7 @@ The notes are organized in six areas, each one with its own folder and README:
 `Papers/` and `Pictures/` are kept at the top level and shared by all areas.
 See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the paper-reading method.
 
-###### Classical Machine learning
+### Classical Machine learning
 
 Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
 
@@ -29,19 +29,19 @@ The Machine Learning section is religiously built upon the [Introduction to Stat
 5) [Model validation](Classical%20Machine%20Learning/Main%20chapters/Model%20validation.md)
 6) [Model selection](Classical%20Machine%20Learning/Main%20chapters/Model%20selection.md)
 7) [Tree-based methods](Classical%20Machine%20Learning/Main%20chapters/Tree-based%20methods.md)
-###### Mathematical optimization
+### Mathematical optimization
 
 Area index: [Optimization](Optimization/README.md)
 
 1) [Elements of multi-objective optimization](Optimization/Multiobjective%20optimization/Elements%20of%20multi-objective%20optimization.md)
-###### Reinforcement learning
+### Reinforcement learning
 
 Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 
 1) [Reinforcement Learning overview](Reinforcement%20Learning/Reinforcement%20Learning%20overview.md)
 2) [Finite Markov Decision processes](Reinforcement%20Learning/Finite%20Markov%20Decision%20processes.md)
 
-###### Statistics
+### Statistics
 
 Area index: [Probability and statistics](Probability%20and%20statistics/README.md)
 
@@ -50,7 +50,7 @@ Area index: [Probability and statistics](Probability%20and%20statistics/README.m
 3) [Maximum Likelihood Estimation](Probability%20and%20statistics/Maximum%20Likelihood%20Estimation.md)
 4) [Convergence in probability](Probability%20and%20statistics/Convergence%20in%20probability.md)
 5) [Homoscedasticity](Probability%20and%20statistics/Homoscedasticity.md)
-###### Technical notes
+### Technical notes
 
 Area index: [Coding](Coding/README.md)
 
@@ -61,7 +61,7 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 3. [Technical notes from simulation exercises](Coding/Technical%20notes/Technical%20notes%20from%20simulation%20exercises.md)
 4. [Agentic coding](Coding/Technical%20notes/Agentic%20coding.md)
 
-###### C++
+### C++
 
 Area index: [C++](C++/README.md)
 

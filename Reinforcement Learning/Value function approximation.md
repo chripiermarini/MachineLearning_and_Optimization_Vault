@@ -137,5 +137,3 @@ $$
 (Formula must be corrected, but basically the sense is that we have closed form solutions for the LS problem, when applied in batch settings).
 
 TD, MC and TD($\lambda$) can be used effectively in this instance, and actually the approach is called **Least Squares Policy Iteration (LSPI)**, as the policy evaluation is done by least squares Q-learning.
-
-(Finish by checking Chain Walk).

@@ -2,13 +2,14 @@ This is a personal Obsidian folder containing all my personal notes regarding Ma
 
 In the following, I will put some hyperlinks referring to the main topics of each field. A full list of resources is available below.
 
-The vault is organized in five areas, each one with its own folder and README:
+The vault is organized in six areas, each one with its own folder and README:
 
 - [[Classical Machine Learning/README|Classical Machine Learning]]
 - [[Optimization/README|Optimization]]
 - [[Reinforcement Learning/README|Reinforcement Learning]]
 - [[Probability and statistics/README|Probability and statistics]]
 - [[Coding/README|Coding]]
+- [[C++/README|C++]]
 
 `Papers/` and `Pictures/` are kept at the top level and shared by all areas.
 See also [[How to read a paper]] for the paper-reading method.
@@ -58,6 +59,12 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 3. [[Technical notes from simulation exercises]]
 4. [[Agentic coding]]
 
+###### C++
+
+Area index: [[C++/README]]
+
+Notes from a C++ course (C++20): data types, control flow, functions, pointers and memory management, classes, and the Standard Template Library.
+
 ----
 #### List of resources
 
@@ -88,4 +95,9 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 1) [The missing Semester of your CS education](https://missing.csail.mit.edu/)
 2) *Clean code* and *Refactoring* by the gang of four.
 3) [The JAX official documentation](https://docs.jax.dev/en/latest/index.html)
+
+###### C++
+
+1) [learncpp](https://www.learncpp.com/)
+2) [cppreference](https://en.cppreference.com/)
 

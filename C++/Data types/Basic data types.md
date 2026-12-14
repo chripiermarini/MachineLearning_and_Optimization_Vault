@@ -1,0 +1,5 @@
+- Integers, as are defined in `int` or `char` 
+- Boolean `bool`
+- Floating point `float, double`
+- Pointer (!)
+- `String` class, as a stream of chars. 

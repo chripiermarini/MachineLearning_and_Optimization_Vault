@@ -2,6 +2,8 @@
 
 My personal study notes on Machine Learning, Optimization, Reinforcement Learning, Probability and Statistics, and programming (Python and C++).
 
+![Graph of the links between the notes, coloured by area](Pictures/vault-graph.svg)
+
 Below, each area lists its main chapters, with a link to its full index. The books and courses the notes are based on are listed at the end.
 
 The notes are organized in six areas, each one with its own folder and README:

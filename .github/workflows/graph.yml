@@ -1,0 +1,43 @@
+name: Update vault graph
+
+# Redraw Pictures/vault-graph.svg whenever the notes change.
+# Commits pushed by this workflow do not trigger it again.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.md"
+      - ".github/scripts/**"
+      - ".github/workflows/graph.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: pip install -r .github/scripts/requirements.txt
+
+      - name: Draw the graph
+        run: python .github/scripts/generate_graph.py
+
+      - name: Commit the graph if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898208+github-actions[bot]@users.noreply.github.com"
+          git add Pictures/vault-graph.svg
+          if git diff --cached --quiet; then
+            echo "Graph unchanged"
+          else
+            git commit -m "Update vault graph"
+            git push
+          fi

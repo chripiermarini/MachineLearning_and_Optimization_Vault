@@ -2,6 +2,7 @@ String are provided by a class in the C++ language. Strings are object in the C+
 To create them, we use the following code snippet:
 
 ```C++
+#include <iostream>
 #include <string>
 
 int main(){

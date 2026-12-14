@@ -3,8 +3,9 @@ Generic programming is paradigm where data types are not specified in the implem
 A C++ template provides a framework for types in C++. Example
 
 ```C++
-template <typename T>
+#include <iostream>
 
+template <typename T>
 int size_in_bits(T a) {
 	return sizeof(a) * 8;
 }

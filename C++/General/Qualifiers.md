@@ -13,13 +13,16 @@ const int var = 3;
 Attempting to modify this variable in any way will result in a compile error. Furthermore, this qualifier can also be used inside a function signature when defining a specific parameter:
 
 ```C++
+#include <iostream>
+#include <string>
+
 void print_name(const std::string& name) {
 		std::cout << "Player name: " << name << std::endl;
 }
 
 int main(){
-	std::string name = "Christian":
-	print_name(name):
+	std::string name = "Christian";
+	print_name(name);
 	return 0;
 }
 ```
@@ -47,7 +50,11 @@ public:
 		++enemyCount; // When inserted into the constructor of a class,
 					  // it increases the attirbtue value by one.
 	}
-}
+
+	static void showEnemyCount() {
+		std::cout << "Total Enemies: " << enemyCount << std::endl;
+	}
+};
 
 int Enemy::enemyCount = 0; /// actual declaration, within the class we have the definition.
 

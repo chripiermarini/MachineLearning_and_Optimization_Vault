@@ -5,11 +5,11 @@ If statements are used in a similar way they are done with Python: a block of co
 if (score > 100)
 	std::cout << "Score is higher than 100" << std::endl;
 	
-if (score % 2) // if condition is True, the result is 0, which in C++ always means False!
+if (score % 2) // non-zero remainder (odd score) converts to true, 0 converts to false
 	// a more readable way would have been simply 
-	// if (score % 2 == 0)
+	// if (score % 2 != 0)
 	std::cout << "Score is odd" << std::endl;
-else:
+else
 	std::cout << "Score is even" << std::endl;
 ```
 

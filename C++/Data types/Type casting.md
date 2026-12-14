@@ -6,9 +6,9 @@ So for example, we might have
 
 ```C++
 #include <iostream>
-#includ <cstdint> // required fo int32_t
+#include <cstdint> // required for int32_t
 
-float x = -123.45:
+float x = -123.45f;
 std::cout << static_cast<int32_t>(x) << std::endl; // will print -123
 int32_t integer_x = x;
 std::cout << static_cast<uint32_t>(integer_x) << std::endl; // will print 4294967173

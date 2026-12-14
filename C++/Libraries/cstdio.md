@@ -3,10 +3,10 @@
 Hence, the following is possible:
 
 ```C++
-#include <cstudio>
+#include <cstdio>
 
 int main() {
 	printf("Hey, hello world");
-	return 0
+	return 0;
 }
 ```

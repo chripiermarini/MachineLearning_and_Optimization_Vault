@@ -3,13 +3,14 @@ They are containers of heterogeneous data members. Structures are useful for imp
 Let's an example:
 
 ```C++
+#include <string>
 
 enum class character_role{protagonist, antagonist, npc};
 
 struct game_character{
 	std::string name;
 	int level;
-	character_role role:	
+	character_role role;	
 };
 ```
 
@@ -22,8 +23,8 @@ How do we use them?
 int main(){
 	game_character Christian; // We create an instance, and then we define 
 	Christian.name = "Christian";
-	Christian.level = "30";
-	Christian.role = "protagonist";
+	Christian.level = 30;
+	Christian.role = character_role::protagonist;
 }
 ```
 

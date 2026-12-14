@@ -5,12 +5,14 @@ Hence we have the following behaviour:
 ```C++
 #include <iostream>
 
+int main() {
 int highScores[] = {1, 3, 5};
 
 int* array_ptr = highScores; // the name of an array already works as a pointer to the array itself.
 
 std::cout << "This prints the first value of the array: " << *array_ptr << std::endl;
 std::cout << "This prints the third value of the array, using array notation: " << array_ptr[2] << std::endl;
+}
 ```
 
 Pay attention to the array notation use, where we have our pointer and we can access the elements of the pointed array directly from the pointer himself, using the square brackets. By using array notation, when writing `ptr[2]`, the compiler already knows how many steps to move forward in the contiguous array of data, in order to retrieve the exact variable. 
@@ -25,7 +27,7 @@ int* array_ptr = &highScores;
 It will cause a compilation error, as `highScores` acts as the address for an entire array block. While this is possible, it is done by defining a variable 
 
 ```C++
-int (*)[3] array_ptr;
+int (*array_ptr)[3] = &highScores;
 ```
 
 Which is not how we defined the `array_ptr` in the first code snippet. But given that we have our pointer to the first element of the array, we can have 

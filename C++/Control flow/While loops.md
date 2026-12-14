@@ -18,7 +18,7 @@ int main() {
 		//ptr +=1;
 		
 		// yet, it might be useful as well to sue the next function
-		ptr = next(ptr,1);
+		ptr = std::next(ptr, 1);
 	}
 	
 	return 0;
@@ -28,6 +28,7 @@ int main() {
 Another way to define while loops is the following:
 
 ```C++
+#include <iostream>
 
 int main(){
 	int i= 0;

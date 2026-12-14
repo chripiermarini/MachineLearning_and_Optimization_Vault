@@ -27,6 +27,7 @@ Another full code snippet below:
 
 #include <iostream>
 
+int main() {
 int a = 37; // variable initialized
 int *a_ptr; // pointer initialized
 
@@ -38,8 +39,9 @@ a_ptr = &a; // ptr now contains the address of a.
 // To access the value of the variable pointed by the pointer, it is 
 
 std::cout << *a_ptr << std::endl; // thisl will print 37
-std::cout << &a << std::endl; // this will print ptr.
+std::cout << &a << std::endl; // this will print the address of a (the value stored in a_ptr).
 std::cout << &a_ptr << std::endl; // this will print the address of pointer.
+}
 ```
 
 ### The Dual Meaning of the Asterisk (`*`)

@@ -2,7 +2,7 @@ Operations in C++ are multiple, and they can be applied in multiple areas. The f
 
 ```C++
 // Arithmetic
-+ , -, *, /, %(modulo - returning integer part of division)
++ , -, *, /, %(modulo - returning the remainder of integer division)
   
 // Bitwise
 & (and), | (or), ~(not), ^
@@ -25,14 +25,14 @@ int var = 5;
 int res = ++var; // first we increase var by one, then we will assign it.
 
 int new_var = 9;
-int new_res = var++; // first we assign, then we increase.
+int new_res = new_var++; // first we assign, then we increase.
 ```
 
 The compound assignment operators, usually used also in Python, are available in C++ as well. Hence, we might have:
 
 ```C++
-int five = 5:
-five -= 2 // now it is three
-five += 3 // now it is six
-five *= 2 // not it is twelve
+int five = 5;
+five -= 2; // now it is three
+five += 3; // now it is six
+five *= 2; // now it is twelve
 ```

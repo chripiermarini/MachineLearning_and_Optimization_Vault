@@ -7,7 +7,7 @@ Useful links:
 - [learncpp](https://www.learncpp.com/)
 - [cppreference](https://en.cppreference.com/)
 
-###### Main chapters
+#### Main chapters
 
 1) Getting started (`General/`)
 	- [Course information](General/Course%20information.md)

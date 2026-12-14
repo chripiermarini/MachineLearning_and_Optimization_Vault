@@ -4,8 +4,8 @@ It helps with readability, and avoiding repeating types, especially for long and
 
 ```C++
 auto x = 5;
-x = 10: // it is good, auto assigned at compile time int type
-x = 9.99 // Error - can't assign a double to an int
+x = 10; // it is good, auto assigned at compile time int type
+x = 9.99; // Compiles, but x stays an int: 9.99 is truncated to 9
 ```
 
 The assignment happens at compile time. 

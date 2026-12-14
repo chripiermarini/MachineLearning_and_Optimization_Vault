@@ -15,7 +15,7 @@ Hence, the following:
 
 int main(){
 	int i = 0;
-	for (i; i < 5 ; i++) {
+	for (; i < 5 ; i++) {
 		std::cout << "Number: " << i << std::endl;
 	}
 	return 0;
@@ -25,9 +25,11 @@ int main(){
 Or the same way as 
 
 ```C++
+#include <iostream>
+
 int main(){
 
-	for (int i = 0;; i < 5 ; i++) {
+	for (int i = 0; i < 5 ; i++) {
 		std::cout << "Number: " << i << std::endl;
 	}
 	return 0;

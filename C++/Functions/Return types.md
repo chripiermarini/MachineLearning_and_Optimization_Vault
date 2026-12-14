@@ -7,6 +7,13 @@ Code snippet:
 /// first code using references
 
 #include <iostream>
+#include <string>
+#include <vector>
+
+struct Player {
+    std::string name;
+    int score;
+};
 
 // Correct function using a pointer to track the top scorer
 Player& findTopScorer(std::vector<Player>& players) {

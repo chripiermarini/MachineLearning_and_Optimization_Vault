@@ -12,8 +12,8 @@ This is my first program!
 
 int main(){ // single line comment
 
-    std::cout << "Forza Lazio" << std::endl;
-    return 0;
+    std::cout << "Forza Lazio" << std::endl;
+    return 0;
 
 }
 ```
@@ -42,7 +42,7 @@ Finally, we can also have the following two arguments:
 
 int main(int argc, char* argv[]) {
 	std::cout << "Hello world." << std::endl;
-	return 0
+	return 0;
 }
 ```
 

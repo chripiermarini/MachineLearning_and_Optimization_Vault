@@ -4,9 +4,7 @@ The compiler automatically scales the offset based on the size of the data type 
 
 ### Code Snippet
 
-C++
-
-```
+```C++
 #include <iostream>
 #include <vector>
 

@@ -10,9 +10,9 @@ struct Vettore2d {
 	float y;
 	
 	Vettore2d operator+(const Vettore2d& altro) const {
-		return Vettore2D{x + altro.x, y + altro.y};
+		return Vettore2d{x + altro.x, y + altro.y};
 	}
-}
+};
 ```
 
 In this way, we can apply the sum operator between vector in a very clean way:

@@ -9,25 +9,38 @@ Constructor is the only kind of function that does not define a return type, not
 Code snippet:
 
 ```C++
-class Inventory{
+#include <string>
+#include <vector>
 
-// Constructor
-    Inventory(){
-        capacity = 10;
-        items = new Vector(); // always new, creates object and provide the pointer.
-    }
- };
+using Vector = std::vector<std::string>;
+
+class Inventory{
+public:
+    // Constructor
+    Inventory(){
+        capacity = 10;
+        items = new Vector(); // always new, creates object and provide the pointer.
+    }
+
+private:
+    int capacity;
+    Vector* items;
+};
 ```
 
 The one above is the usual way of defining a constructor, but there is also a simpler way 
 
 ```C++
 class Inventory{
-
-// DO NOT REMMEBER HOW IS THIS CALLED
+public:
+	// Member initializer list: capacity is initialized before the body runs
 	Inventory() : capacity(10){
 		items = new Vector(); 
 	}
+
+private:
+	int capacity;
+	Vector* items;
 };
 ```
 
@@ -37,10 +50,13 @@ If we want to create an overloaded constructor, where the value of the capacity 
 class Inventory{
 public:
 	
-	Inventory(int capacity_i) : (capacity = capacity_i){
+	Inventory(int capacity_i) : capacity(capacity_i){
 		items = new Vector();
 	}
 
+private:
+	int capacity;
+	Vector* items;
 };
 ```
 
@@ -51,7 +67,7 @@ A *destructor* on the other hand is called when the object of class inventory is
 For example, the class `Inventory` from above creates a container object called `items`. When the Inventory instance is destroyed, we need to destroy the associated `items`. To do this, we do the following:
 
 ```C++
-#include <iostring>
+#include <iostream>
 #include <vector>
 #include <string>
 
@@ -65,5 +81,9 @@ public:
 	~Inventory(){
 		delete items;
 	}
+
+private:
+	int capacity;
+	std::vector<std::string>* items;
 };
 ```

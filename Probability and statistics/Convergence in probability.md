@@ -19,5 +19,5 @@ Since the events are independent, the second Borel–Cantelli lemma implies that
 
 Related:
 
-- [[Law of large numbers]]
-- [[Almost sure convergence]]
+- [Law of large numbers](Law%20of%20large%20numbers.md)
+- [Almost sure convergence](Almost%20sure%20convergence.md)

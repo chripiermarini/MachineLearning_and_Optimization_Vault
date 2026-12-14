@@ -26,4 +26,4 @@ $$
 
 where we have $\alpha, \beta \geq 0, \alpha + \beta = 1, x,y \in \mathbb{R}^{n}$. Of course, recall that this property refers to nonlinear functions, as linear functions (being both *concave* and *convex*) satisfy this property at the equality. 
 
-[[The least-squares problem]] and the linear programming problem are both special cases of the general convex optimization problem.
+[The least-squares problem](The%20least-squares%20problem.md) and the linear programming problem are both special cases of the general convex optimization problem.

@@ -19,7 +19,7 @@ float levelDifficulty[] = {1.0, 2.0, 6.0};
 
 A final nice feature of C++ is the possibility to define either a macro or a `const` variable immediately and use such integer numerical value to define the fixed size of the array. This way, we can change the sizes of multiple arrays in one point. 
 
-Furthermore, instead of using `int`, we can make use of a specific data type tailormade for this task, which is actually [[size_t data type]]. Code snippet below:
+Furthermore, instead of using `int`, we can make use of a specific data type tailormade for this task, which is actually [size_t data type](../Data%20types/size_t%20data%20type.md). Code snippet below:
 
 ```C++
 const size_t NUMBER_OF_ENEMIES = 3;

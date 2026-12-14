@@ -10,7 +10,7 @@ $$
 
 That means that multiple variables combined together have an interacting effect. As an example:
 
-![[Screenshot 2026-07-22 alle 10.59.06.png]]
+![Screenshot 2026-07-22 alle 10.59.06](../../Pictures/Screenshot%202026-07-22%20alle%2010.59.06.png)
 
 The interaction effect might be extremely powerful, and we also need to mention the *hierarchy* effect: if the p-value of an interactions is extremely low (hence, its effect is significant), we still keep the coefficients of the two values interacting, even if their p-value is high on paper.  
 

@@ -15,4 +15,4 @@ int main(){
 }
 ```
 
-Strings can be concatenated easily using the [[Operator overloading]].
+Strings can be concatenated easily using the [Operator overloading](../Class/Operator%20overloading.md).

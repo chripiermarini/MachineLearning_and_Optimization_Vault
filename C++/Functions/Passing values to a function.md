@@ -52,4 +52,4 @@ int main(){
 }
 ```
 
-When to use what? Please check the section [[Variables, pointers or references]]
+When to use what? Please check the section [Variables, pointers or references](../Pointers/Variables,%20pointers%20or%20references.md)

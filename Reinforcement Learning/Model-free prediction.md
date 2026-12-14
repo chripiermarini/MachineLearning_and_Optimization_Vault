@@ -1,7 +1,7 @@
 Tags:
 - #reinforcement-learning 
 
-Model-free prediction involves situations in which we cannot model the [[Finite Markov Decision processes]], and still want to solve the problem. In practice, the absence of MDP model means, in terms of the Bellman's equations, that we do not have access to the Reward function $R(s,a)$ and the state-probability function $P(s'|s,a)$. 
+Model-free prediction involves situations in which we cannot model the [Finite Markov Decision processes](Finite%20Markov%20Decision%20processes.md), and still want to solve the problem. In practice, the absence of MDP model means, in terms of the Bellman's equations, that we do not have access to the Reward function $R(s,a)$ and the state-probability function $P(s'|s,a)$. 
 
 The main two types of algorithms are the *Monte-Carlo learning* and the *Temporal-Difference Learning*.
 
@@ -37,7 +37,7 @@ We average the expected return computed *every* time we visit each state. By emp
 $$
 V(s) \rightarrow v_{\pi}(s) \text{ as } N(s)\rightarrow \infty
 $$
-Very important here is [[Incremental computation of rewards]].
+Very important here is [Incremental computation of rewards](Incremental%20computation%20of%20rewards.md).
 
 ##### Incremental Monte Carlo updates
 

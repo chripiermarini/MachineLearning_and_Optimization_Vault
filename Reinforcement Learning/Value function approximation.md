@@ -75,7 +75,7 @@ The formal form of the update of the value-function approximator function is the
 $$
 \Delta w = \alpha(v_\pi(S) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
-As we don't have the actual value, the model-free methods we have studied in [[Model-free prediction]] are adapted in the following way:
+As we don't have the actual value, the model-free methods we have studied in [Model-free prediction](Model-free%20prediction.md) are adapted in the following way:
 
 - In Monte Carlo prediction, we use the overall return at time $t$ (based on the successive rewards and state) to compute the parameter update:
 $$
@@ -109,7 +109,7 @@ Like prediction, we must substitute a *target* for $q_\pi(S,A)$, and we can appl
 
 On a practical note: **bootstrapping** generally works for this kind of problem. Usually, Monte Carlo suffers from the fact that the variance of the rewards usually kills the estimation. TD works fine, but in general TD(0) might be too biased. Usually, TD($\lambda$) works better, but the lambda parameter must be selected optimally.
 
-![[Screenshot 2026-12-12 alle 09.51.08.png]]
+![Screenshot 2026-12-12 alle 09.51.08](../Pictures/Screenshot%202026-12-12%20alle%2009.51.08.png)
 
 
 Really useful is **Gradient Q-learning**.

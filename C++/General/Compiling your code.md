@@ -1,6 +1,6 @@
 The source code is compiled using the compiler toolchain.
 
-![[Pasted image 20261029145134.png]]
+![Pasted image 20261029145134](../../Pictures/Pasted%20image%2020261029145134.png)
 
 1) Case #1: in the compiler, we provide the C++ Source file. The compiler compiles an *assembly code file*. Then the assembler takes the assembly file and then we have the object file. 
 2) Case #2: write an assembly file - maybe for a periferic.

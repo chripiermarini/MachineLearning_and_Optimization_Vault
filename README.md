@@ -4,64 +4,64 @@ In the following, I will put some hyperlinks referring to the main topics of eac
 
 The vault is organized in six areas, each one with its own folder and README:
 
-- [[Classical Machine Learning/README|Classical Machine Learning]]
-- [[Optimization/README|Optimization]]
-- [[Reinforcement Learning/README|Reinforcement Learning]]
-- [[Probability and statistics/README|Probability and statistics]]
-- [[Coding/README|Coding]]
-- [[C++/README|C++]]
+- [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
+- [Optimization](Optimization/README.md)
+- [Reinforcement Learning](Reinforcement%20Learning/README.md)
+- [Probability and statistics](Probability%20and%20statistics/README.md)
+- [Coding](Coding/README.md)
+- [C++](C++/README.md)
 
 `Papers/` and `Pictures/` are kept at the top level and shared by all areas.
-See also [[How to read a paper]] for the paper-reading method.
+See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the paper-reading method.
 
 ###### Classical Machine learning
 
-Area index: [[Classical Machine Learning/README]]
+Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
 
 The Machine Learning section is religiously built upon the [Introduction to Statistical Learning course](https://www.youtube.com/watch?v=LvySJGj-88U&list=PLoROMvodv4rPP6braWoRt5UCXYZ71GZIQ) and book from Hastie/Tibshirani. 
 
-1) [[Introduction to the Statistical learning course]]
-2) [[Foundations of Statistical learning]]
-3) [[Linear regression]]
-4) [[Classification]]
-5) [[Model validation]]
-6) [[Model selection]]
-7) [[Tree-based methods]]
+1) [Introduction to the Statistical learning course](Classical%20Machine%20Learning/Main%20chapters/Introduction%20to%20the%20Statistical%20learning%20course.md)
+2) [Foundations of Statistical learning](Classical%20Machine%20Learning/Main%20chapters/Foundations%20of%20Statistical%20learning.md)
+3) [Linear regression](Classical%20Machine%20Learning/Main%20chapters/Linear%20regression.md)
+4) [Classification](Classical%20Machine%20Learning/Main%20chapters/Classification.md)
+5) [Model validation](Classical%20Machine%20Learning/Main%20chapters/Model%20validation.md)
+6) [Model selection](Classical%20Machine%20Learning/Main%20chapters/Model%20selection.md)
+7) [Tree-based methods](Classical%20Machine%20Learning/Main%20chapters/Tree-based%20methods.md)
 ###### Mathematical optimization
 
-Area index: [[Optimization/README]]
+Area index: [Optimization](Optimization/README.md)
 
-1) [[Elements of multi-objective optimization]]
+1) [Elements of multi-objective optimization](Optimization/Multiobjective%20optimization/Elements%20of%20multi-objective%20optimization.md)
 ###### Reinforcement learning
 
-Area index: [[Reinforcement Learning/README]]
+Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 
-1) [[Reinforcement Learning overview]]
-2) [[Finite Markov Decision processes]]
+1) [Reinforcement Learning overview](Reinforcement%20Learning/Reinforcement%20Learning%20overview.md)
+2) [Finite Markov Decision processes](Reinforcement%20Learning/Finite%20Markov%20Decision%20processes.md)
 
 ###### Statistics
 
-Area index: [[Probability and statistics/README]]
+Area index: [Probability and statistics](Probability%20and%20statistics/README.md)
 
-1) [[Prior and posterior distribution]]
-2) [[Normal distribution]]
-3) [[Maximum Likelihood Estimation]]
-4) [[Probability and statistics/Convergence in probability]]
-5) [[Homoscedasticity]]
+1) [Prior and posterior distribution](Probability%20and%20statistics/Prior%20and%20posterior%20distribution.md)
+2) [Normal distribution](Probability%20and%20statistics/Normal%20distribution.md)
+3) [Maximum Likelihood Estimation](Probability%20and%20statistics/Maximum%20Likelihood%20Estimation.md)
+4) [Convergence in probability](Probability%20and%20statistics/Convergence%20in%20probability.md)
+5) [Homoscedasticity](Probability%20and%20statistics/Homoscedasticity.md)
 ###### Technical notes
 
-Area index: [[Coding/README]]
+Area index: [Coding](Coding/README.md)
 
 Here I gather notes regarding coding best practices, use of libraries, and in general, practical tips and findings from study.
 
-1. [[Technical notes from general machine learning exercises]] 
-2. [[Technical notes from unsupervised learning exercises]]
-3. [[Technical notes from simulation exercises]]
-4. [[Agentic coding]]
+1. [Technical notes from general machine learning exercises](Coding/Technical%20notes/Technical%20notes%20from%20general%20machine%20learning%20exercises.md) 
+2. [Technical notes from unsupervised learning exercises](Coding/Technical%20notes/Technical%20notes%20from%20unsupervised%20learning%20exercises.md)
+3. [Technical notes from simulation exercises](Coding/Technical%20notes/Technical%20notes%20from%20simulation%20exercises.md)
+4. [Agentic coding](Coding/Technical%20notes/Agentic%20coding.md)
 
 ###### C++
 
-Area index: [[C++/README]]
+Area index: [C++](C++/README.md)
 
 Notes from a C++ course (C++20): data types, control flow, functions, pointers and memory management, classes, and the Standard Template Library.
 

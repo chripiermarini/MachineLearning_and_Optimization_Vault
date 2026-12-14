@@ -74,7 +74,7 @@ $$
 
 Now the line of the simple linear regression model is replaced by a hyperplane of multiple dimensions.
 
-![[Screenshot 2026-07-21 alle 16.29.04.png]]
+![Screenshot 2026-07-21 alle 16.29.04](../../Pictures/Screenshot%202026-07-21%20alle%2016.29.04.png)
 
 To **interpret** the model coefficients, one can imagine that the *average* effect of a specific predictor when the others are fixed. 
 
@@ -103,14 +103,14 @@ It might be possible that the model might take *qualitative* information, not *q
 
 An easy solution to this is the use of *dummy* variables:
 
-![[Screenshot 2026-07-22 alle 10.17.40.png]]
+![Screenshot 2026-07-22 alle 10.17.40](../../Pictures/Screenshot%202026-07-22%20alle%2010.17.40.png)
 
 With more than two levels, we can create multiple dummy variables, as an example:
 
-![[Screenshot 2026-07-22 alle 10.20.49.png]]
+![Screenshot 2026-07-22 alle 10.20.49](../../Pictures/Screenshot%202026-07-22%20alle%2010.20.49.png)
 
 General regression topics:
 
-1) [[Assessing the accuracy of a regression model]]
-2) [[Extensions of the linear model]]
-3) [[General regression-related concepts]]
+1) [Assessing the accuracy of a regression model](../Regression/Assessing%20the%20accuracy%20of%20a%20regression%20model.md)
+2) [Extensions of the linear model](../Regression/Extensions%20of%20the%20linear%20model.md)
+3) [General regression-related concepts](../Regression/General%20regression-related%20concepts.md)

@@ -2,13 +2,13 @@ Tree-based methods are common machine learning methods that can be used for both
 
 They might small and easily interpretable. Main con is that they might not be competitive with the best supervised learning.
 
-*Important caveat*: standard tree-based models might be easily interpretable, but usually their performance might lower than many other standard-level models. It is though to *merge* these type of models together, creating the so-called ***Ensemble models***. That is why usually the model merging techniques like [[Bagging]] or [[Boosting]] are introduced after tree-based models. 
+*Important caveat*: standard tree-based models might be easily interpretable, but usually their performance might lower than many other standard-level models. It is though to *merge* these type of models together, creating the so-called ***Ensemble models***. That is why usually the model merging techniques like [Bagging](../Tree-based%20methods/Bagging.md) or [Boosting](../Tree-based%20methods/Boosting.md) are introduced after tree-based models. 
 ###### Practical example to understand stratification
 
 By observing the data, we might see that we can also divide the predictor space based on values of the predictor themselves.
 
 
-![[Screenshot 2026-07-31 alle 15.46.44.png|478]]
+![Screenshot 2026-07-31 alle 15.46.44|478](../../Pictures/Screenshot%202026-07-31%20alle%2015.46.44.png)
 
 *How can we compute these limits*? Tree-based algorithms are used for that! The main point is that these values are actually well-interpretable.
 
@@ -59,7 +59,7 @@ We usually use the Gini index and the cross-entropy values.
 
 ###### Related topics
 
-- [[Bagging]]
-- [[Random Forest model]]
-- [[Boosting]]
-- [[Bayesian Additive Regression Trees (BART)]]
+- [Bagging](../Tree-based%20methods/Bagging.md)
+- [Random Forest model](../Tree-based%20methods/Random%20Forest%20model.md)
+- [Boosting](../Tree-based%20methods/Boosting.md)
+- [Bayesian Additive Regression Trees (BART)](../Tree-based%20methods/Bayesian%20Additive%20Regression%20Trees%20%28BART%29.md)

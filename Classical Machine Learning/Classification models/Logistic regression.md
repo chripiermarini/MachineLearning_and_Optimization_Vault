@@ -61,7 +61,7 @@ $$p(X) = \frac{e^{\beta_0 + \beta_1 X_1 + \beta_2 X_2 + \dots + \beta_p X_p}}{1 
 
 Usually, sampling more controls than cases reduces the variance of the parameter estimates, but after a ratio of about 5 to 1, the variance reduction flattens out.
 
-![[Screenshot 2026-07-22 alle 19.01.51.png]]
+![Screenshot 2026-07-22 alle 19.01.51](../../Pictures/Screenshot%202026-07-22%20alle%2019.01.51.png)
 
 ##### Logistic regression with more than two classes
 

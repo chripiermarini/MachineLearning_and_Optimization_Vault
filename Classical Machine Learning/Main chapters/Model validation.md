@@ -4,7 +4,7 @@ Recall the distinction between test error and training error: test error is the 
 
 Let's see the below picture:
 
-![[Screenshot 2026-07-26 alle 17.08.00.png]]
+![Screenshot 2026-07-26 alle 17.08.00](../../Pictures/Screenshot%202026-07-26%20alle%2017.08.00.png)
 
 As we increase the model complexity, the fitting of the model on the training set is expected to decrease, as the variance of the model increases. Still, as we already discussed, there is a bias-variance tradeoff to take into account, hence as the variance of the model increases, the bias decreases (as the model has more degrees of freedom which can lead to a better fitting on the existing data).
 
@@ -17,7 +17,7 @@ The choice from the dataset is at random (the order is not important, and hence 
 
 The *validation set approach* (or validation against multiple sets) has a two-fold function. The first one is that allows to estimate the actual test error that we should receive (as already explained). The second one is that it might be used to allow the perfect choice of hyperparameters of the model.
 
-![[Screenshot 2026-07-26 alle 17.22.14.png|697]]
+![Screenshot 2026-07-26 alle 17.22.14|697](../../Pictures/Screenshot%202026-07-26%20alle%2017.22.14.png)
 
 The validation-set approach has two specific drawbacks, though:
 
@@ -29,6 +29,6 @@ Both issues are amplified with smaller datasets: less data for training makes pr
 
 There are multiple possible validation techniques, which are describing in the following:
 
-1. [[K-fold Cross-validation|LOOCV (Leave-one out Cross Validation)]] (covered as a special case of K-fold CV)
-2. [[K-fold Cross-validation]]
-3. [[Bootstrap method]] (this one is primarily used to assess the variance of a specific statistic using simulation)
+1. [LOOCV (Leave-one out Cross Validation)](../Model%20validation%20techniques/K-fold%20Cross-validation.md) (covered as a special case of K-fold CV)
+2. [K-fold Cross-validation](../Model%20validation%20techniques/K-fold%20Cross-validation.md)
+3. [Bootstrap method](../Model%20validation%20techniques/Bootstrap%20method.md) (this one is primarily used to assess the variance of a specific statistic using simulation)

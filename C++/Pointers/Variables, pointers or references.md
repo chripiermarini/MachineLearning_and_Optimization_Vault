@@ -1,4 +1,4 @@
-We saw in [[Passing values to a function]] that it is possible that a function is provided a copy of the variable, a reference or a pointer of the value. It is therefore interesting to understand when to use which one. 
+We saw in [Passing values to a function](../Functions/Passing%20values%20to%20a%20function.md) that it is possible that a function is provided a copy of the variable, a reference or a pointer of the value. It is therefore interesting to understand when to use which one. 
 
 The rule of choice is actually kinda straightforward:
 

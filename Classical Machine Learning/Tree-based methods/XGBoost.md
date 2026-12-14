@@ -16,6 +16,6 @@ The model benefits from multiple mathematical properties tied to the learning pa
 2) *Cache-aware access*:
 3) *Blocks for Out-of-core*:
 
-Reference: Chen & Guestrin (2016), *"XGBoost: A Scalable Tree Boosting System"*, arXiv:1603.02754. [[XGBoost-paper.pdf]] 
+Reference: Chen & Guestrin (2016), *"XGBoost: A Scalable Tree Boosting System"*, arXiv:1603.02754. [XGBoost-paper.pdf](../../Papers/XGBoost-paper.pdf) 
 
 IBM explanation on XGBoost [here](https://www.ibm.com/think/topics/xgboost). 

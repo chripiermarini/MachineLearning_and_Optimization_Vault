@@ -11,4 +11,4 @@ $$
 
 The usual graph of the Normal distribution is the following:
 
-![[Normal_Distribution_PDF.svg.webp]]
+![Normal_Distribution_PDF.svg](../Pictures/Normal_Distribution_PDF.svg.webp)

@@ -18,9 +18,9 @@ Critically important is to define the concept of *state*, as a summary of the ov
 Most of the reinforcement methods of the book involve the estimation of the value function, even though not all of the state of the art algorithms require to do so. Evolutionary methods, such as genetic algorithms, genetic programming, simulated annealing, apply multiple static policies each interacting over and extended period of time with a separate instance of the environment. The policies that obtain the most reward are carried over to the next generation of policies (as well as random variations of them), and the process repeats. Those work well when the search space of the policies is narrow and we do not have information of the environment.
 
 Related topics:
-- [[Exploitation vs exploration]]
-- [[Finite Markov Decision processes]]
-- [[Incremental computation of rewards]]
-- [[Action-value method]]
-- [[K-armed bandit problem]]
-- [[Partially Observable Markov decision process]]
+- [Exploitation vs exploration](Exploitation%20vs%20exploration.md)
+- [Finite Markov Decision processes](Finite%20Markov%20Decision%20processes.md)
+- [Incremental computation of rewards](Incremental%20computation%20of%20rewards.md)
+- [Action-value method](Action-value%20method.md)
+- [K-armed bandit problem](K-armed%20bandit%20problem.md)
+- [Partially Observable Markov decision process](Partially%20Observable%20Markov%20decision%20process.md)

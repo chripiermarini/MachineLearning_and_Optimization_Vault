@@ -7,7 +7,7 @@ Main library for ML algorithms implementation and computation.
 Topics below
 # Arrays
 
-Arrays in **JAX** are immutable objects. One can create an array through the *JAX.numpy* API, or maybe going even more lower level (better control is required) with the *JAX.lax* API. Operations through the [[NumPy]] API are quite similar to the normal [[NumPy]] library. 
+Arrays in **JAX** are immutable objects. One can create an array through the *JAX.numpy* API, or maybe going even more lower level (better control is required) with the *JAX.lax* API. Operations through the [NumPy](NumPy.md) API are quite similar to the normal [NumPy](NumPy.md) library. 
 
 One cannot modify an array, but it can create faster another one from an existing array through the `.at()` method. One can either select a specific element by providing the index of the element to modify, or even slicing a matrix by inputting a range. Still, as JAX is optimised for computation, JAX does not raise errors. 
 

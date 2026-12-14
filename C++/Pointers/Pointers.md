@@ -17,7 +17,7 @@ ptr = &a; // In order to state that ptr contains the address of the variable 'a'
 
 Pointers are variable themselves! Hence, also pointers have their own memory address. 
 
-![[Pasted image 20261022101519.png]]
+![Pasted image 20261022101519](../../Pictures/Pasted%20image%2020261022101519.png)
 
 Another full code snippet below:
 

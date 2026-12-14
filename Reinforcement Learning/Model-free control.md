@@ -3,14 +3,14 @@ Tags:
 - #reinforcement-learning-model 
 - #model-free
 
-We studied in [[Model-free prediction]] the techniques that allow us to understand value functions in future state in model-free scenarios. The idea now is to understand how to compute the optimal policy (behaviour) in this scenario.
+We studied in [Model-free prediction](Model-free%20prediction.md) the techniques that allow us to understand value functions in future state in model-free scenarios. The idea now is to understand how to compute the optimal policy (behaviour) in this scenario.
 
 There are two main paradigms:
 
 1) *On-policy* learning, learning about policy $\pi$ from experience sampled from policy itself;
 2) *Off-policy* learning from experience sampled from $\mu$ (in general, other agents).
 
-As we saw in [[Dynamic programming]], we alternated policy evaluation and policy improvement; we now do the same in model-free scenarios.
+As we saw in [Dynamic programming](Dynamic%20programming.md), we alternated policy evaluation and policy improvement; we now do the same in model-free scenarios.
 
 # Monte Carlo control
 
@@ -45,7 +45,7 @@ In this scenario, the initial value of the *action-state value function* does no
 GLIE Monte-Carlo control converges to the optimal action-value.
 # Temporal Difference learning
 
-Lower variance, **online** and incomplete sequences, as we saw in [[Model-free prediction]]. If we try TD learning instead of MC directly, we can improve our policy at every single step. 
+Lower variance, **online** and incomplete sequences, as we saw in [Model-free prediction](Model-free%20prediction.md). If we try TD learning instead of MC directly, we can improve our policy at every single step. 
 
 This algorithm is called **SARSA.**
 ##### SARSA

@@ -100,7 +100,7 @@ Third component is the **variance of the irreducible error**.
 
 For an in-depth explanation of the Bias-Variance error please check the below screenshot from *Elements of Statistical learning*. 
 
-![[Screenshot 2026-07-13 alle 16.47.17.png]]
+![Screenshot 2026-07-13 alle 16.47.17](../../Pictures/Screenshot%202026-07-13%20alle%2016.47.17.png)
 
 On a practical note, please see the following:
 
@@ -139,8 +139,8 @@ $$
 
 We now look at a graphical representation of the K-nearest neighbors procedure in two dimensions. The black curve represent the *contour*.
 
-![[Screenshot 2026-07-13 alle 22.38.44.png|697]]
+![Screenshot 2026-07-13 alle 22.38.44|697](../../Pictures/Screenshot%202026-07-13%20alle%2022.38.44.png)
 
 The choice of the number of K nearest neighbors is part of the tuning of the model.
 
-![[Screenshot 2026-07-13 alle 22.42.56.png]]
+![Screenshot 2026-07-13 alle 22.42.56](../../Pictures/Screenshot%202026-07-13%20alle%2022.42.56.png)

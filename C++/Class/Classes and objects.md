@@ -4,9 +4,9 @@ Objects on the stack are only temporary, and they get deleted as soon as the sco
 
 Creating an object on the heap, you have to manage pointers to access these objects, and furthermore you have to manage its creation and deletion using the `new` and `delete` keywords. 
 
-In C++, you can [[Operator overloading]].
+In C++, you can [Operator overloading](Operator%20overloading.md).
 ## Data and function members
 
 Data members hold object state, and function members define behaviour of the objects. Member can be public, private or protected.
 
-Please see [[Class/Constructors and destructors]].
+Please see [Constructors and destructors](Constructors%20and%20destructors.md).

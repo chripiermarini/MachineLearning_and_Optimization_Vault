@@ -33,6 +33,6 @@ The important feature of the Lasso regression is that it induces *sparsity*. In 
 
 In the below figure, we can see the difference between the Ridge and Lasso regression from a mathematical optimization point of view. Given that we have two different feasibility regions (the first one being a square - due to module operator, and the second one being a circle being the square operator), we see that in order to get a set of parameters which is feasible for our new regularization constraints we have to move away from the true minimum of the RSS until we touch the blue region.
 
-![[Screenshot 2026-07-30 alle 11.55.14.png]]
+![Screenshot 2026-07-30 alle 11.55.14](../../Pictures/Screenshot%202026-07-30%20alle%2011.55.14.png)
 
 ***No golden rule to use one over the other!***

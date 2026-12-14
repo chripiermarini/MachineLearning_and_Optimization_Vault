@@ -4,8 +4,8 @@ Useful links:
 
 - [learncpp](https://www.learncpp.com/)
 - [cppreference](https://en.cppreference.com/)
-- [[cstdio]]
-- [[General information (specific to course)]]
+- [cstdio](Libraries/cstdio.md)
+- [General information (specific to course)](utils/General%20information%20%28specific%20to%20course%29.md)
 
 ###### Folders
 

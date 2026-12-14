@@ -24,7 +24,7 @@ Read and write capabilities, multi-pass, and move forward or backward. Doubly li
 ###### Random access iterator
 Read and write anywhere, supporting multiple passes and able to access any element by index. The most powerful type of iterators. Suitable for vectors and arrays.
 
-![[Pasted image 20261030113522.png]]
+![Pasted image 20261030113522](../../Pictures/Pasted%20image%2020261030113522.png)
 
 ###### Important iterator functions
 The most important functions that return iterators are definetely `.begin()` and `.end()`. The first function returns an iterator to the beginning of the container, while the second function return an iterator to the slot **past the last element** of the container. These two functions are available for all containers in the STL. 

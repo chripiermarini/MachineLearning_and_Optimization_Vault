@@ -12,7 +12,7 @@ The *p-value* is **the smallest level at which we can reject the Null hypothesis
 
 The graph that explains the decision is the following:
 
-![[Pasted image 20261203162002.png]]
+![Pasted image 20261203162002](../Pictures/Pasted%20image%2020261203162002.png)
 
 1) If the p-value is smaller or equal than the significativity, the sign falls in the Rejection region. Hence, **we have evidence from the data distribution against the null hypothesis, and we reject it.** It basically represents the probability of such an extreme scenario can happen, given the null hypothesis is true. 
 2) If the p-value is higher, the significativity level falls in the not rejection category: we cannot say anything against the null hypothesis. 

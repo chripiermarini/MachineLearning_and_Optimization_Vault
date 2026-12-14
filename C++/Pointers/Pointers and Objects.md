@@ -83,4 +83,4 @@ int main() {
 }
 ```
 
-Where is the improvement? Please see [[Heap and stack]]
+Where is the improvement? Please see [Heap and stack](../Memory%20management/Heap%20and%20stack.md)

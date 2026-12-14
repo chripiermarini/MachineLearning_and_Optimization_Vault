@@ -1,4 +1,4 @@
-Personal summary of the ideas presented in [[HowtoReadPaper.pdf]]. A useful framework to revisit periodically, especially when approaching a new research area.
+Personal summary of the ideas presented in HowtoReadPaper.pdf. A useful framework to revisit periodically, especially when approaching a new research area.
 #### Core idea
 
 Not every paper deserves the same level of attention. Reading should be progressive: invest more time only if the paper proves valuable after the previous pass.

@@ -19,10 +19,10 @@ Important note for *unordered containers*, which are associative containers wher
 
 ### Container adapters
 
-Container adapters modify the interface that connects with existing containers. The most common examples are [[Queues and stacks]].
+Container adapters modify the interface that connects with existing containers. The most common examples are [Queues and stacks](Queues%20and%20stacks.md).
 
 ###### Important functions
-1) [[Pop back]]
-2) [[Pop front]]
-3) [[Push back]]
-4) [[Push front]]
+1) [Pop back](Pop%20back.md)
+2) [Pop front](Pop%20front.md)
+3) [Push back](Push%20back.md)
+4) [Push front](Push%20front.md)

@@ -32,12 +32,12 @@ $$
 $$
 A point is said to be *Pareto optimal* if there is no point that dominates it. The set of Pareto optimal points forms the *Pareto frontier*, all these points lie in the image space of the multidimensional objective function. There can be multiple ways to generate the Pareto front, that would be explained in the following sections.
 
-![[Screenshot 2026-08-19 alle 11.52.53.png|485]]
+![Screenshot 2026-08-19 alle 11.52.53|485](../../Pictures/Screenshot%202026-08-19%20alle%2011.52.53.png)
 
 
 We show below the difference between the image space of the mono dimensional objective function versus the multi dimensional one. In the first case, the optimal is just a point (the optimal one, might not be the only one but we assume this for the example below). In the multi-objective optimization framework, the lower area of the search space represents the Pareto front.
 
-![[Screenshot 2026-08-19 alle 11.50.07.png|444]]
+![Screenshot 2026-08-19 alle 11.50.07|444](../../Pictures/Screenshot%202026-08-19%20alle%2011.50.07.png)
 
 
 ### Constraint-based methods for MOO
@@ -83,4 +83,4 @@ $$
 \end{equation}
 $$
 
-![[Screenshot 2026-08-19 alle 12.32.36.png]]
+![Screenshot 2026-08-19 alle 12.32.36](../../Pictures/Screenshot%202026-08-19%20alle%2012.32.36.png)

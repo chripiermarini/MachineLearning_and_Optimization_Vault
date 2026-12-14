@@ -13,4 +13,4 @@ Another good practice would be to apply fitting on multiple distributions at the
 
 TODO: small refresher on Gamma, Exponential, Weibull and Normal/Gaussian distribution.
 
-[[SimPy]]
+[SimPy](../SimPy.md)

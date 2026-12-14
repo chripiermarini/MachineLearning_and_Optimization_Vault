@@ -1,11 +1,11 @@
 
-![[Pasted image 20261023094706.png]]
+![Pasted image 20261023094706](../../Pictures/Pasted%20image%2020261023094706.png)
 
 C++ allows for direct control over memory, which both an opportunity and a responsability at the same time, and pointers play a crucial role to manage memory effectively over time. To do so, it is mandatory to fully understand the memory model of a C++ program, which are the stack and the heap. 
 
 The *stack* is a region of memory which addresses, automatic variable and function parameters are stored. It is ordered as a LIFO logic (last-in, first-out). It is limited in size, while also being fast and efficient at the same time. When too many values are stored inside the stack, you can end-up with the infamous **stack overflow**. 
 
-The *heap* is a larger area of the memory model of C++, which is used for dynamic memory allocation. Unlike the stack, memory on the heap is dynamically managed. Memory on the heap can be allocated using the `new` operator (used in the examples in [[Pointers and Objects]]), and deallocated using the `delete` keyword. The heap is used to create objects and data structures that persist beyond the scope of a function. 
+The *heap* is a larger area of the memory model of C++, which is used for dynamic memory allocation. Unlike the stack, memory on the heap is dynamically managed. Memory on the heap can be allocated using the `new` operator (used in the examples in [Pointers and Objects](../Pointers/Pointers%20and%20Objects.md)), and deallocated using the `delete` keyword. The heap is used to create objects and data structures that persist beyond the scope of a function. 
 
 **What are the risks with manually allocated memory?**
 

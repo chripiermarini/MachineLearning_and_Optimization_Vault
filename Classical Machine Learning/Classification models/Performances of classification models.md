@@ -7,7 +7,7 @@ Whatever it is the algorithm that we apply for classification, we still need to 
 
 2) *Confusion matrix*: a tabular display of 2x2 dimensions in the binary case, where we display the record counts by their predicted and actual classification status. In simpler terms, we state how many true positives and negatives the model properly exposed, as well as the false positives (predicted positives but actually negatives) and false negatives we have. From this table, other metrics can be then displayed:
 
-	![[Screenshot 2026-07-23 alle 11.03.44.png|626]]
+	![Screenshot 2026-07-23 alle 11.03.44|626](../../Pictures/Screenshot%202026-07-23%20alle%2011.03.44.png)
 
 	In this table, other measurements are also displayed, which can be of variable importance. Specifically, it might be very important to correctly specify which data belongs to a 'rare class' (i.e. a class in which we a smaller amount of samples w.r.t the others).
 	
@@ -43,7 +43,7 @@ $$ It basically represents the harmonic mean applied on the main classification 
 5) We finally repeat such procedure for all values from $t=0$ to $t=1$. 
 
 
-![[Screenshot 2026-08-06 alle 16.30.21.png|549]]
+![Screenshot 2026-08-06 alle 16.30.21|549](../../Pictures/Screenshot%202026-08-06%20alle%2016.30.21.png)
 
 
 *Why do we model the ROC in this manner?* 

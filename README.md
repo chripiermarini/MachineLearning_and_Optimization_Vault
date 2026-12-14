@@ -68,15 +68,15 @@ Area index: [C++](C++/README.md)
 Notes from a C++ course (C++20): data types, control flow, functions, pointers and memory management, classes, and the Standard Template Library.
 
 ----
-#### List of resources
+## List of resources
 
-###### Machine learning
+### Machine learning
 
 1) [An introduction to statistical learning](https://www.statlearning.com/)
 2) [The Elements of Statistical Learning](https://www.sas.upenn.edu/~fdiebold/NoHesitations/BookAdvanced.pdf)
 3) [Hands-on Machine learning book](http://14.139.161.31/OddSem-0822-1122/Hands-On_Machine_Learning_with_Scikit-Learn-Keras-and-TensorFlow-2nd-Edition-Aurelien-Geron.pdf)
 
-###### Mathematical optimization
+### Mathematical optimization
 
 1) *Operations Research: Applications and Algorithms* (2004), by W. L. Winston (entry-level book)
 2) *Algorithms for optimization*, Kochenderfer
@@ -86,19 +86,19 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 6) [*Convex optimization* by Vandenberghe and Boyd](https://github.com/ShiqinHuo/Numerical-Optimization-Books/blob/master/Convex%20Optimization%20Boyd.pdf)
 7) [*Multi-objective optimization* by Kalyanmoy Deb](https://books.google.lu/books?hl=it&lr=&id=N-1hWMNUa2EC&oi=fnd&pg=PR2&dq=multiobjective+optimization&ots=eFJBUq0M5Z&sig=xUqydfeGsRLYOzRoGNbViZRonEE&redir_esc=y#v=onepage&q&f=false)
 
-###### Reinforcement learning
+### Reinforcement learning
 
 1) [Reinforcement learning: an introduction (2nd Ed.)](http://incompleteideas.net/book/the-book-2nd.html)
 2) _Dynamic Programming and Optimal Control_ by Bertsekas
-###### Statistics
+### Statistics
 1) [All of Statistics - Wassermann](https://egrcc.github.io/docs/math/all-of-statistics.pdf)
-###### Coding notes and best practices
+### Coding notes and best practices
 
 1) [The missing Semester of your CS education](https://missing.csail.mit.edu/)
 2) *Clean code* and *Refactoring* by the gang of four.
 3) [The JAX official documentation](https://docs.jax.dev/en/latest/index.html)
 
-###### C++
+### C++
 
 1) [learncpp](https://www.learncpp.com/)
 2) [cppreference](https://en.cppreference.com/)

@@ -1,23 +1,81 @@
 Notes on C++, imported from the separate `C-Notes` vault. They follow a C++ course (C++20, standard library from C++11 onwards).
 
+See also: [Coding](../Coding/README.md), the notes on Python, its libraries and coding best practices.
+
 Useful links:
 
 - [learncpp](https://www.learncpp.com/)
 - [cppreference](https://en.cppreference.com/)
-- [cstdio](Libraries/cstdio.md)
-- [General information (specific to course)](utils/General%20information%20%28specific%20to%20course%29.md)
 
-###### Folders
+###### Main chapters
 
-- `General/`: compiling, constants, qualifiers, enumerations, first lecture.
-- `Data types/`: basic types, `auto`, casting, promotions, type aliases, `size_t`.
-- `Control flow/`: if, switch, ternary operator, loops, iterators.
-- `Functions/`: writing functions, passing values, return types, overloading, default arguments.
-- `Arrays/`: arrays, strings, vectors.
-- `Pointers/`: pointers, references, smart pointers, pointers and arrays/objects.
-- `Memory management/`: heap and stack.
-- `Class/`: classes and objects, members, constructors and destructors, operator overloading, structures.
-- `Code files management/`: namespaces, module imports, pre-processor directives.
-- `STL/`: containers, iterators, algorithms, functors, templates, queues and stacks.
-- `Libraries/`: notes on specific headers.
-- `utils/`: course-specific information.
+1) Getting started (`General/`)
+	- [Course information](General/Course%20information.md)
+	- [First lecture](General/First%20lecture.md)
+	- [Compiling your code](General/Compiling%20your%20code.md)
+	- [Constants](General/Constants.md)
+	- [Qualifiers](General/Qualifiers.md)
+	- [Enumerations and Enum classes](General/Enumerations%20and%20Enum%20classes.md)
+	- [Mathematical operations in C++](General/Mathematical%20operations%20in%20C++.md)
+2) Data types (`Data types/`)
+	- [Basic data types](Data%20types/Basic%20data%20types.md)
+	- [Various types in C++](Data%20types/Various%20types%20in%20C++.md)
+	- [size_t data type](Data%20types/size_t%20data%20type.md)
+	- [Character vs. C-Style String Representation in C++](Data%20types/Character%20vs.%20C-Style%20String%20Representation%20in%20C++.md)
+	- [Auto keyword](Data%20types/Auto%20keyword.md)
+	- [Type aliases](Data%20types/Type%20aliases.md)
+	- [Promotions](Data%20types/Promotions.md)
+	- [Type casting](Data%20types/Type%20casting.md)
+3) Control flow (`Control flow/`)
+	- [If statement](Control%20flow/If%20statement.md)
+	- [Switch statements](Control%20flow/Switch%20statements.md)
+	- [Ternary Conditional Operator](Control%20flow/Ternary%20Conditional%20Operator.md)
+	- [For loops](Control%20flow/For%20loops.md)
+	- [While loops](Control%20flow/While%20loops.md)
+4) Functions (`Functions/`)
+	- [Functions](Functions/Functions.md)
+	- [Writing function](Functions/Writing%20function.md)
+	- [Passing values to a function](Functions/Passing%20values%20to%20a%20function.md)
+	- [Return types](Functions/Return%20types.md)
+	- [Default arguments](Functions/Default%20arguments.md)
+	- [Function overloading](Functions/Function%20overloading.md)
+5) Arrays and strings (`Arrays/`)
+	- [Arrays](Arrays/Arrays.md)
+	- [Vectors](Arrays/Vectors.md)
+	- [String](Arrays/String.md)
+	- [Adding elements progressively](Arrays/Adding%20elements%20progressively.md)
+6) Pointers and references (`Pointers/`)
+	- [Pointers](Pointers/Pointers.md)
+	- [References](Pointers/References.md)
+	- [Variables, pointers or references](Pointers/Variables,%20pointers%20or%20references.md)
+	- [Pointers and arrays](Pointers/Pointers%20and%20arrays.md)
+	- [Position using pointers](Pointers/Position%20using%20pointers.md)
+	- [Pointers to void](Pointers/Pointers%20to%20void.md)
+	- [Pointers and Objects](Pointers/Pointers%20and%20Objects.md)
+	- [Smart pointers](Pointers/Smart%20pointers.md)
+7) Memory management (`Memory management/`)
+	- [Memory management in C++](Memory%20management/Memory%20management%20in%20C++.md)
+	- [Heap and stack](Memory%20management/Heap%20and%20stack.md)
+8) Classes (`Class/`)
+	- [Structures](Class/Structures.md)
+	- [Classes and objects](Class/Classes%20and%20objects.md)
+	- [Access specifiers](Class/Access%20specifiers.md)
+	- [Class members](Class/Class%20members.md)
+	- [Constructors and destructors](Class/Constructors%20and%20destructors.md)
+	- [Operator overloading](Class/Operator%20overloading.md)
+9) Organizing code in files (`Code files management/`)
+	- [Pre-processor and directives](Code%20files%20management/Pre-processor%20and%20directives.md)
+	- [Namespace](Code%20files%20management/Namespace.md)
+	- [Module imports](Code%20files%20management/Module%20imports.md)
+10) The Standard Template Library (`STL/`)
+	- [The Standard Template Library](STL/The%20Standard%20Template%20Library.md)
+	- [Templates](STL/Templates.md)
+	- [Containers](STL/Containers.md)
+		- [Push back](STL/Push%20back.md), [Push front](STL/Push%20front.md), [Pop back](STL/Pop%20back.md), [Pop front](STL/Pop%20front.md)
+		- [Queues and stacks](STL/Queues%20and%20stacks.md)
+	- [Iterator basics](STL/Iterator%20basics.md)
+	- [Iterators](STL/Iterators.md)
+	- [Algorithms](STL/Algorithms.md)
+	- [Functors](STL/Functors.md)
+11) Libraries (`Libraries/`)
+	- [cstdio](Libraries/cstdio.md)

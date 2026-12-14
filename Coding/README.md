@@ -1,5 +1,7 @@
 Notes on coding: Python, libraries, best practices and practical findings from study.
 
+See also: [C++](../C++/README.md), the notes on C++ (data types, pointers and memory, classes, STL).
+
 ###### Python
 
 1) [args and kwargs](args%20and%20kwargs.md)

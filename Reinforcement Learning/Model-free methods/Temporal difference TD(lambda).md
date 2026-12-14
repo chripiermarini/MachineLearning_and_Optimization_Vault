@@ -1,5 +1,5 @@
 
-![Screenshot 2026-12-02 alle 15.44.24|397](../Pictures/Screenshot%202026-12-02%20alle%2015.44.24.png)
+![Screenshot 2026-12-02 alle 15.44.24|397](../../Pictures/Screenshot%202026-12-02%20alle%2015.44.24.png)
 
 So far we have seen the that Temporal Difference learning allows to compute an estimate of the expected return based on the value function in the future state. But why limiting only to one step?
 

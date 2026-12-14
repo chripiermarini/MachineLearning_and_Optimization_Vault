@@ -19,8 +19,8 @@ Most of the reinforcement methods of the book involve the estimation of the valu
 
 Related topics:
 - [Exploitation vs exploration](Exploitation%20vs%20exploration.md)
-- [Finite Markov Decision processes](Finite%20Markov%20Decision%20processes.md)
+- [Finite Markov Decision processes](../Markov%20Decision%20Processes/Finite%20Markov%20Decision%20processes.md)
 - [Incremental computation of rewards](Incremental%20computation%20of%20rewards.md)
 - [Action-value method](Action-value%20method.md)
 - [K-armed bandit problem](K-armed%20bandit%20problem.md)
-- [Partially Observable Markov decision process](Partially%20Observable%20Markov%20decision%20process.md)
+- [Partially Observable Markov decision process](../Markov%20Decision%20Processes/Partially%20Observable%20Markov%20decision%20process.md)

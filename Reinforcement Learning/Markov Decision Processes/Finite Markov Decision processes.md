@@ -6,7 +6,7 @@ We could also begin from the multi-armed bandit problems, which simplify the rei
 
 Markov decision processes are a straightforward framework of the problem of learning by reaching a goal. The learner and decision maker is called *agent*, and everything it interacts with is called *environment*. They interact continuously, since the agent interacts with the environment, and the environment produces a reward to the agent. From an ontological point of view, we should always consider anything that it is outside of control from the agent as part of the environment. As an example, for a human agent we should always consider the skeleton, heart rate, and other features outside of his arbitrary control as part of the environment.
 
-![Screenshot 2026-08-18 alle 14.46.29|664](../Pictures/Screenshot%202026-08-18%20alle%2014.46.29.png)
+![Screenshot 2026-08-18 alle 14.46.29|664](../../Pictures/Screenshot%202026-08-18%20alle%2014.46.29.png)
 
 From figure, we can see that the MDP starts from the agent choosing a specific action $a_t$ (action at time $t$) which affects the environment. Given the current state $S_t$ of the environment, a reward $R_t$ is provided to the agent. Furthermore, the action changes the environment as well, transitioning from state $S_t$ to $S_{t+1}$. The cycle then continues, and the sequence of states, actions and rewards taken is called *trajectory*.
 

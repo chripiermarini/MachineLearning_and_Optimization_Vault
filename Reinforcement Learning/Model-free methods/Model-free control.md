@@ -10,7 +10,7 @@ There are two main paradigms:
 1) *On-policy* learning, learning about policy $\pi$ from experience sampled from policy itself;
 2) *Off-policy* learning from experience sampled from $\mu$ (in general, other agents).
 
-As we saw in [Dynamic programming](Dynamic%20programming.md), we alternated policy evaluation and policy improvement; we now do the same in model-free scenarios.
+As we saw in [Dynamic programming](../Dynamic%20programming/Dynamic%20programming.md), we alternated policy evaluation and policy improvement; we now do the same in model-free scenarios.
 
 # Monte Carlo control
 

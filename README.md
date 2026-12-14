@@ -35,13 +35,18 @@ The Machine Learning section is religiously built upon the [Introduction to Stat
 
 Area index: [Optimization](Optimization/README.md)
 
-1) [Elements of multi-objective optimization](Optimization/Multiobjective%20optimization/Elements%20of%20multi-objective%20optimization.md)
+1) [Convex optimization](Optimization/Convex%20optimization/)
+2) [Multi-objective optimization](Optimization/Multiobjective%20optimization/)
 ### Reinforcement learning
 
 Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 
-1) [Reinforcement Learning overview](Reinforcement%20Learning/Reinforcement%20Learning%20overview.md)
-2) [Finite Markov Decision processes](Reinforcement%20Learning/Finite%20Markov%20Decision%20processes.md)
+1) [Introduction](Reinforcement%20Learning/Introduction/)
+2) [Markov Decision Processes](Reinforcement%20Learning/Markov%20Decision%20Processes/)
+3) [Dynamic programming](Reinforcement%20Learning/Dynamic%20programming/)
+4) [Model-free methods](Reinforcement%20Learning/Model-free%20methods/)
+5) [Approximate solution methods](Reinforcement%20Learning/Approximate%20solution%20methods/)
+6) [Code](Reinforcement%20Learning/Code/)
 
 ### Statistics
 

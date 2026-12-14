@@ -8,7 +8,7 @@ There are three main topics regarding this entire topic:
 
 From [Value function approximation](Value%20function%20approximation.md), we knew that a specific action-state value function can be approximated or substituted by another function which can compute an estimate of the reward given a new reward - state pair which we haven't explored before.
 
-In this new [Model-free control](Model-free%20control.md) approach, we will parametrize the policy, rather than the value function:
+In this new [Model-free control](../Model-free%20methods/Model-free%20control.md) approach, we will parametrize the policy, rather than the value function:
 
 $$
 \pi_{\theta}(s,a) = \mathbb{P}[a | s, \theta]

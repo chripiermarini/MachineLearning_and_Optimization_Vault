@@ -1,8 +1,10 @@
-This is a personal Obsidian folder containing all my personal notes regarding Machine Learning, Optimization and various applied mathematics topics.
+# Machine Learning and Optimization Notes
 
-In the following, I will put some hyperlinks referring to the main topics of each field. A full list of resources is available below.
+My personal study notes on Machine Learning, Optimization, Reinforcement Learning, Probability and Statistics, and programming (Python and C++).
 
-The vault is organized in six areas, each one with its own folder and README:
+Below, each area lists its main chapters, with a link to its full index. The books and courses the notes are based on are listed at the end.
+
+The notes are organized in six areas, each one with its own folder and README:
 
 - [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
 - [Optimization](Optimization/README.md)

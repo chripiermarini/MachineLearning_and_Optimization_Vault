@@ -18,14 +18,12 @@ The notes are organized in six areas, each one with its own folder and README:
 `Papers/` and `Pictures/` are kept at the top level and shared by all areas.
 See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the paper-reading method.
 
-
 > [!NOTE]
 > A few disclaimers:
 >
 > - These notes are written by hand. The only exception is the script that generates the graph of the Obsidian vault above, which was written with Claude's help. The notes may still contain errors, and I would appreciate any corrections.
 > - The notes cover the topics I wanted to understand *deeply* since I started writing them in June 2026. For example, there are only a few notes on Optimization methods, even though I hold a Ph.D. in that field.
 > - **Understanding ≠ knowing how to apply.** This repository only contains the theory. The deliberate practice that goes with it, both additional notes and code (such as Jupyter notebooks implementing these concepts), is kept in seperate private repos in my GitHub, and hence not included here 😄
-
 
 ### Classical Machine learning
 
@@ -106,6 +104,7 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 
 1) [Reinforcement learning: an introduction (2nd Ed.)](http://incompleteideas.net/book/the-book-2nd.html)
 2) _Dynamic Programming and Optimal Control_ by Bertsekas
+3) [David Silver's Reinforcement Learning course for UCL](https://www.youtube.com/watch?v=2pWv7GOvuf0&list=PLzuuYNsE1EZAXYR4FJ75jcJseBmo4KQ9-) 
 ### Statistics
 1) [All of Statistics - Wassermann](https://egrcc.github.io/docs/math/all-of-statistics.pdf)
 ### Coding notes and best practices

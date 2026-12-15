@@ -89,4 +89,23 @@ $$
 Q(S,A) \leftarrow Q(S,A) + \alpha \left[R + \gamma\max_{a}Q(S',a) - Q(S,A)\right]
 $$
  
-This simple modification directly approximates $q_*$ the optimal action-value function and dramatically simplifies the analysis of the algorithm and enables convergence proofs
+This simple modification directly approximates $q_*$ the optimal action-value function and dramatically simplifies the analysis of the algorithm and enables convergence proofs.
+
+**Why is Q-learning an off-policy algorithm?**
+
+The difference resides in *which policy appears in the target of the update*. SARSA, for its update, uses the actual action which we know will be choose in the subsequent state $S'$:
+
+$$
+q_{\pi}(s,a) = \mathbb{E}[ R + \gamma q_{\pi}(s',a') | A' \sim \pi(\cdot|s')].
+$$
+
+The above equation states that the action of the update is the action chose by the *behaviour* policy. In this case, the target policy is the actual behaviour policy, hence SARSA is on-policy.
+
+On the other hand, the target policy which appears in Q-learning is the *greedy* policy, that is the policy that chooses the action at highest $Q(s,a)$ value:
+
+$$
+q_{\pi}(s,a) = \mathbb{E}[ R + \gamma \max_{a}q_{\pi}(s',a)].
+$$
+This is the Bellman's equation: the target policy *is not* the behaviour policy. Hence, Q-learning is considered off-policy.
+
+[[Off-policy vs On-policy]]

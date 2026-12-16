@@ -27,7 +27,7 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 
 ### Linear algebra
 
-Area index: [Linear algebra](Linear algebra/README)
+Area index: [README](Linear%20algebra/README.md)
 ### Classical Machine learning
 
 Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)

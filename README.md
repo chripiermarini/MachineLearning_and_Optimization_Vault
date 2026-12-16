@@ -25,6 +25,9 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 > - The notes cover the topics I wanted to understand *deeply* since I started writing them in June 2026. For example, there are only a few notes on Optimization methods, even though I hold a Ph.D. in that field.
 > - **Understanding ≠ knowing how to apply.** This repository only contains the theory. The deliberate practice that goes with it, both additional notes and code (such as Jupyter notebooks implementing these concepts), is kept in seperate private repos in my GitHub, and hence not included here 😄
 
+### Linear algebra
+
+Area index: [Linear algebra](obsidian://open?vault=MachineLearning_and_Optimization_Vault&file=Linear%20algebra%2FREADME)
 ### Classical Machine learning
 
 Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
@@ -84,6 +87,11 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 ----
 ## List of resources
 
+### Linear algebra
+
+1) [Mathematics for Machine Learning](file:///C:/Users/piermarini/Desktop/books/mml-book.pdf)
+2) [Introduction to Linear Algebra](https://github.com/sstd521/Introduction-to-Linear-Algebra-5th-Edition---EE16A/blob/master/Ed%205%2C%20Gilbert%20Strang%20-%20Introduction%20to%20Linear%20Algebra%20(2016%2C%20Wellesley-Cambridge%20Press).pdf) by G. Strang
+3) [Matrix analysis](https://github.com/Kobe972/matrix-analysis/blob/main/matrix%20analysis.pdf) by R. Horn and C. Johnson
 ### Machine learning
 
 1) [An introduction to statistical learning](https://www.statlearning.com/)
@@ -108,11 +116,9 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 ### Statistics
 1) [All of Statistics - Wassermann](https://egrcc.github.io/docs/math/all-of-statistics.pdf)
 ### Coding notes and best practices
-
 1) [The missing Semester of your CS education](https://missing.csail.mit.edu/)
 2) *Clean code* and *Refactoring* by the gang of four.
 3) [The JAX official documentation](https://docs.jax.dev/en/latest/index.html)
-
 ### C++
 
 1) [learncpp](https://www.learncpp.com/)

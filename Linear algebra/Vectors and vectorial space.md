@@ -1,0 +1,22 @@
+Tags:
+- #linear-algebra 
+- #matrix-analisys 
+In mathematics, a **vector** is an element of a vector space. A **vector space** over a field $\mathbb{K}$ is a set $V$ on which the following two operations are defined:
+
+1. **Vector addition**
+   $$+ : V \times V \rightarrow V$$
+2. **Scalar multiplication**
+   $$\cdot : \mathbb{K} \times V \rightarrow V$$
+
+such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \beta \in \mathbb{K}$, the following axioms hold:
+
+| Axiom                                  | Statement                                                                                    |
+| -------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Associativity of addition              | $(\mathbf{u} + \mathbf{v}) + \mathbf{w} = \mathbf{u} + (\mathbf{v} + \mathbf{w})$            |
+| Commutativity of addition              | $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$                                          |
+| Additive identity                      | $\exists\, \mathbf{0} \in V : \mathbf{v} + \mathbf{0} = \mathbf{v}$                          |
+| Additive inverse                       | $\exists\, (-\mathbf{v}) \in V : \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$                    |
+| Compatibility of scalar multiplication | $\alpha \cdot (\beta \cdot \mathbf{v}) = (\alpha \beta) \cdot \mathbf{v}$                    |
+| Multiplicative identity                | $1 \cdot \mathbf{v} = \mathbf{v}$, where $1$ is the identity of $\mathbb{K}$                 |
+| Distributivity over vector addition    | $\alpha \cdot (\mathbf{u} + \mathbf{v}) = \alpha \cdot \mathbf{u} + \alpha \cdot \mathbf{v}$ |
+| Distributivity over field addition     | $(\alpha + \beta) \cdot \mathbf{v} = \alpha \cdot \mathbf{v} + \beta \cdot \mathbf{v}$       |

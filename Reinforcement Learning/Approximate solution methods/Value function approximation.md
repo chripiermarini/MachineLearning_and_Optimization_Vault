@@ -23,3 +23,4 @@ Related topics:
 - [[Incremental prediction algorithms]]
 - [[Control with value function approximation]]
 - [[Batch Reinforcement Learning]]
+- [[Semi-Gradient methods]]

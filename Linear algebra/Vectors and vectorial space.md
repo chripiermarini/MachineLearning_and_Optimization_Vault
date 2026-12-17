@@ -1,6 +1,6 @@
 Tags:
 - #linear-algebra 
-- #matrix-analisys 
+- #matrix-analysis 
 In mathematics, a **vector** is an element of a vector space. A **vector space** over a field $\mathbb{K}$ is a set $V$ on which the following two operations are defined:
 
 1. **Vector addition**
@@ -20,6 +20,7 @@ such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \
 | Multiplicative identity                | $1 \cdot \mathbf{v} = \mathbf{v}$, where $1$ is the identity of $\mathbb{K}$                 |
 | Distributivity over vector addition    | $\alpha \cdot (\mathbf{u} + \mathbf{v}) = \alpha \cdot \mathbf{u} + \alpha \cdot \mathbf{v}$ |
 | Distributivity over field addition     | $(\alpha + \beta) \cdot \mathbf{v} = \alpha \cdot \mathbf{v} + \beta \cdot \mathbf{v}$       |
+|                                        |                                                                                              |
 In practical terms, a vector is a list of numbers, usually written as a *column vector*:
 
 $$
@@ -30,3 +31,11 @@ x = \begin{pmatrix}
 \end{pmatrix}
 $$
 The *unit vector* $e_i$ is a vector of all 0's except entry $i$, which as value 1. This is also called *one-hot vector*.
+
+# Vector subspace
+
+Given a vector space $V$, we can deifne $U \subseteq V$ a *vector subspace* if  U is a vector space operations $+$ and $\cdot$ restricted to $U \times U$ and $\mathbb{R} \times U$. 
+
+Related topics:
+
+- [[Groups (Computer Science)]]

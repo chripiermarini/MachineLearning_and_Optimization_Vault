@@ -1,6 +1,6 @@
 Tags:
 - #linear-algebra
-- #matrix-analisys
+- #matrix-analysis 
 
 Matrices play a vital role in linear algebra. They are widely used to represent systems of linear equations compactly, but they also represent linear functions. 
 
@@ -25,7 +25,7 @@ Matrix multiplication is different. *Element-wise* matrix multiplication exists 
 First, it is mandatory to check that, given two matrices $A \in R^{n \times m}$ and $B \in R^{m \times p}$, the second dimension of the first is equal to the first dimension of the second matrix. Then, the multiplication is done as follows:
 
 $$
-\sum{}
+c_{ij} = \sum_{k = 1}^{m}a_{ik}b_{kj}.
 $$
 
 # Matrix properties
@@ -47,11 +47,47 @@ $$
 3) Multiplication with Identity matrix $I$:
 
 $$ 
-
 \forall A \in R^{m\times n}:
 AI_n = I_mA
-
 $$
 # Inverse and Transpose
 
-Given a matrix $A$, we define $B = A^{-1}$ the *inverse matrix* of $A if and only if $AB = I = BA$. 
+Given a matrix $A$, we define $B = A^{-1}$ the *inverse matrix* of $A if and only if $AB = I = BA$. If one can compute $A^{-1}$, the matrix $A$ is said to be *invertible*. Not all the matrix possess an inverse $A^{-1}$, and does matrices are called *singular*/*noninvertible*.
+
+**Properties of inverse matrices**
+
+$$
+\begin{aligned}
+&AA^{-1} = I = A^{-1}A\\
+&(AB)^{-1} = B^{-1}A^{-1} \\
+& (A + B)^{-1} \neq A^{-1} + B^{-1}
+\end{aligned}
+$$
+On the other hand, given a matrix $A \in R^{n \times m}$, the matrix $B$ is the *transpose* of $A$ if and only if $a_{ij} = b_{ji}, \forall i = 1, \dots, n, j = 1, \dots m$. We define $B = A^T$. We define a matrix *symmetric* if $A^T = A$
+
+Symmetric matrices benefit from a specific property, for which if $A$ and $B$ are two symmetric matrices, then $A + B$ is always symmetric.
+
+**Properties of transpose matrices**
+
+$$
+\begin{aligned}
+&(A^{T})^T = A\\
+&(AB)^{T} = B^{T}A^{T} \\
+& (A + B)^{T} = A^{T} + B^{T}
+\end{aligned}
+$$
+Finally, one important property for symmetric and inverse matrices: $(A^{-1})^{T} = (A^{T})^{-1} = A^{-T}$.
+
+# Final remarks
+
+Computing transpose and inverse matrices appear all over mathematics. In general, if we had a linear system of equation, it is straightforward to compute the solution as 
+
+$$
+Ax=b \rightarrow x^*= A^{-1}b.
+$$
+Of course, to do that we would need $A$ to be invertible, which is often not the case. One can rely then on the *Moore-Penrose pseudo-inverse*, which is computed as follows:
+
+$$
+Ax= b \rightarrow (A^TA)x = A^Tb \rightarrow x^* = (A^TA)^{-1}A^Tb
+$$
+where the component before $b$ is actually the psuedo-inverse matrix. 

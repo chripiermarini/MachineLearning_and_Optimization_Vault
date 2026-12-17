@@ -94,6 +94,10 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 3) [Matrix analysis](https://github.com/Kobe972/matrix-analysis/blob/main/matrix%20analysis.pdf) by R. Horn and C. Johnson
 
 Very useful is the introductory section of the [Probabilistic Machine Learning: an Introduction](https://github.com/probml/pml-book/releases/latest/download/book1.pdf) book by Murphy
+
+### Discrete mathematics
+
+1) [Concrete mathematics: a foundation for comptuer science](https://seriouscomputerist.atariverse.com/media/pdf/book/Concrete%20Mathematics.pdf) by Graham, Knuth et al.
 ### Machine learning
 
 1) [An introduction to statistical learning](https://www.statlearning.com/)

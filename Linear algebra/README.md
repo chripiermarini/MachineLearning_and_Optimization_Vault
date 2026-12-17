@@ -6,4 +6,5 @@ Topics:
 
 - [Matrices](Matrices.md)
 - [Vectors and vectorial space](Vectors%20and%20vectorial%20space.md)
-- 
+- [Groups (Computer Science)](Groups%20(Computer%20Science).md)
+- [[Basis and rank]] 

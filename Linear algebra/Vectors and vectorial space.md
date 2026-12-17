@@ -20,3 +20,13 @@ such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \
 | Multiplicative identity                | $1 \cdot \mathbf{v} = \mathbf{v}$, where $1$ is the identity of $\mathbb{K}$                 |
 | Distributivity over vector addition    | $\alpha \cdot (\mathbf{u} + \mathbf{v}) = \alpha \cdot \mathbf{u} + \alpha \cdot \mathbf{v}$ |
 | Distributivity over field addition     | $(\alpha + \beta) \cdot \mathbf{v} = \alpha \cdot \mathbf{v} + \beta \cdot \mathbf{v}$       |
+In practical terms, a vector is a list of numbers, usually written as a *column vector*:
+
+$$
+x = \begin{pmatrix}
+  x_1 \\
+  x_2 \\
+  x_3
+\end{pmatrix}
+$$
+The *unit vector* $e_i$ is a vector of all 0's except entry $i$, which as value 1. This is also called *one-hot vector*.

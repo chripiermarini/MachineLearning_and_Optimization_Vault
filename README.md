@@ -92,12 +92,14 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 1) [Mathematics for Machine Learning](file:///C:/Users/piermarini/Desktop/books/mml-book.pdf)
 2) [Introduction to Linear Algebra](https://github.com/sstd521/Introduction-to-Linear-Algebra-5th-Edition---EE16A/blob/master/Ed%205%2C%20Gilbert%20Strang%20-%20Introduction%20to%20Linear%20Algebra%20(2016%2C%20Wellesley-Cambridge%20Press).pdf) by G. Strang
 3) [Matrix analysis](https://github.com/Kobe972/matrix-analysis/blob/main/matrix%20analysis.pdf) by R. Horn and C. Johnson
+
+Very useful is the introductory section of the [Probabilistic Machine Learning: an Introduction](https://github.com/probml/pml-book/releases/latest/download/book1.pdf) book by Murphy
 ### Machine learning
 
 1) [An introduction to statistical learning](https://www.statlearning.com/)
 2) [The Elements of Statistical Learning](https://www.sas.upenn.edu/~fdiebold/NoHesitations/BookAdvanced.pdf)
 3) [Hands-on Machine learning book](http://14.139.161.31/OddSem-0822-1122/Hands-On_Machine_Learning_with_Scikit-Learn-Keras-and-TensorFlow-2nd-Edition-Aurelien-Geron.pdf)
-
+4) [Probabilistic Machine Learning](https://github.com/probml/pml-book/releases/latest/download/book1.pdf) by Murphy (also the Advanced topics book is recommended)
 ### Mathematical optimization
 
 1) *Operations Research: Applications and Algorithms* (2004), by W. L. Winston (entry-level book)

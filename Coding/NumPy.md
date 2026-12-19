@@ -3,6 +3,18 @@ Tags:
 - #Python-libraries
 
 In this fil, I will report all the main notes on functions used in NumPy. 
+
+##### random.default_rng(seed)
+
+Generator from which one can generate random array, with given specifics (e.g. matrices/arrays of integers or random variables).
+
+E.g.
+
+```Python
+rng = np.random.default_rng(seed = ...)
+
+matrix = rng.integers(10, size = (4,3))
+```
 ##### random.randn(dim1, dim2, ...)
 It return the sample from the "standard normal" distribution. It is called as `np.random.randn(d0, d1...)` where the arguments are the dimensions of the sample computed. 
 

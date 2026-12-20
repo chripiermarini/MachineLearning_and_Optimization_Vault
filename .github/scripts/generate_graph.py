@@ -6,6 +6,7 @@ Nodes are coloured by area (top-level folder) and sized by number of links.
 
 Usage: python .github/scripts/generate_graph.py [output.svg]
 """
+import math
 import os
 import re
 import sys
@@ -117,6 +118,39 @@ def build_graph():
     return graph
 
 
+def initial_positions(graph):
+    """Start each area in its own sector around the home note.
+
+    From random starting points the spring layout can settle with one area on top
+    of another. Seeding each area in a separate sector, sized by its number of
+    notes, keeps the areas apart; the spring layout then only refines the picture.
+    """
+    groups = {}
+    for n in graph.nodes:
+        if "/" in n:
+            groups.setdefault(n.split("/")[0], []).append(n)
+    order = [a for a in AREAS if a in groups] + sorted(a for a in groups if a not in AREAS)
+    total = sum(len(groups[a]) ** 0.5 for a in order)
+
+    pos, start = {"__centre__": (0.0, 0.0)}, 0.0
+    for n in graph.nodes:
+        if "/" not in n:
+            pos[n] = (0.0, 0.0)  # top-level notes (the home README) sit in the centre
+    for area in order:
+        members = sorted(groups[area])
+        width = 2 * math.pi * len(members) ** 0.5 / total
+        mid = start + width / 2
+        for i, n in enumerate(members):
+            if n == f"{area}/README.md":
+                angle, radius = mid, 0.5
+            else:
+                angle = start + width * (i + 0.5) / len(members)
+                radius = 0.8 + 0.2 * (i % 3)
+            pos[n] = (radius * math.cos(angle), radius * math.sin(angle))
+        start += width
+    return pos
+
+
 def draw(graph):
     # Obsidian-like centre force: a hidden node weakly tied to every note keeps
     # unlinked notes near the rest instead of pushing them to a far ring
@@ -125,7 +159,8 @@ def draw(graph):
         layout.add_edge("__centre__", n, weight=0.08)
     for u, v in graph.edges:
         layout[u][v]["weight"] = 1.0
-    pos = nx.spring_layout(layout, seed=7, k=1.6 / len(layout) ** 0.5, iterations=500, weight="weight")
+    pos = nx.spring_layout(layout, pos=initial_positions(graph), seed=7, k=1.6 / len(layout) ** 0.5,
+                           iterations=500, weight="weight")
     pos.pop("__centre__")
     degree = dict(graph.degree())
 

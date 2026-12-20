@@ -1,6 +1,7 @@
 """Draw the graph of links between the notes of the vault, in the style of Obsidian's graph view.
 
-Each note is a node, and each Markdown link from one note to another is an edge.
+Each note is a node, and each link from one note to another (Markdown link or
+[[wikilink]]) is an edge.
 Nodes are coloured by area (top-level folder) and sized by number of links.
 
 Usage: python .github/scripts/generate_graph.py [output.svg]
@@ -24,6 +25,7 @@ SKIP_DIRS = {".git", ".github", ".obsidian"}
 SKIP_FILES = {"To-add.md"}  # private, not in the repository
 
 AREAS = {  # folder -> (legend label, colour)
+    "Linear algebra": ("Linear algebra", "#ff9e64"),
     "Classical Machine Learning": ("Classical ML", "#7aa2f7"),
     "Optimization": ("Optimization", "#e0af68"),
     "Reinforcement Learning": ("Reinforcement Learning", "#9ece6a"),
@@ -37,6 +39,7 @@ EDGE_COLOUR = "#565f89"
 LABEL_COLOUR = "#c0caf5"
 
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
+WIKILINK = re.compile(r"(?<!!)\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 FENCE = re.compile(r"^\s*(```|~~~)")
 
 
@@ -50,8 +53,24 @@ def list_notes():
     return notes
 
 
-def links_of(note):
-    """Vault paths of the notes that `note` links to (code blocks are ignored)."""
+def resolve_wikilink(name, notes):
+    """Vault path of the note a [[wikilink]] points to, as Obsidian resolves it.
+
+    `[[Note]]` matches a note by file name anywhere in the vault; `[[folder/Note]]`
+    matches by the end of its path. If several notes match, the shortest path wins.
+    """
+    name = name.strip()
+    if not name.endswith(".md"):
+        name += ".md"
+    matches = [n for n in notes if n == name or n.endswith("/" + name)]
+    return min(matches, key=len) if matches else None
+
+
+def links_of(note, notes):
+    """Vault paths of the notes that `note` links to (code blocks are ignored).
+
+    Both Markdown links and Obsidian [[wikilinks]] count.
+    """
     targets, in_fence = [], False
     with open(os.path.join(VAULT, note), encoding="utf-8") as fh:
         for line in fh:
@@ -68,6 +87,10 @@ def links_of(note):
                     continue
                 full = os.path.normpath(os.path.join(VAULT, os.path.dirname(note), path))
                 targets.append(os.path.relpath(full, VAULT).replace("\\", "/"))
+            for name in WIKILINK.findall(line):
+                target = resolve_wikilink(name, notes)
+                if target:
+                    targets.append(target)
     return targets
 
 
@@ -88,7 +111,7 @@ def build_graph():
     graph = nx.Graph()
     graph.add_nodes_from(notes)
     for note in notes:
-        for target in links_of(note):
+        for target in links_of(note, notes):
             if target in graph and target != note:
                 graph.add_edge(note, target)
     return graph

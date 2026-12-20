@@ -6,8 +6,9 @@ My personal study notes on Machine Learning, Optimization, Reinforcement Learnin
 
 Below, each area lists its main chapters, with a link to its full index. The books and courses the notes are based on are listed at the end.
 
-The notes are organized in six areas, each one with its own folder and README:
+The notes are organized in seven areas, each one with its own folder and README:
 
+- [Linear algebra](Linear%20algebra/README.md)
 - [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
 - [Optimization](Optimization/README.md)
 - [Reinforcement Learning](Reinforcement%20Learning/README.md)
@@ -27,7 +28,13 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 
 ### Linear algebra
 
-Area index: [README](Linear%20algebra/README.md)
+Area index: [Linear algebra](Linear%20algebra/README.md)
+
+Built upon the *Mathematics for Machine Learning* book (Deisenroth, Faisal, Ong).
+
+1) [Vector spaces and matrices](Linear%20algebra/Vector%20spaces%20and%20matrices/)
+2) [Analytic geometry](Linear%20algebra/Analytic%20geometry/)
+3) [Matrix decompositions](Linear%20algebra/Matrix%20decompositions/)
 ### Classical Machine learning
 
 Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)

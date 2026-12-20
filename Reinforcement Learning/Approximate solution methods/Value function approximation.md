@@ -21,6 +21,6 @@ What that function could be? Possibly, a neural network, and update the paramete
 Related topics:
 - [[Function approximators]]
 - [[Incremental prediction algorithms]]
-- [[Control with value function approximation]]
+- Control with value function approximation (to be written)
 - [[Batch Reinforcement Learning]]
 - [[Semi-Gradient methods]]

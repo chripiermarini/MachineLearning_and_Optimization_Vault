@@ -5,7 +5,7 @@ The formal form of the update of the value-function approximator function is the
 $$
 \Delta w = \alpha(v_\pi(S) - \hat{v}(S_t, \textbf{w})) \nabla_w \hat{v}(S_t, \textbf{w})
 $$
-As we don't have the actual value, the model-free methods we have studied in [Model-free prediction](Model-free%20prediction.md) are adapted in the following way:
+As we don't have the actual value, the model-free methods we have studied in [Model-free prediction](../Model-free%20methods/Model-free%20prediction.md) are adapted in the following way:
 
 - In Monte Carlo prediction, we use the overall return at time $t$ (based on the successive rewards and state) to compute the parameter update:
 $$

@@ -48,3 +48,5 @@ Given a vector space $V$, we can deifne $U \subseteq V$ a *vector subspace* if  
 Related topics:
 
 - [[Groups (Computer Science)]]
+- [[Basis of a vector space]]
+- [[Affine subspace]]

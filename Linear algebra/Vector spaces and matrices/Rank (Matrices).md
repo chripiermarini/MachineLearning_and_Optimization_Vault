@@ -17,3 +17,9 @@ There are multiple relevant properties referred to the rank of a matrix A:
    $$
 
    Hence, given point 4), we know that $dim(kernel) = n - rk(A)$. (Always recall that the dimension of the dominion is the number of columns of A, as each column has a specific coefficient).
+
+Related topics:
+
+- [[Image and kernel of matrices]]
+- [[Matrices]]
+- [[Basis of a vector space]]

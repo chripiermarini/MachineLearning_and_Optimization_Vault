@@ -98,4 +98,10 @@ $$
 Ax= b \rightarrow (A^TA)x = A^Tb \rightarrow x^* = (A^TA)^{-1}A^Tb
 $$
 
-where the component before $b$ is actually the psuedo-inverse matrix. 
+where the component before $b$ is actually the psuedo-inverse matrix.
+
+Related topics:
+
+- [[Rank (Matrices)]]
+- [[Image and kernel of matrices]]
+- [[Groups (Computer Science)]]

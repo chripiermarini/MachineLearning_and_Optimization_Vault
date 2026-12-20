@@ -34,3 +34,5 @@ $$
 Related topics:
 
 - [[Rank (Matrices)]]
+- [[Matrices]]
+- [[Affine subspace]]

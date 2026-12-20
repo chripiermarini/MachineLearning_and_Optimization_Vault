@@ -48,3 +48,8 @@ BA = \begin{pmatrix}0&-2\\1&0\end{pmatrix},\qquad Ba+b = \begin{pmatrix}2\\0\end
 $$
 
 Hence $\Phi_2\circ\Phi_1$ is still affine, with linear part $BA$ (the composition of the linear parts) and translation $Ba+b$.
+
+Related topics:
+
+- [[Vectors and vectorial space]]
+- [[Image and kernel of matrices]]

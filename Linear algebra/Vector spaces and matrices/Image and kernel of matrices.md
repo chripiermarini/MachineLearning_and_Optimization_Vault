@@ -13,7 +13,7 @@ There are a few important properties related to images and kernels:
 2) We know that $Im(\phi) \subseteq W$ and $Ker(\phi) \subseteq V$.
 3) The linear mapping $\phi$ is injective if and only if $Ker(\phi) = 0$.
 
-
+Neat detail: the *image* of a linear mapping is the span of all the columns of the matrix A of the mapping, while its basis is composed only by its linearly independent columns.
 
 # Null space and column space
 

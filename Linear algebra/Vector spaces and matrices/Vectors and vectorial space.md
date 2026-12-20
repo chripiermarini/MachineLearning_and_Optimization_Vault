@@ -43,7 +43,12 @@ The *unit vector* $e_i$ is a vector of all 0's except entry $i$, which as value 
 
 # Vector subspace
 
-Given a vector space $V$, we can deifne $U \subseteq V$ a *vector subspace* if  U is a vector space operations $+$ and $\cdot$ restricted to $U \times U$ and $\mathbb{R} \times U$. 
+Given a vector space $V$, we can define $U \subseteq V$ a *vector subspace* if  U is a vector space operations $+$ and $\cdot$ restricted to $U \times U$ and $\mathbb{R} \times U$. 
+
+In general, to recognise if $U$ is a subspace, we need to remember if closure for sum of vectors and scalar multiplication hold, meaning $x + y \in U$ for $x, y \in U$, and $\lambda \dot x \in U$ for $\lambda \in R$ and $u \in U$:
+
+1) Understand if $U \in V$;
+2) Understand if $U$ is a subspace: to do that, we need **to check if $0 \in U$, and then $x + y \in U$ and $\lambda * x \in U$, for $x,y \in U, \lambda \in R$.**
 
 Related topics:
 

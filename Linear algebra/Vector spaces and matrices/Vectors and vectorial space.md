@@ -1,12 +1,20 @@
 Tags:
 - #linear-algebra 
 - #matrix-analysis 
+
 In mathematics, a **vector** is an element of a vector space. A **vector space** over a field $\mathbb{K}$ is a set $V$ on which the following two operations are defined:
 
 1. **Vector addition**
-   $$+ : V \times V \rightarrow V$$
+
+   $$
+   + : V \times V \rightarrow V
+   $$
+
 2. **Scalar multiplication**
-   $$\cdot : \mathbb{K} \times V \rightarrow V$$
+
+   $$
+   \cdot : \mathbb{K} \times V \rightarrow V
+   $$
 
 such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \beta \in \mathbb{K}$, the following axioms hold:
 
@@ -30,6 +38,7 @@ x = \begin{pmatrix}
   x_3
 \end{pmatrix}
 $$
+
 The *unit vector* $e_i$ is a vector of all 0's except entry $i$, which as value 1. This is also called *one-hot vector*.
 
 # Vector subspace

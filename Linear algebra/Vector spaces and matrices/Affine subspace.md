@@ -5,9 +5,12 @@ Tags:
 Consider a subspace $U \subseteq V$ of a vector space $V$, and a point $x_0 \in V$. Then, the subset 
 
 $$
-L = x_0 + U = \{x_0 + u: u \in U\} \\
-= \{v \in V | \exists u \in U: v = x_0 + u\} \subseteq V
+\begin{aligned}
+L &= x_0 + U = \{x_0 + u: u \in U\} \\
+&= \{v \in V \mid \exists u \in U: v = x_0 + u\} \subseteq V
+\end{aligned}
 $$
+
 is called *affine subspace* or *linear manifold*. Then, $x_0$ is a *support point* and $U$ is the *direction space*. 
 
 Affine subspaces are also defined using a parametric representation, i.e. we use the ordered basis of the direction space U to generate a linear combination that represents $x \in L$. Hence, we can define $x \in L = x_0 + \lambda_1 \cdot b_1 + \dots + \lambda_n \cdot b_n.$ 
@@ -33,7 +36,15 @@ We work in $\mathbb{R}^2$. Consider two affine mappings:
 * $\Phi_2(y) = By + b$, with $B = \begin{pmatrix}2&0\\0&1\end{pmatrix}$ (scaling by 2 along $x$) and $b = \begin{pmatrix}0\\3\end{pmatrix}$
 
 The composition is:
-$$(\Phi_2\circ\Phi_1)(x) = B(Ax + a) + b = \underbrace{BA}_{\text{linear part}}\,x + \underbrace{Ba + b}_{\text{translation}}$$
+
+$$
+(\Phi_2\circ\Phi_1)(x) = B(Ax + a) + b = \underbrace{BA}_{\text{linear part}}\,x + \underbrace{Ba + b}_{\text{translation}}
+$$
+
 Numerically:
-$$BA = \begin{pmatrix}0&-2\\1&0\end{pmatrix},\qquad Ba+b = \begin{pmatrix}2\\0\end{pmatrix}+\begin{pmatrix}0\\3\end{pmatrix} = \begin{pmatrix}2\\3\end{pmatrix}$$
+
+$$
+BA = \begin{pmatrix}0&-2\\1&0\end{pmatrix},\qquad Ba+b = \begin{pmatrix}2\\0\end{pmatrix}+\begin{pmatrix}0\\3\end{pmatrix} = \begin{pmatrix}2\\3\end{pmatrix}
+$$
+
 Hence $\Phi_2\circ\Phi_1$ is still affine, with linear part $BA$ (the composition of the linear parts) and translation $Ba+b$.

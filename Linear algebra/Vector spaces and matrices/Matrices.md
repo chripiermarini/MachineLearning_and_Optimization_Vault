@@ -16,6 +16,7 @@ a_{m1} & a_{m2} & \cdots & a_{mn}
 \end{bmatrix},
 \quad a_{ij} \in \mathbb{R}\,.
 $$
+
 # Matrix operations
 
 Matrix addition of $A,B \in R^{n \times m}$  entails that $C = A + B$ is a matrix $\in R^{n \times m}$ where the two matrices are summed up *element-wise*, hence $c_{ij} = a_{ij} + b_{ij}, \forall i \in n, j \in m$.
@@ -39,20 +40,23 @@ $$
 2) Distributivity:
 
 $$
-\forall A,B \in R^{m \times n}, C,D \in R^{m \times p} : \\
-(A + B)C = AC + BC \\
-A(C+D) = AC + AD
+\begin{aligned}
+&\forall A,B \in R^{m \times n}, C,D \in R^{m \times p} : \\
+&(A + B)C = AC + BC \\
+&A(C+D) = AC + AD
+\end{aligned}
 $$
 
 3) Multiplication with Identity matrix $I$:
 
-$$ 
+$$
 \forall A \in R^{m\times n}:
 AI_n = I_mA
 $$
+
 # Inverse and Transpose
 
-Given a matrix $A$, we define $B = A^{-1}$ the *inverse matrix* of $A if and only if $AB = I = BA$. If one can compute $A^{-1}$, the matrix $A$ is said to be *invertible*. Not all the matrix possess an inverse $A^{-1}$, and does matrices are called *singular*/*noninvertible*.
+Given a matrix $A$, we define $B = A^{-1}$ the *inverse matrix* of $A$ if and only if $AB = I = BA$. If one can compute $A^{-1}$, the matrix $A$ is said to be *invertible*. Not all the matrix possess an inverse $A^{-1}$, and does matrices are called *singular*/*noninvertible*.
 
 **Properties of inverse matrices**
 
@@ -63,6 +67,7 @@ $$
 & (A + B)^{-1} \neq A^{-1} + B^{-1}
 \end{aligned}
 $$
+
 On the other hand, given a matrix $A \in R^{n \times m}$, the matrix $B$ is the *transpose* of $A$ if and only if $a_{ij} = b_{ji}, \forall i = 1, \dots, n, j = 1, \dots m$. We define $B = A^T$. We define a matrix *symmetric* if $A^T = A$
 
 Symmetric matrices benefit from a specific property, for which if $A$ and $B$ are two symmetric matrices, then $A + B$ is always symmetric.
@@ -76,6 +81,7 @@ $$
 & (A + B)^{T} = A^{T} + B^{T}
 \end{aligned}
 $$
+
 Finally, one important property for symmetric and inverse matrices: $(A^{-1})^{T} = (A^{T})^{-1} = A^{-T}$.
 
 # Final remarks
@@ -85,9 +91,11 @@ Computing transpose and inverse matrices appear all over mathematics. In general
 $$
 Ax=b \rightarrow x^*= A^{-1}b.
 $$
+
 Of course, to do that we would need $A$ to be invertible, which is often not the case. One can rely then on the *Moore-Penrose pseudo-inverse*, which is computed as follows:
 
 $$
 Ax= b \rightarrow (A^TA)x = A^Tb \rightarrow x^* = (A^TA)^{-1}A^Tb
 $$
+
 where the component before $b$ is actually the psuedo-inverse matrix. 

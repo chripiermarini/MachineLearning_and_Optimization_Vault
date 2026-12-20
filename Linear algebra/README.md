@@ -13,4 +13,7 @@ Given my personal background, I can feel confident skipping the most basic topic
 	- [Image and kernel of matrices](Vector%20spaces%20and%20matrices/Image%20and%20kernel%20of%20matrices.md)
 	- [Affine subspace](Vector%20spaces%20and%20matrices/Affine%20subspace.md)
 2) Analytic geometry (`Analytic geometry/`)
+	- [Norms](Analytic%20geometry/Norms.md)
+	- [Inner product](Analytic%20geometry/Inner%20product.md)
+	- [Distances and angles](Analytic%20geometry/Distances%20and%20angles.md)
 3) Matrix decompositions (`Matrix decompositions/`)

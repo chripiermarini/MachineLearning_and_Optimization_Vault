@@ -100,6 +100,17 @@ $$
 
 where the component before $b$ is actually the psuedo-inverse matrix.
 
+# Positive definite
+
+A symmetric matrix $A \in \mathbb{R}^{n \times n}$ is called **positive definite** if
+$$x^\top A x > 0 \quad \forall x \in \mathbb{R}^n \setminus \{0\},$$
+and **positive semidefinite** if $x^\top A x \geq 0$ for all $x \in \mathbb{R}^n$. Equivalently, a symmetric matrix is positive definite if and only if all its eigenvalues are strictly positive (positive semidefinite if they are non-negative). 
+
+Another practical criterion is Sylvester's: $A$ is positive definite if and only if all its leading principal minors are positive. 
+
+For instance, $A = \begin{bmatrix} 1 & -1 \\ -1 & 2 \end{bmatrix}$ is positive definite, since $x^\top A x = (x_1 - x_2)^2 + x_2^2$ vanishes only for $x = 0$. Symmetric positive definite matrices are exactly those that define an inner product through $\langle x, y \rangle = x^\top A y$. Moreover, for any matrix $A$, the matrix $A^\top A$ is always positive semidefinite, and it is positive definite (hence invertible) if and only if $A$ has full column rank.
+
+
 Related topics:
 
 - [[Rank (Matrices)]]

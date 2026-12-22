@@ -84,6 +84,7 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 2. [Technical notes from unsupervised learning exercises](Coding/Technical%20notes/Technical%20notes%20from%20unsupervised%20learning%20exercises.md)
 3. [Technical notes from simulation exercises](Coding/Technical%20notes/Technical%20notes%20from%20simulation%20exercises.md)
 4. [Agentic coding](Coding/Technical%20notes/Agentic%20coding.md)
+5. [Packaging and shipping code](Coding/Technical%20notes/Packaging%20and%20shipping%20code.md)
 
 ### C++
 

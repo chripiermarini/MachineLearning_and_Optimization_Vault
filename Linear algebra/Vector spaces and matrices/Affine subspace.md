@@ -21,6 +21,9 @@ Affine subspaces are also defined using a parametric representation, i.e. we use
 - 2D affine subspaces are called *plane*: $u = x_0 + a \cdot x_1 + b \cdot x_2$.
 - nD affine subspaces are usually called *hyperplanes*.
 
+#### Notes:
+
+1) Affine mappings do not always pass for the origin {0}. For example, any affine space where $U$ is a line and $x_0 = (0,2)$ do not pass for the origin. 
 # Affine mappings
 
 Similarly to linear mappings, we can define an affine mapping between two affine spaces. Specifically, consider the spaces $V, W \subseteq R^n$ and a linear mapping $\phi: V \rightarrow W$. Given the point $x_0 \in W$, we define *affine mapping* the function $\Phi: V \rightarrow W$, where $\Phi(x) = x_0 + \phi(x)$. 

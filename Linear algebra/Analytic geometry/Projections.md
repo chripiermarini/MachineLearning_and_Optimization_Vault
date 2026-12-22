@@ -1,3 +1,5 @@
+Tags: 
+- #analytic-geometry 
 Projections are ones of the most important linear transformations in analytical geometry. Among all, its value lies in the fact that, in machine learning, many applications require to reduce the high dimensionality of the data into a smaller subspace, where the information value is highest. The projection operator can help in this scenario.
 
 Formally speaking, let's consider a vector space $V$ and a subspace $U \subseteq V$. A *projection function* $\pi: V \rightarrow U$ is a linear mapping such that $\pi^2 = \pi  \circ \pi = \pi$.  
@@ -49,3 +51,45 @@ $$
 $$
 b\lambda = b\frac{b^Tx}{\|b\|^2} \rightarrow P_{\pi} = \frac{bb^T}{\|b\|^2}.
 $$
+### Projection onto m-dimensional spaces
+
+Now we are going to expand this method to project any point in V onto $U$, assuming that the dimension of $U$ is $m > 1$.
+
+The procedure is identical as before, just expanding the basis of the function to an ordered set of linearly independent vectors $B = < b_1, \dots, b_m>$.
+
+1) $\pi_U(x)$ is the orthogonal projection of x onto b, hence it has to be orthogonal w.r.t. all the vectors of the basis $B$:
+
+$$
+b_i^T(x - B\lambda) = 0 \text{ }\forall i = 1,\dots m
+$$
+2) The linear system of equation then becomes the following:
+$$ 
+B^T(x - B \lambda) = 0 \\
+B^Tx - B^TB \lambda = 0 \\
+\lambda = (B^TB)^{-1}B^Tx
+$$
+3) The closed form of the projection is then $\pi_{U}(x) = B\lambda = B(B^TB)^{-1}B^Tx$.
+4) The projection matrix is then $P_{\pi} = B(B^TB)^{-1}B^T$ 
+
+Recognise that we have used the *pseudo-inverse* $(B^TB)^{-1}B^T$ of the rectangular matrix $B$. The inner part of the pseudo-inverse can be computed as the B matrix (being a basis) is invertible.
+
+##### Attention
+
+If you are given a generating set B of V, always make sure beforehand that this generating set is actually a *basis*. Such basis, by definition, must be composed by linearly independent columns.
+
+# Projection onto Affine subspaces
+
+Finally, after defining how projections work in $m$-dimensional subspaces, we can define formally projections onto [[Affine subspace]]s.
+
+![[Screenshot 2026-12-22 alle 15.10.51.png]]
+
+Consider the affine subspace $L = x_0 + U$, where $x_0$ support point and U is the direction space. Consider $b_1$ the basis vectors of U. 
+
+The point $y \in L$ which is the projection of x onto U is $\arg \min_{y \in L} \|x - y\|$. Since y is in L, then we can define it $y = x_0 + u$, and the above minimum is then $\arg \min_{y \in L} \|(x - x_0) - u\|$, which is ultimately $\pi_U(x - x_0)$.
+
+This point belongs to U though. In order to compute the related point in L, we need to add $x_0$, and hence 
+
+$$
+\pi_L(x) = x_0 + \pi_U(x - x_0).
+$$
+Furthermore, the distance between x and L is also the distance between U and $x -x_0$.

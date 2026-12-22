@@ -1,6 +1,6 @@
 C++ integers are 32 bits wide. The implementation is usually `int` . 
 
-We also have the `char` type (it is 8 bytes long). In this, we have a, b or escape characters like 
+We also have the `char` type (it is 1 byte, i.e. 8 bits, long). In this, we have a, b or escape characters like 
 
 We have also specifiers, using signed and unsigned values. E.g. uint32 means unsigned integer 32 bits number.
 

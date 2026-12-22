@@ -8,7 +8,7 @@ Formally, consider the bilinear mapping $\Omega : V \times V \rightarrow \mathbb
 
 1) *Bilinear* means that the mapping takes two arguments, and the mapping is linear with respect to both.
 2) *Symmetric* means that the order of the arguments does not change the result, i.e. $\Omega(x,y) = \Omega(y,x)$. 
-3) *Positive definite* means that $\forall x \in V/{0}, \Omega(x,y) > 0, \Omega(0,0) = 0$. If we had $\geq$, then it is positive semidefinite.
+3) *Positive definite* means that $\forall x \in V \setminus \{0\}: \Omega(x,x) > 0$, and $\Omega(0,0) = 0$. If we had $\geq$, then it is positive semidefinite.
 
 Inner products benefit from all the above properties. They are usually defined in the literature using $<\cdot,\cdot>$. A special and well known inner product is the *dot product*.
 
@@ -31,7 +31,7 @@ Hence, this explains an important theorem of inner products, for which we know t
 
 # How are inner products related to [[Norms]]?
 
-By the fact that multiple norms are *induced* by inner products. As an example, the Manhattan norm is actually induced by the simple inner product:
+By the fact that multiple norms are *induced* by inner products. As an example, the Euclidean norm is induced by the dot product (the Manhattan norm, instead, is not induced by any inner product):
 
 $$
 \|x\| = \sqrt{<x,x>}

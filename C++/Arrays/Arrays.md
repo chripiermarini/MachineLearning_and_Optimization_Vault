@@ -1,4 +1,4 @@
-Arrays are collections of data, fixed in size, homogeneous (meaning, same data type) and contiguous in memory, meaning that data is stored in adjacent positions within the RAM memory. Arrays are not mutable.
+Arrays are collections of data, fixed in size, homogeneous (meaning, same data type) and contiguous in memory, meaning that data is stored in adjacent positions within the RAM memory. The size of an array cannot change after its declaration, but its elements can be modified.
 
 Example here:
 

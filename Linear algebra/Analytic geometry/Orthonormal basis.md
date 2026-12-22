@@ -5,7 +5,7 @@ Tags:
 Consider a vector space $V \in R^{m}$. An *orthonormal basis* of $V$ is the maximal set of linearly independent vectors which spans $V$, where all the vectors are orthogonal and their norm is 1. Formally, we have such base is $B = < b_1, \dots, b_n >$ where
 
 $$
-\| b_i \| = 0 \text{  } \forall i=1, \dots, n \\
+\| b_i \| = 1 \text{  } \forall i=1, \dots, n \\
 <b_i , b_j> = 0 \text{ } \forall i\neq j.
 $$
 

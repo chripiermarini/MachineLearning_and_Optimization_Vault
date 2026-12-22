@@ -16,4 +16,8 @@ Given my personal background, I can feel confident skipping the most basic topic
 	- [Norms](Analytic%20geometry/Norms.md)
 	- [Inner product](Analytic%20geometry/Inner%20product.md)
 	- [Distances and angles](Analytic%20geometry/Distances%20and%20angles.md)
+	- [Orthonormal basis](Analytic%20geometry/Orthonormal%20basis.md)
+	- [Orthogonal complement](Analytic%20geometry/Orthogonal%20complement.md)
+	- [Projections](Analytic%20geometry/Projections.md)
+	- [Rotations](Analytic%20geometry/Rotations.md)
 3) Matrix decompositions (`Matrix decompositions/`)

@@ -30,7 +30,7 @@ $$
 
 Hence, this explains an important theorem of inner products, for which we know that **a bilinear mapping is a linear product if and only if there exist a matrix $A$ positive definite, symmetric such that the above equation holds**.
 
-# How are inner products related to [[Norms]]?
+# How are inner products related to [Norms](Norms.md)?
 
 By the fact that multiple norms are *induced* by inner products. As an example, the Euclidean norm is induced by the dot product (the Manhattan norm, instead, is not induced by any inner product):
 
@@ -48,7 +48,9 @@ $$
 
 Related topics:
 
-- [[Norms]]
-- [[Distances and angles]]
-- [[Matrices]]
-- [[Basis of a vector space]]
+- [Norms](Norms.md)
+- [Distances and angles](Distances%20and%20angles.md)
+- [Matrices](../Vector%20spaces%20and%20matrices/Matrices.md)
+- [Basis of a vector space](../Vector%20spaces%20and%20matrices/Basis%20of%20a%20vector%20space.md)
+- [Projections](Projections.md)
+- [Cholesky factorization](../Matrix%20decompositions/Cholesky%20factorization.md)

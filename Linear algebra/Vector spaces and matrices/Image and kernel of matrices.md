@@ -33,6 +33,7 @@ $$
 
 Related topics:
 
-- [[Rank (Matrices)]]
-- [[Matrices]]
-- [[Affine subspace]]
+- [Rank (Matrices)](Rank%20%28Matrices%29.md)
+- [Matrices](Matrices.md)
+- [Affine subspace](Affine%20subspace.md)
+- [Orthogonal complement](../Analytic%20geometry/Orthogonal%20complement.md)

@@ -41,3 +41,9 @@ p_A(\lambda) = c_0 + c_1 \lambda + \dots + c_{n-1} \lambda^{n-1} + (-1)^n \lambd
 $$
 
 with $c_0, \dots c_{n-1} \in R$. Furthermore, $c_0 = \det(A)$ and $c_{n-1} = (-1)^{n-1}tr(A)$.
+
+Related topics:
+
+- [Matrices](../Vector%20spaces%20and%20matrices/Matrices.md)
+- [Rank (Matrices)](../Vector%20spaces%20and%20matrices/Rank%20%28Matrices%29.md)
+- [Eigenvalues and eigenvectors](Eigenvalues%20and%20eigenvectors.md)

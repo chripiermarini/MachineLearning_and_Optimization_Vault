@@ -18,6 +18,8 @@ There are multiple relevant properties referred to the rank of a matrix A:
 
 Related topics:
 
-- [[Image and kernel of matrices]]
-- [[Matrices]]
-- [[Basis of a vector space]]
+- [Image and kernel of matrices](Image%20and%20kernel%20of%20matrices.md)
+- [Matrices](Matrices.md)
+- [Basis of a vector space](Basis%20of%20a%20vector%20space.md)
+- [Determinant and trace](../Matrix%20decompositions/Determinant%20and%20trace.md)
+- [Singular Value Decomposition](../Matrix%20decompositions/Singular%20Value%20Decomposition.md)

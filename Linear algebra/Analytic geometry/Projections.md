@@ -86,9 +86,9 @@ If you are given a generating set B of V, always make sure beforehand that this 
 
 # Projection onto Affine subspaces
 
-Finally, after defining how projections work in $m$-dimensional subspaces, we can define formally projections onto [[Affine subspace]]s.
+Finally, after defining how projections work in $m$-dimensional subspaces, we can define formally projections onto [Affine subspace](../Vector%20spaces%20and%20matrices/Affine%20subspace.md)s.
 
-![[Screenshot 2026-12-22 alle 15.10.51.png]]
+![Screenshot 2026-12-22 alle 15.10.51](../../Pictures/Screenshot%202026-12-22%20alle%2015.10.51.png)
 
 Consider the affine subspace $L = x_0 + U$, where $x_0$ support point and U is the direction space. Consider $b_1$ the basis vectors of U. 
 
@@ -101,3 +101,11 @@ $$
 $$
 
 Furthermore, the distance between x and L is also the distance between U and $x -x_0$.
+
+Related topics:
+
+- [Inner product](Inner%20product.md)
+- [Orthogonal complement](Orthogonal%20complement.md)
+- [Orthonormal basis](Orthonormal%20basis.md)
+- [Affine subspace](../Vector%20spaces%20and%20matrices/Affine%20subspace.md)
+- [Image and kernel of matrices](../Vector%20spaces%20and%20matrices/Image%20and%20kernel%20of%20matrices.md)

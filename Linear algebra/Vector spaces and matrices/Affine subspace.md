@@ -60,5 +60,6 @@ Hence $\Phi_2\circ\Phi_1$ is still affine, with linear part $BA$ (the compositio
 
 Related topics:
 
-- [[Vectors and vectorial space]]
-- [[Image and kernel of matrices]]
+- [Vectors and vectorial space](Vectors%20and%20vectorial%20space.md)
+- [Image and kernel of matrices](Image%20and%20kernel%20of%20matrices.md)
+- [Projections](../Analytic%20geometry/Projections.md)

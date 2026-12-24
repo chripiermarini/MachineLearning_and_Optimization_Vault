@@ -119,6 +119,9 @@ is positive definite, since $x^\top A x = (x_1 - x_2)^2 + x_2^2$ vanishes only f
 
 Related topics:
 
-- [[Rank (Matrices)]]
-- [[Image and kernel of matrices]]
-- [[Groups (Computer Science)]]
+- [Rank (Matrices)](Rank%20%28Matrices%29.md)
+- [Image and kernel of matrices](Image%20and%20kernel%20of%20matrices.md)
+- [Groups (Computer Science)](Groups%20%28Computer%20Science%29.md)
+- [Determinant and trace](../Matrix%20decompositions/Determinant%20and%20trace.md)
+- [Eigenvalues and eigenvectors](../Matrix%20decompositions/Eigenvalues%20and%20eigenvectors.md)
+- [Cholesky factorization](../Matrix%20decompositions/Cholesky%20factorization.md)

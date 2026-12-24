@@ -32,9 +32,9 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 
 Area index: [Linear algebra](Linear%20algebra/README.md)
 
-1) [Vector spaces and matrices](Linear%20algebra/Vector%20spaces%20and%20matrices/)
-2) [Analytic geometry](Linear%20algebra/Analytic%20geometry/)
-3) [Matrix decompositions](Linear%20algebra/Matrix%20decompositions/)
+1) [Vector spaces and matrices](Linear%20algebra/README.md#vector-spaces-and-matrices)
+2) [Analytic geometry](Linear%20algebra/README.md#analytic-geometry)
+3) [Matrix decompositions](Linear%20algebra/README.md#matrix-decompositions)
    
 ## Classical Machine learning
 
@@ -52,19 +52,19 @@ Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.m
 
 Area index: [Optimization](Optimization/README.md)
 
-1) [Convex optimization](Optimization/Convex%20optimization/)
-2) [Multi-objective optimization](Optimization/Multiobjective%20optimization/)
+1) [Convex optimization](Optimization/README.md#convex-optimization)
+2) [Multi-objective optimization](Optimization/README.md#multi-objective-optimization)
    
 ## Reinforcement learning
 
 Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 
-1) [Introduction](Reinforcement%20Learning/Introduction/)
-2) [Markov Decision Processes](Reinforcement%20Learning/Markov%20Decision%20Processes/)
-3) [Dynamic programming](Reinforcement%20Learning/Dynamic%20programming/)
-4) [Model-free methods](Reinforcement%20Learning/Model-free%20methods/)
-5) [Approximate solution methods](Reinforcement%20Learning/Approximate%20solution%20methods/)
-6) [Code](Reinforcement%20Learning/Code/)
+1) [Introduction](Reinforcement%20Learning/Introduction/Reinforcement%20Learning%20overview.md)
+2) [Markov Decision Processes](Reinforcement%20Learning/Markov%20Decision%20Processes/Finite%20Markov%20Decision%20processes.md)
+3) [Dynamic programming](Reinforcement%20Learning/Dynamic%20programming/Dynamic%20programming.md)
+4) [Model-free methods](Reinforcement%20Learning/Model-free%20methods/Model-free%20prediction.md)
+5) [Approximate solution methods](Reinforcement%20Learning/Approximate%20solution%20methods/Value%20function%20approximation.md)
+6) [Code](Reinforcement%20Learning/Code/Example%20of%20RL%20environment%20implementation.md)
 
 ## Statistics
 
@@ -98,7 +98,7 @@ Notes from a C++ course (C++20): data types, control flow, functions, pointers a
 
 ### Linear algebra
 
-1) [Mathematics for Machine Learning](file:///C:/Users/piermarini/Desktop/books/mml-book.pdf)
+1) [Mathematics for Machine Learning](https://mml-book.github.io/book/mml-book.pdf)
 2) [Introduction to Linear Algebra](https://github.com/sstd521/Introduction-to-Linear-Algebra-5th-Edition---EE16A/blob/master/Ed%205%2C%20Gilbert%20Strang%20-%20Introduction%20to%20Linear%20Algebra%20(2016%2C%20Wellesley-Cambridge%20Press).pdf) by G. Strang
 3) [Matrix analysis](https://github.com/Kobe972/matrix-analysis/blob/main/matrix%20analysis.pdf) by R. Horn and C. Johnson
 
@@ -131,7 +131,7 @@ Very useful is the introductory section of the [Probabilistic Machine Learning: 
 1) [All of Statistics - Wassermann](https://egrcc.github.io/docs/math/all-of-statistics.pdf)
 ### Coding notes and best practices
 1) [The missing Semester of your CS education](https://missing.csail.mit.edu/)
-2) *Clean code* and *Refactoring* by the gang of four.
+2) *Clean Code* by Robert C. Martin and *Refactoring* by Martin Fowler
 3) [The JAX official documentation](https://docs.jax.dev/en/latest/index.html)
 ### C++
 

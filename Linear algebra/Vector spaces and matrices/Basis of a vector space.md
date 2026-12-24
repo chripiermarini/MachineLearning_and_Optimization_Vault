@@ -13,5 +13,6 @@ Let's consider $V = (\mathbb{V}, +, \cdot)$ a vector space, and $B = (x_1, \dots
 
 Related topics:
 
-- [[Vectors and vectorial space]]
-- [[Rank (Matrices)]]
+- [Vectors and vectorial space](Vectors%20and%20vectorial%20space.md)
+- [Rank (Matrices)](Rank%20%28Matrices%29.md)
+- [Orthonormal basis](../Analytic%20geometry/Orthonormal%20basis.md)

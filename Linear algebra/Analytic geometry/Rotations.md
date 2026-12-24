@@ -9,7 +9,7 @@ Rotations are linear mapping so that we can express them by a *rotation matrix* 
 
 Consider the standard basis for $R^2$, being $e_1, e_2 = [1,0], [0,1]$. We want to compute $R(\theta)$.In order to do that, we use trigonometry:
 
-![[Screenshot 2026-12-22 alle 15.32.55.png]]
+![Screenshot 2026-12-22 alle 15.32.55](../../Pictures/Screenshot%202026-12-22%20alle%2015.32.55.png)
 
 For the above figure, we are able to state that
 
@@ -73,3 +73,8 @@ $$
 \end{bmatrix} .
 $$
 
+Related topics:
+
+- [Distances and angles](Distances%20and%20angles.md)
+- [Matrices](../Vector%20spaces%20and%20matrices/Matrices.md)
+- [Projections](Projections.md)

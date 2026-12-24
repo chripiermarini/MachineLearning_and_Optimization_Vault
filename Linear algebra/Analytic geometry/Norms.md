@@ -38,6 +38,7 @@ Induced norms and the Frobenius norm are submultiplicative: $\Vert AB\Vert \le \
 
 Related topics:
 
-- [[Inner product]]
-- [[Distances and angles]]
-- [[Vectors and vectorial space]]
+- [Inner product](Inner%20product.md)
+- [Distances and angles](Distances%20and%20angles.md)
+- [Vectors and vectorial space](../Vector%20spaces%20and%20matrices/Vectors%20and%20vectorial%20space.md)
+- [Singular Value Decomposition](../Matrix%20decompositions/Singular%20Value%20Decomposition.md)

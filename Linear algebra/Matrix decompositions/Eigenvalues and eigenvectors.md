@@ -21,7 +21,7 @@ which means that any multiple of an eigenvector is an eigenvector of $A$ (eigenv
 
 # How to compute eigenvectors
 
-Related to the concepts of [[Determinant and trace]], eigenvectors are roots of the characteristic polynomial of a matrix $A$, hence they are roots of $p_A(\lambda) = \det(A - \lambda I) = 0$. We can define the *algebraic multiplicity* of an eigenvalue is the number of times that number has appeared as root of the characteristic polynomial.
+Related to the concepts of [Determinant and trace](Determinant%20and%20trace.md), eigenvectors are roots of the characteristic polynomial of a matrix $A$, hence they are roots of $p_A(\lambda) = \det(A - \lambda I) = 0$. We can define the *algebraic multiplicity* of an eigenvalue is the number of times that number has appeared as root of the characteristic polynomial.
 
 E.g.
 $$
@@ -47,5 +47,24 @@ On the other side, the set of all the eigenvalues is called *eigenspectrum* or j
 - The matrix determinant $\det(A)$ is the product of its eigenvalues, hence $\det(A) = \prod_{i = 1}^{n}\lambda_i$, where the eigenvalues can be possibly repeated.
 - The matrix trace $tr(A)$ is the sum of its eigenvalues, hence $tr(A) = \sum_{i = 1}^{n}\lambda_i$, where the eigenvalues can be possibly repeated.
 
-To do: 
-- Review Symmetric matrices and finish.
+# Spectral theorem and symmetric matrices
+
+There exists an important theorem, which is called *spectral theorem*, for which one can obtain valuable information regarding any random matrix $A \in A^{m \times n}$.
+
+To do so, we start from a first result:
+
+- Given a matrix $A \in R^{m \times n}$, we can always obtain a positive semidefinite and symmetric matrix $S = A^TA \in R^{n \times n}$. 
+
+This result is very important because of two reasons:
+
+1) $\|Ax\|^2 = x^T A^T Ax = x^TSx$ 
+2) $(Ax)\cdot(Ay) =x^T(A^TA)x$ 
+
+Hence, we can define the **spectral theorem**, for which, if a square matrix $A \in R^{n \times n}$ is symmetric, there exists an orthonormal basis of the corresponding vector space $V$ consisting of eigenvectors of $A$, and each eigenvalue is real.
+
+Related topics:
+
+- [Determinant and trace](Determinant%20and%20trace.md)
+- [Image and kernel of matrices](../Vector%20spaces%20and%20matrices/Image%20and%20kernel%20of%20matrices.md)
+- [Orthonormal basis](../Analytic%20geometry/Orthonormal%20basis.md)
+- [Eigendecomposition and diagonalization](Eigendecomposition%20and%20diagonalization.md)

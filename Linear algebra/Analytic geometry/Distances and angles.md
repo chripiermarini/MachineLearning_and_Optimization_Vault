@@ -2,7 +2,7 @@ Tags:
 - #linear-algebra 
 - #analytic-geometry 
 
-After defining the concepts of [[Inner product]] and [[Norms]], we can now apply it to define formal methods to compute vector distances and orientation one with respect of the other. 
+After defining the concepts of [Inner product](Inner%20product.md) and [Norms](Norms.md), we can now apply it to define formal methods to compute vector distances and orientation one with respect of the other. 
 
 For all the following example, we will consider an inner product space $(V, \langle \cdot,\cdot \rangle)$. We will also consider always two vectors $x,y \in V$ .
 # Distance between vectors
@@ -44,7 +44,7 @@ It is important to state that orthogonality depends on the type of inner product
 
 # Orthogonal matrices
 
-Related to [[Matrices]], we a matrix to be *orthogonal* if and only if the columns of the matrix are orthonormal, which basically entails that
+Related to [Matrices](../Vector%20spaces%20and%20matrices/Matrices.md), we a matrix to be *orthogonal* if and only if the columns of the matrix are orthonormal, which basically entails that
 
 $$
 AA^T = I = A^TA \longrightarrow A^T = A^{-1}
@@ -68,6 +68,9 @@ This actually means that *any transformation using orthogonal matrices preserves
 
 Related topics:
 
-- [[Inner product]]
-- [[Norms]]
-- [[Matrices]]
+- [Inner product](Inner%20product.md)
+- [Norms](Norms.md)
+- [Matrices](../Vector%20spaces%20and%20matrices/Matrices.md)
+- [Orthonormal basis](Orthonormal%20basis.md)
+- [Projections](Projections.md)
+- [Rotations](Rotations.md)

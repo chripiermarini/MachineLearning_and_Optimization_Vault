@@ -48,6 +48,6 @@ In general, to recognise if $U$ is a subspace, we need to remember if closure fo
 
 Related topics:
 
-- [[Groups (Computer Science)]]
-- [[Basis of a vector space]]
-- [[Affine subspace]]
+- [Groups (Computer Science)](Groups%20%28Computer%20Science%29.md)
+- [Basis of a vector space](Basis%20of%20a%20vector%20space.md)
+- [Affine subspace](Affine%20subspace.md)

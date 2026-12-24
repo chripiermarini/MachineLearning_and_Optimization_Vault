@@ -26,20 +26,19 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 > - The notes cover the topics I wanted to understand *deeply* since I started writing them in June 2026. For example, there are only a few notes on Optimization methods, even though I hold a Ph.D. in that field.
 > - **Understanding ≠ knowing how to apply.** This repository only contains the theory. The deliberate practice that goes with it, both additional notes and code (such as Jupyter notebooks implementing these concepts), is kept in seperate private repos in my GitHub, and hence not included here 😄
 
-### Linear algebra
+# Topics
+
+## Linear algebra
 
 Area index: [Linear algebra](Linear%20algebra/README.md)
-
-Built upon the *Mathematics for Machine Learning* book (Deisenroth, Faisal, Ong).
 
 1) [Vector spaces and matrices](Linear%20algebra/Vector%20spaces%20and%20matrices/)
 2) [Analytic geometry](Linear%20algebra/Analytic%20geometry/)
 3) [Matrix decompositions](Linear%20algebra/Matrix%20decompositions/)
-### Classical Machine learning
+   
+## Classical Machine learning
 
 Area index: [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
-
-The Machine Learning section is religiously built upon the [Introduction to Statistical Learning course](https://www.youtube.com/watch?v=LvySJGj-88U&list=PLoROMvodv4rPP6braWoRt5UCXYZ71GZIQ) and book from Hastie/Tibshirani. 
 
 1) [Introduction to the Statistical learning course](Classical%20Machine%20Learning/Main%20chapters/Introduction%20to%20the%20Statistical%20learning%20course.md)
 2) [Foundations of Statistical learning](Classical%20Machine%20Learning/Main%20chapters/Foundations%20of%20Statistical%20learning.md)
@@ -48,13 +47,15 @@ The Machine Learning section is religiously built upon the [Introduction to Stat
 5) [Model validation](Classical%20Machine%20Learning/Main%20chapters/Model%20validation.md)
 6) [Model selection](Classical%20Machine%20Learning/Main%20chapters/Model%20selection.md)
 7) [Tree-based methods](Classical%20Machine%20Learning/Main%20chapters/Tree-based%20methods.md)
-### Mathematical optimization
+   
+## Mathematical optimization
 
 Area index: [Optimization](Optimization/README.md)
 
 1) [Convex optimization](Optimization/Convex%20optimization/)
 2) [Multi-objective optimization](Optimization/Multiobjective%20optimization/)
-### Reinforcement learning
+   
+## Reinforcement learning
 
 Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 
@@ -65,7 +66,7 @@ Area index: [Reinforcement Learning](Reinforcement%20Learning/README.md)
 5) [Approximate solution methods](Reinforcement%20Learning/Approximate%20solution%20methods/)
 6) [Code](Reinforcement%20Learning/Code/)
 
-### Statistics
+## Statistics
 
 Area index: [Probability and statistics](Probability%20and%20statistics/README.md)
 
@@ -74,7 +75,7 @@ Area index: [Probability and statistics](Probability%20and%20statistics/README.m
 3) [Maximum Likelihood Estimation](Probability%20and%20statistics/Maximum%20Likelihood%20Estimation.md)
 4) [Convergence in probability](Probability%20and%20statistics/Convergence%20in%20probability.md)
 5) [Homoscedasticity](Probability%20and%20statistics/Homoscedasticity.md)
-### Technical notes
+## Technical notes
 
 Area index: [Coding](Coding/README.md)
 
@@ -86,14 +87,14 @@ Here I gather notes regarding coding best practices, use of libraries, and in ge
 4. [Agentic coding](Coding/Technical%20notes/Agentic%20coding.md)
 5. [Packaging and shipping code](Coding/Technical%20notes/Packaging%20and%20shipping%20code.md)
 
-### C++
+## C++
 
 Area index: [C++](C++/README.md)
 
 Notes from a C++ course (C++20): data types, control flow, functions, pointers and memory management, classes, and the Standard Template Library.
 
 ----
-## List of resources
+# List of resources
 
 ### Linear algebra
 
@@ -121,7 +122,6 @@ Very useful is the introductory section of the [Probabilistic Machine Learning: 
 5) _Nonlinear Programming_ (2016), by D. P. Bertsekas
 6) [*Convex optimization* by Vandenberghe and Boyd](https://github.com/ShiqinHuo/Numerical-Optimization-Books/blob/master/Convex%20Optimization%20Boyd.pdf)
 7) [*Multi-objective optimization* by Kalyanmoy Deb](https://books.google.lu/books?hl=it&lr=&id=N-1hWMNUa2EC&oi=fnd&pg=PR2&dq=multiobjective+optimization&ots=eFJBUq0M5Z&sig=xUqydfeGsRLYOzRoGNbViZRonEE&redir_esc=y#v=onepage&q&f=false)
-
 ### Reinforcement learning
 
 1) [Reinforcement learning: an introduction (2nd Ed.)](http://incompleteideas.net/book/the-book-2nd.html)

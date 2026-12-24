@@ -4,9 +4,9 @@ BART is a decision-tree based model applicable to both regression and classifica
 
 The model is composed of $K$ tree models, all initialized as trivial root nodes (single leaf), and updated over $B$ MCMC iterations. At iteration $b$, to update the $k$-th tree, we first compute the partial residual using the most recently available version of every other tree:
 
-$$r_i = y_i - \sum_{k' < k} \hat{f}_{k'}^{b}(x_i) - \sum_{k' > k} \hat{f}_{k'}^{b-1}(x_i)$$
+$$r _i = y _i - \sum _{k' \lt k} \hat{f} _{k'}^{b}(x _i) - \sum _{k' \gt k} \hat{f} _{k'}^{b-1}(x _i)$$
 
-i.e. the already-updated trees in the current iteration ($k' < k$), and the not-yet-updated trees still holding their previous iteration's value ($k' > k$) — this is a Gibbs sampling step, using the latest available state of the system.
+i.e. the already-updated trees in the current iteration ($k' \lt k$), and the not-yet-updated trees still holding their previous iteration's value ($k' \gt k$) — this is a Gibbs sampling step, using the latest available state of the system.
 
 Given $r_i$, the tree is updated in two sub-steps:
 1. **Structure update (Metropolis-Hastings)**: propose a random perturbation to the tree structure (grow/prune/change/swap), and accept or reject it with probability depending on how well the perturbed structure explains $r_i$ relative to the prior (which penalizes overly deep/complex trees).

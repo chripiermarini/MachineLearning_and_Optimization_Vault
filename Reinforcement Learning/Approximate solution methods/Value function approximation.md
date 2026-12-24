@@ -11,9 +11,12 @@ We have had so far focused on *tabular methods*, meaning that we can map the act
 The solution is **value function approximation**: the main idea is to use parametric function approximation to estimate $v_{\pi}(s)$ and fits it across the entire state space. Hence
 
 $$
-\hat{v}(s,\textbf{w}) \approx v_{\pi}(s)\\
-\text{ or } \hat{q}(s, a, \textbf{w}) \approx q_{\pi}(s,a)\\
+\begin{gathered}
+\hat{v}(s,\textbf{w}) \approx v_{\pi}(s)\cr
+\text{ or } \hat{q}(s, a, \textbf{w}) \approx q_{\pi}(s,a)\cr
+\end{gathered}
 $$
+
 What that function could be? Possibly, a neural network, and update the parameter w using MC or TD.
 
 

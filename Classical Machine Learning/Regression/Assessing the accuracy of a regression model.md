@@ -5,6 +5,7 @@ We compute now the *Residual Standard Error*
 $$
 \text{RSE} = \sqrt{\frac{1}{n -2} \sum_{i=1}^{n}{(y_i - \hat{y_i})^{2}}}
 $$
+
 Other two important metrics are the *R-squared* or fraction of variance explained, which, as the name suggests, computes how much of the variance is actually explained by the model itself.  It can be shown that, the in the simple regression settings, the R-squared is equal to the square of the *linear correlation* between data, which formula is the following:
 
 $$

@@ -13,6 +13,7 @@ In this new [Model-free control](../Model-free%20methods/Model-free%20control.md
 $$
 \pi_{\theta}(s,a) = \mathbb{P}[a | s, \theta]
 $$
+
 #### Why is this important?
 
 1) Value functions might be very complex and defined in very large scenarios, hence it might be very effective in high-dimensional or continuous action spaces. In usual value-based-RL we need to compute a $\max_{a}$, and this itself might be very expensive. 
@@ -25,7 +26,7 @@ As disadvantages though, they typically converge to local optimum instead than g
 
 How do we measure the quality of a certain of a policy $\pi_\theta$? There might be three possible valid choices:
 
-1) Using the start value, i.e. $J_{1}(\theta) = V^{\pi_\theta}(s_1) = \mathbb{E}_{\pi_{\theta}}[v_1]$ 
+1) Using the start value, i.e. $J _{1}(\theta) = V^{\pi _\theta}(s _1) = \mathbb{E} _{\pi _{\theta}}[v _1]$ 
 2) Using the average value
 3) Using the average reward per time-step
 
@@ -42,17 +43,14 @@ Let $J(\theta)$ be any policy objective function. Policy gradient algorithms sea
 $$
 \Delta\theta = \alpha \nabla_{\theta}J(\theta).
 $$
+
 How do we compute such gradient? As we mentioned earlier there are three main methods:
 
 1) **Finite difference**: very easy but also very naive, as we basically compute the function variation in a neighbourhood of a point, towards all possible directions:
-   $$
-   \frac{\partial J(\theta)}{\partial \theta_k} \approx \frac{J(\theta + \epsilon u_k) - J(\theta)}{\epsilon}, \quad u_k \text{ unit vector along dimension } k.
-   $$
+   $$\frac{\partial J(\theta)}{\partial \theta_k} \approx \frac{J(\theta + \epsilon u_k) - J(\theta)}{\epsilon}, \quad u_k \text{ unit vector along dimension } k.$$
    Very easy, straightforward, but also computationally expensive. 
 2) **Score function**: we now compute the gradient analytically, and assume that the policy is differentiable whenever it is non-zero. We now compute the following identity:
-   $$
-   \nabla_{\theta}\pi_{\theta}(s,a) = \pi_{\theta}(s,a) \cdot \frac{\nabla_{\theta}\pi_{\theta}(s,a)}{\pi_{\theta}(s,a)} \\ = \pi_{\theta}(s,a)\nabla_{\theta}\log \pi_{\theta}(s,a).
-   $$
+   $$\nabla_{\theta}\pi_{\theta}(s,a) = \pi_{\theta}(s,a) \cdot \frac{\nabla_{\theta}\pi_{\theta}(s,a)}{\pi_{\theta}(s,a)} = \pi_{\theta}(s,a)\nabla_{\theta}\log \pi_{\theta}(s,a).$$
 In Machine Learning, the function $\nabla_{\theta}\log \pi_{\theta}(s,a)$ is quite known as *score function*.
 
 #### Possible probabilistic policies
@@ -62,10 +60,11 @@ We will also se a **Softmax policy** as a running example, and weight actions us
 $$
 \pi_{\theta}(s,a) \propto e^{\phi(s,a)^T\theta}
 $$
+
 The score function for this policy is basically the following
 
 $$
-\nabla_{\theta}\log\pi_{\theta}(s,a) = \phi(s,a) - \mathbb{E}_{\pi_{\theta}}[\phi(s,\cdot)]
+\nabla _{\theta}\log\pi _{\theta}(s,a) = \phi(s,a) - \mathbb{E} _{\pi _{\theta}}[\phi(s,\cdot)]
 $$
 
 Another policy might be a **Gaussian policy**, which is natural in continuous action spaces. Mean is a linear combination of state features $\mu(s) = \phi(s)^T\theta$, but the policy itself is a Gaussian, i.e. $a \sim N(\mu(s), \sigma^2)$.
@@ -79,18 +78,19 @@ When now can compute the likelihood ratios to compute the policy gradient:
 
 $$
 \begin{align*}
-J(\theta) &= \mathbb{E}_{\pi_\theta}[r] \\
-&= \sum_{s \in \mathcal{S}} d(s) \sum_{a \in \mathcal{A}} \pi_\theta(s, a)\mathcal{R}_{s,a} \\
-\nabla_\theta J(\theta) &= \sum_{s \in \mathcal{S}} d(s) \sum_{a \in \mathcal{A}} \pi_\theta(s, a)\nabla_\theta \log \pi_\theta(s, a)\mathcal{R}_{s,a} \\
-&= \mathbb{E}_{\pi_\theta}\left[\nabla_\theta \log \pi_\theta(s, a)r\right]
+J(\theta) &= \mathbb{E} _{\pi _\theta}[r] \cr
+&= \sum _{s \in \mathcal{S}} d(s) \sum _{a \in \mathcal{A}} \pi _\theta(s, a)\mathcal{R} _{s,a} \cr
+\nabla _\theta J(\theta) &= \sum _{s \in \mathcal{S}} d(s) \sum _{a \in \mathcal{A}} \pi _\theta(s, a)\nabla _\theta \log \pi _\theta(s, a)\mathcal{R} _{s,a} \cr
+&= \mathbb{E} _{\pi _\theta}\left[\nabla _\theta \log \pi _\theta(s, a)r\right]
 \end{align*}
 $$
 
 And how can we go to the multi-step MDP? We just substitute the reward with long-term value $Q^{\pi}(s,a)$. And hence, the policy gradient is the following:
 
 $$
-\nabla_{\theta}J(\theta) = \mathbb{E}_{\pi_\theta}[\nabla_{\theta}\log\pi_{\theta}(s,a)Q^{\pi_{\theta}}(s,a)]
+\nabla _{\theta}J(\theta) = \mathbb{E} _{\pi _\theta}[\nabla _{\theta}\log\pi _{\theta}(s,a)Q^{\pi _{\theta}}(s,a)]
 $$
+
 # Monte-Carlo Policy Gradient (REINFORCE)
 
 Please see the full algorithm on the book. Still, the essence is direct:
@@ -99,9 +99,7 @@ Please see the full algorithm on the book. Still, the essence is direct:
 2) Using policy gradient theorem;
 3) Using the return $v_t$ as an unbiased sample of the action-value function $Q^{\pi}(s_t, a_t)$, hence
    
-   $$
-   \Delta \theta = \alpha \nabla_{\theta} \log \pi_{\theta}(s_t, a_t)v_t
-   $$
+   $$\Delta \theta = \alpha \nabla_{\theta} \log \pi_{\theta}(s_t, a_t)v_t$$
 Still, the main disadvantage is that the Monte-Carlo policy gradient still has a high variance. We can solve this by using a *critic*.
 # Actor - Critic methods
 
@@ -110,6 +108,7 @@ We use a critic to estimate the action-value function, hence we have
 $$
 Q_w(s,a) \approx Q^{\pi_\theta}(s,a).
 $$
+
 Actor-critic algorithms maintain *two* sets of parameters:
 
 1) A Critic, which updates action-value function parameters $w$;
@@ -123,8 +122,8 @@ The critic is solving basically a policy evaluation problem: how good is policy 
 
 $$
 \begin{aligned}
-&A^{\pi_\theta}(s,a) = Q^{\pi_\theta}(s,a) - V^{\pi_\theta}(s) \\
-& \\
+&A^{\pi_\theta}(s,a) = Q^{\pi_\theta}(s,a) - V^{\pi_\theta}(s) \cr
+& \cr
 &\nabla_{\theta}J(\theta) = \mathbb{E}[\nabla_\theta\log \pi_\theta(s,a) A^{\pi_\theta}(s,a)]
 \end{aligned}
 $$
@@ -134,6 +133,7 @@ But then, how do we estimate the advantage function? Using, two approximators, o
 Still, the most frequent variant is using the TD error $\delta^{\pi_\theta} = r + \gamma V^{\pi_\theta}(s') - V^{\pi_\theta}(s)$. This TD error is an unbiased estimate of the advantage function, so we can use the TD error to compute the policy gradient:
 
 $$
-\nabla_\theta J(\theta) = \mathbb{E}_{\pi_\theta}[\nabla_\theta \log \pi_\theta(s,a) \delta^{\pi_\theta}] 
+\nabla _\theta J(\theta) = \mathbb{E} _{\pi _\theta}[\nabla _\theta \log \pi _\theta(s,a) \delta^{\pi _\theta}]
 $$
+
 Both critic and actor functions can be estimates at different time-scales, such as MC, TD, TD($\lambda$) or eligibility traces. 

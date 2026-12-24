@@ -4,8 +4,8 @@ Tags:
 
 Consider a linear mapping defined by a matrix $A \in R^{n \times m}$ such that $\phi: V \rightarrow W$. We can deifne the two important and related concepts:
 
-1) The **kernel** or *null space* of the linear mapping is the set of all vectors such that $\phi(x) = 0$. Hence, we can define formally as $Ker(\phi) = \phi^{-1}(0) =\{x \in V: Ax =0\}$.
-2) The **image** or *range* of the linear mapping is the set of all the vectors of W such that it does exist at least a vector in V which maps onto each one in W. Formally, we define it as $Im(\phi) = \phi(V) = \{x \in W: \exists y \in V: \phi(y) = x\}.$ 
+1) The **kernel** or *null space* of the linear mapping is the set of all vectors such that $\phi(x) = 0$. Hence, we can define formally as $Ker(\phi) = \phi^{-1}(0) =\lbrace x \in V: Ax =0\rbrace$.
+2) The **image** or *range* of the linear mapping is the set of all the vectors of W such that it does exist at least a vector in V which maps onto each one in W. Formally, we define it as $Im(\phi) = \phi(V) = \lbrace x \in W: \exists y \in V: \phi(y) = x\rbrace.$ 
 
 There are a few important properties related to images and kernels:
 
@@ -28,7 +28,7 @@ After we defined the concepts of kernel and images, we can now explain the rank-
 Consider the mapping $\phi: V \rightarrow W$, defined by the matrix $A \in R^{m \times n}$. Then the following holds:
 
 $$
-dim(Ker(\phi)) = dim(V) - dim(Im(\phi))  
+dim(Ker(\phi)) = dim(V) - dim(Im(\phi))
 $$
 
 Related topics:

@@ -9,12 +9,12 @@ As a **general definition**, we define matrices in the following way: given $m,n
 $$
 \boldsymbol{A} =
 \begin{bmatrix}
-a_{11} & a_{12} & \cdots & a_{1n} \\
-a_{21} & a_{22} & \cdots & a_{2n} \\
-\vdots & \vdots &        & \vdots \\
+a_{11} & a_{12} & \cdots & a_{1n} \cr
+a_{21} & a_{22} & \cdots & a_{2n} \cr
+\vdots & \vdots &        & \vdots \cr
 a_{m1} & a_{m2} & \cdots & a_{mn}
 \end{bmatrix},
-\quad a_{ij} \in \mathbb{R}\,.
+\quad a_{ij} \in \mathbb{R}\ .
 $$
 
 # Matrix operations
@@ -41,8 +41,8 @@ $$
 
 $$
 \begin{aligned}
-&\forall A,B \in R^{m \times n}, C,D \in R^{m \times p} : \\
-&(A + B)C = AC + BC \\
+&\forall A,B \in R^{m \times n}, C,D \in R^{m \times p} : \cr
+&(A + B)C = AC + BC \cr
 &A(C+D) = AC + AD
 \end{aligned}
 $$
@@ -62,8 +62,8 @@ Given a matrix $A$, we define $B = A^{-1}$ the *inverse matrix* of $A$ if and on
 
 $$
 \begin{aligned}
-&AA^{-1} = I = A^{-1}A\\
-&(AB)^{-1} = B^{-1}A^{-1} \\
+&AA^{-1} = I = A^{-1}A\cr
+&(AB)^{-1} = B^{-1}A^{-1} \cr
 & (A + B)^{-1} \neq A^{-1} + B^{-1}
 \end{aligned}
 $$
@@ -76,8 +76,8 @@ Symmetric matrices benefit from a specific property, for which if $A$ and $B$ ar
 
 $$
 \begin{aligned}
-&(A^{T})^T = A\\
-&(AB)^{T} = B^{T}A^{T} \\
+&(A^{T})^T = A\cr
+&(AB)^{T} = B^{T}A^{T} \cr
 & (A + B)^{T} = A^{T} + B^{T}
 \end{aligned}
 $$
@@ -103,12 +103,18 @@ where the component before $b$ is actually the psuedo-inverse matrix.
 # Positive definite
 
 A symmetric matrix $A \in \mathbb{R}^{n \times n}$ is called **positive definite** if
-$$x^\top A x > 0 \quad \forall x \in \mathbb{R}^n \setminus \{0\},$$
+$$x^\top A x \gt 0 \quad \forall x \in \mathbb{R}^n \setminus \lbrace0\rbrace,$$
 and **positive semidefinite** if $x^\top A x \geq 0$ for all $x \in \mathbb{R}^n$. Equivalently, a symmetric matrix is positive definite if and only if all its eigenvalues are strictly positive (positive semidefinite if they are non-negative). 
 
 Another practical criterion is Sylvester's: $A$ is positive definite if and only if all its leading principal minors are positive. 
 
-For instance, $A = \begin{bmatrix} 1 & -1 \\ -1 & 2 \end{bmatrix}$ is positive definite, since $x^\top A x = (x_1 - x_2)^2 + x_2^2$ vanishes only for $x = 0$. Symmetric positive definite matrices are exactly those that define an inner product through $\langle x, y \rangle = x^\top A y$. Moreover, for any matrix $A$, the matrix $A^\top A$ is always positive semidefinite, and it is positive definite (hence invertible) if and only if $A$ has full column rank.
+For instance, the matrix
+
+$$
+A = \begin{bmatrix} 1 & -1 \cr -1 & 2 \end{bmatrix}
+$$
+
+is positive definite, since $x^\top A x = (x_1 - x_2)^2 + x_2^2$ vanishes only for $x = 0$. Symmetric positive definite matrices are exactly those that define an inner product through $\langle x, y \rangle = x^\top A y$. Moreover, for any matrix $A$, the matrix $A^\top A$ is always positive semidefinite, and it is positive definite (hence invertible) if and only if $A$ has full column rank.
 
 
 Related topics:

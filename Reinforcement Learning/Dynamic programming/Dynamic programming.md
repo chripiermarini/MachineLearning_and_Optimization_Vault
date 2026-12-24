@@ -9,6 +9,7 @@ Policy evaluation entails computing the performance of the policy in terms of va
 $$
 v_{\pi}(s_t) = \sum_{a_t}\pi(a_t|s_t) \left[ r(a_t, s_t) + \gamma \sum_{s_{t+1}}Pr(s_{t+1}| a_t, s_t) v_{\pi}(s_{t+1})\right]
 $$
+
 This is a recursive formula that needs to use each possible future state in order to compute the value function at the current state.
 
 **Caveat:** how do we compute these values? 

@@ -5,5 +5,5 @@ Possibly the simplest method to decide which action to take, an action-value met
 Hence, a mathematical formulation of this would be
 
 $$
-Q_t(a) = \frac{\sum_{i=1}^{t-1}\mathbb{1}_{A_i = a}R_i}{\sum_{i=1}^{t-1} \mathbb{1}_{A_i = a}}
+Q _t(a) = \frac{\sum _{i=1}^{t-1}\mathbb{1} _{A _i = a}R _i}{\sum _{i=1}^{t-1} \mathbb{1} _{A _i = a}}
 $$

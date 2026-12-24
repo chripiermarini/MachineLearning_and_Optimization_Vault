@@ -30,6 +30,7 @@ We average the sampled returns computed the first time we visit each state. By e
 $$
 V(s) \rightarrow v_{\pi}(s) \text{ as } N(s)\rightarrow \infty
 $$
+
 ##### Every-visit Monte-Carlo policy evaluation
 
 We average the expected return computed *every* time we visit each state. By employing the law of large numbers, we expect the sample average to converge to the actual average:
@@ -37,6 +38,7 @@ We average the expected return computed *every* time we visit each state. By emp
 $$
 V(s) \rightarrow v_{\pi}(s) \text{ as } N(s)\rightarrow \infty
 $$
+
 Very important here is [Incremental computation of rewards](../Introduction/Incremental%20computation%20of%20rewards.md).
 
 ##### Incremental Monte Carlo updates
@@ -46,6 +48,7 @@ Apart from the above formula explaining how incremental updates can be computes,
 $$
 V(s_t) \leftarrow V(s_t) + \alpha(G_t - V(s_t))
 $$
+
 # Temporal Difference (TD) methods
 
 A different class of methods, model-free, *incomplete* episodes by *bootstrapping*. Bootstrapping entails that we update the guess towards another guess. It is the fundamental idea behind TD learning.
@@ -78,6 +81,7 @@ Ultimately speaking, we know that the Monte Carlo method converges to the soluti
 $$
 \sum_{k=1}^K\sum_{t=1}^{T_k}(g_t^k - V(s_t^k))^{2}
 $$
+
 while the TD method converges to the solution with max likelihood Markov model.
 
 TD exploits Markov property, while MC does not. TD is then more efficient in Markov environments, while MC is more effective in non-Markov environments. 

@@ -124,7 +124,7 @@ $$
 Such probabilties are also deemed *conditional class probabilties*. We want to compute the Bayes optimal classifier as the following:
 
 $$
-C(x) = j \text{ if } p_{j}(x) = \text{max}\{p_{1}(x), p_{2}(x) \dots, p_{K}(x)\} 
+C(x) = j \text{ if } p_{j}(x) = \text{max}\lbrace p_{1}(x), p_{2}(x) \dots, p_{K}(x)\rbrace
 $$
 
 The $C(x)$ function assigns then the class of a given input associated with the highest probability. 
@@ -134,7 +134,7 @@ In classification task we can also use a ***Nearest neighbors averaging*** algor
 We measure the performance of the classifier model using the **misclassification rate of error**, i.e. the number of classification mistakes given the input examples:
 
 $$
-\text{Err}_{\hat{C}} = Avg(\mathbb{I}[y_{i} \neq \hat{C}(x)])
+\text{Err} _{\hat{C}} = Avg(\mathbb{I}[y _{i} \neq \hat{C}(x)])
 $$
 
 We now look at a graphical representation of the K-nearest neighbors procedure in two dimensions. The black curve represent the *contour*.

@@ -12,9 +12,7 @@ There are multiple relevant properties referred to the rank of a matrix A:
 4) The linearly independent columns of the matrix $A$ span a subspace $U \subseteq R^{m}$ which dimension is $rk(A)$. Such subspace is also called *image* or *range*.
 5) Let's consider now the subspace of the solution of the linear system $Ax = 0$. Such subspace is called *kernel* or *null space*. For the **full rank theorem**, we have that
 
-   $$
-   dim(\text{Dominion of x}) = dim(kernel) + dim(image).
-   $$
+   $$dim(\text{Dominion of x}) = dim(kernel) + dim(image).$$
 
    Hence, given point 4), we know that $dim(kernel) = n - rk(A)$. (Always recall that the dimension of the dominion is the number of columns of A, as each column has a specific coefficient).
 

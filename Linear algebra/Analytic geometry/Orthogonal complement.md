@@ -5,6 +5,7 @@ Consider a vector space $V$ of dimension $D$, and now we consider a vector subsp
 In practice, this means that any vector $x \in V$ can be defined as linear combination of the vectors in $U$ and the vectors in $U^{\perp}$:
 
 $$
-x = \sum_{i=1}^{\|U\|}\lambda_ib_i + \sum_{j=1}^{\|U^{\perp}\|}\mu_jb^{\perp}_j
+x = \sum_{i=1}^{\Vert U\Vert}\lambda_ib_i + \sum_{j=1}^{\Vert U^{\perp}\Vert}\mu_jb^{\perp}_j
 $$
+
 In general, we can also define the concepts of *normal vectors* w.r.t another vectors space/subspace, meaning a vector which is orthogonal w.r.t all the vectors of such space.

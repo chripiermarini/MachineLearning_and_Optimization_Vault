@@ -7,18 +7,21 @@ The *Law of large numbers* is one of the most fundamentals theorems in probabili
 In other words, we define the *sample average*:
 
 $$
-\bar{X}_n = \frac{\sum_{i = 1}^{n} X_i}{n} 
+\bar{X} _n = \frac{\sum _{i = 1}^{n} X _i}{n}
 $$
+
 and the true mean (*expectation*) of the population:
 
 $$
 \mu = \mathbb{E}[X_i]
 $$
+
 Hence, we have the convergence in probability
 
 $$
-\lim_{n \rightarrow \infty} \mathbb{P}(|\bar{X}_n - \mu(X)| > \epsilon) = 0 
+\lim_{n \rightarrow \infty} \mathbb{P}(|\bar{X}_n - \mu(X)| \gt \epsilon) = 0
 $$
+
 The above definition concerns the so called *weak law of large numbers*. 
 
 ***Proof***:
@@ -27,15 +30,16 @@ The above definition concerns the so called *weak law of large numbers*.
 
 # Strong Law of Large Numbers
 
-If $Y_1, Y_2, \dots$ are i.i.d. with $\mathbb{E}|Y_1| < \infty$ and $\mu = \mathbb{E}[Y_1]$, then
+If $Y_1, Y_2, \dots$ are i.i.d. with $\mathbb{E}|Y_1| \lt \infty$ and $\mu = \mathbb{E}[Y_1]$, then
 
 $$
 \frac{1}{n}\sum_{i=1}^{n} Y_i \longrightarrow \mu \quad \text{almost surely}
 $$
+
 # Weak Law of Large Numbers
 
-If $Y_1, Y_2, \dots$ are i.i.d. with $\mathbb{E}|Y_1| < \infty$ and $\mu = \mathbb{E}[Y_1]$, then, for every $\varepsilon > 0$,
+If $Y_1, Y_2, \dots$ are i.i.d. with $\mathbb{E}|Y_1| \lt \infty$ and $\mu = \mathbb{E}[Y_1]$, then, for every $\varepsilon \gt 0$,
 
 $$
-\lim_{n \to \infty} \mathbb{P}\left(\left|\frac{1}{n}\sum_{i=1}^{n} Y_i - \mu\right| > \varepsilon\right) = 0
+\lim_{n \to \infty} \mathbb{P}\left(\left|\frac{1}{n}\sum_{i=1}^{n} Y_i - \mu\right| \gt \varepsilon\right) = 0
 $$

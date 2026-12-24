@@ -1,7 +1,7 @@
 
 $K$-nearest neighbors can be also easily applied in this context. KNN classifies a point based on the **distance** to other observations (typically Euclidean distance). This means the **scale** of each variable directly affects the classification outcome — variables with larger numeric ranges dominate the distance calculation, regardless of their actual predictive importance.
 
-**Example** (ISLR): with `salary` (USD) and `age` (years), a $1,000 difference in salary numerically dwarfs a 50-year difference in age — even though intuitively the age gap is far more meaningful. If `age` were measured in minutes instead of years, it would suddenly dominate instead. The result changes based on an arbitrary choice of units, which is undesirable.
+**Example** (ISLR): with `salary` (USD) and `age` (years), a \$1,000 difference in salary numerically dwarfs a 50-year difference in age — even though intuitively the age gap is far more meaningful. If `age` were measured in minutes instead of years, it would suddenly dominate instead. The result changes based on an arbitrary choice of units, which is undesirable.
 
  The fix is the `StandardScaler` object. It standardizes each variable to mean 0, standard deviation 1:
 

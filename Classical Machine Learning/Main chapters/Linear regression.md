@@ -9,7 +9,7 @@ There might be multiple questions to answer to check if the model works fine:
 
 The usual structure is the same:
 
-$$ 
+$$
 \hat{y} = \hat{\beta_{0}} + \hat{\beta_{1}}x
 $$
 
@@ -26,7 +26,8 @@ Furthermore, in order not have the accuracy defined by a single point estimation
 $$
 \left[ \hat{\beta_0} - 2 \cdot \text{SE}(\hat{\beta_0}), \ \hat{\beta_0} + 2 \cdot \text{SE}(\hat{\beta_0}) \right]
 $$
-This is supposed to have the true value of the parameter, with a given confidence of $95\%$ .
+
+This is supposed to have the true value of the parameter, with a given confidence of 95%.
 
 *Disclaimer*: the term **2** in front of the standard error values is taken by assuming a generic number of degrees of freedom, and a confidence of 95%. If one want to be extremely precise, please recall the theory of confidence intervals: the values must be taken from the table of values from the t-Student distribution, taking $n-2$ degrees of freedom and the associated $t_{\alpha/2}$ score. We are using $\alpha/2$ because the test is bilateral.
 ##### Hypothesis testing of the linear regression parameters
@@ -42,7 +43,7 @@ Here comes one of the most crucial concepts of hypothesis testing. In order to t
 In this test, the t-statistic is the following:
 
 $$
-\frac{\hat{\beta_{1}} - 0}{SE(\hat{\beta_{1}})} 
+\frac{\hat{\beta_{1}} - 0}{SE(\hat{\beta_{1}})}
 $$
 
 Then we compare this value against the values of table of the t-distribution, considering the degrees of freedom and the confidence. 
@@ -55,11 +56,11 @@ There is a 1:1 relationship between confidence interval and hypothesis testing: 
 
 **Remember**: for a two-sided test at α = 0.05:
 
-$$P(|Z| > 1.960) = 0.05$$
+$$P(|Z| \gt 1.960) = 0.05$$
 
 This is because the 0.05 is split symmetrically between the two tails:
 
-$$P(Z > 1.960) = 0.025 \quad \text{and} \quad P(Z < -1.960) = 0.025$$
+$$P(Z \gt 1.960) = 0.025 \quad \text{and} \quad P(Z \lt -1.960) = 0.025$$
 
 $$0.025 + 0.025 = 0.05 = \alpha$$
 
@@ -68,7 +69,7 @@ So 1.960 is the number you compare your test statistic to directly, and it aslo 
 
 The general Multiple Linear Regression extends the simple model in order to take more than one predictor:
 
-$$ 
+$$
 \hat{y} = \hat{\beta_{0}} + \hat{\beta_{1}}x_1 + \hat{\beta_{2}}x_2 + \dots + \hat{\beta_{n}}x_n
 $$
 
@@ -92,6 +93,7 @@ In order to check if the predictors are actually useful, one might use the *F-st
 $$
 F = \frac{(TSS - RSS)/ p}{RSS/(n-p-1)} \quad \approx F_{p, n-p-1}
 $$
+
 When fitting a regression model, it is important to decide which are the most important variables. The most direct approach is to use the *best subsets/all subsets* regression. The main problem is that the number of possible subsets might be extremely big.
 
 There two possible (complementary) methods to select which predictors are the most relevant: the *forward selection* and the *backward selection*, which require starting from the null model (intercept only) and adding parameters until the p-value for he parameters becomes too high.

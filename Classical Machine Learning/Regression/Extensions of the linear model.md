@@ -19,4 +19,5 @@ Another important extension of the linear regression are the models with ***non-
 $$
 y = \beta_{0} + \beta_{1}x_1 + \beta_{2}x_2^{2}
 $$
+
 In this case, the model itself has a polynomial structure, but still the model is called linear as it is linear in the coefficients. 

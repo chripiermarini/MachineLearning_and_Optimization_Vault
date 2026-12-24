@@ -9,6 +9,7 @@ All of the following metrics are based on the same foundation value, which is th
 $$
 e_t = y_t - \hat{y}_t,
 $$
+
 where $y_t$ is the actual value and the $\hat{y}_t$ is the forecasted value on time $t$.
 # Scale-dependent metrics
 
@@ -17,17 +18,13 @@ Scale-dependent metrics provide an estimate of the forecasting error which is in
 The most widely used metrics are the following:
 
 1) MAE, Mean Absolute Error: 
-   $$
-   \text{MAE}=\frac{\sum_{t = 1}^{T}|e_t|}{T}
-   $$
+   $$\text{MAE}=\frac{\sum_{t = 1}^{T}|e_t|}{T}$$
    It represents the average error over all test data, computed in the same scale of the unit of measure. Minimising MAE will lead to forecasting methods that forecast the median. This metric treats all the errors linearly, so an error of 10 counts twice as more as an error of 5. MAE is not as sensitive as RMSE when outliers appear in our data. 
    
 	-> In nutshell: same unit, error counted linearly, more stable when outliers appear.
 
 2) RMSE, Root Mean Squared Error:
-   $$
-   \text{RMSE}= \sqrt{\frac{\sum_{t = 1}^{T}(e_t)^2}{T}}
-   $$
+   $$\text{RMSE}= \sqrt{\frac{\sum_{t = 1}^{T}(e_t)^2}{T}}$$
    It represents the root of average of the squares of the error. Squaring the error implies two specific features: the metric function, if treated as a loss function, is differentiable at all points (and, with this structure, it is also convex) apart from cases in which all errors are zero, and large errors count more than in MAE.  For the same reason, outliers impact more than in MAE. 
 
 Check the appendix for an explanation of why the first loss computes a forecast for the median, while the second for the mean.
@@ -41,17 +38,21 @@ Percentage metrics express a statistic of the forecasting error in proportion of
 $$
 \text{MAPE} = 100/T \cdot \sum_{t=1}^{T}{\frac{|e_t|}{y_t}}
 $$
+
 As stated before, the metric is scale-independent, but it is important not to have values of  $y_t$ close to 0. Do not forgot the T outside, otherwise it is not a mean. As the underestimate are limited at 100%. it might penalize more the models that overestimate rather than the ones that underestimate. 
 
 2) WAPE, Weighted Absolute Percentage Error, where the absolute percentage error of an observation $y_t$ is weighted by the value of the same $y_t$:
+
 $$
 \text{WAPE} = \frac{\sum_{t= 1}^T|e_t|}{\sum_{t=1}^{T}y_t}
 $$
+
 In this case, we are summing all the errors and then dividing by the sum of the observed values. The weight is specifically $y_t$ because the following applies:
 
 $$
 \text{WAPE} = \sum_{t=1}^{T} \left(\frac{y_t}{\sum y_t} \cdot \frac{|e_t|}{y_t}\right) = \sum w_t * \text{APE},
 $$
+
 where APE is the Absolute Percentage Error. 
 
 Unlike **MAPE**, WAPE doesn’t **blow up** when individual actuals are near **zero** (common for slow-moving SKUs), and it lets **high-volume** items dominate — reflecting real demand. It stays defined as long as total demand isn’t zero, which makes it the **default** accuracy metric in demand planning.

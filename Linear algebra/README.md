@@ -1,6 +1,3 @@
-Personal notes on Linear algebra, built upon *Mathematics for Machine Learning* (Deisenroth, Faisal, Ong).
-
-Given my personal background, I can feel confident skipping the most basic topics (such as definitions of Linear Algebra, Systems of Linear Equation, etc.)
 
 ###### Main chapters
 
@@ -21,3 +18,5 @@ Given my personal background, I can feel confident skipping the most basic topic
 	- [Projections](Analytic%20geometry/Projections.md)
 	- [Rotations](Analytic%20geometry/Rotations.md)
 3) Matrix decompositions (`Matrix decompositions/`)
+	- [[Determinant and trace]]
+	- [[Eigenvalues and eigenvectors]]

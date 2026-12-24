@@ -6,8 +6,8 @@ Consider a subspace $U \subseteq V$ of a vector space $V$, and a point $x_0 \in 
 
 $$
 \begin{aligned}
-L &= x_0 + U = \{x_0 + u: u \in U\} \\
-&= \{v \in V \mid \exists u \in U: v = x_0 + u\} \subseteq V
+L &= x_0 + U = \lbrace x_0 + u: u \in U\rbrace \cr
+&= \lbrace v \in V \mid \exists u \in U: v = x_0 + u\rbrace \subseteq V
 \end{aligned}
 $$
 
@@ -35,19 +35,25 @@ Affine mappings benefit from the following properties:
 
 We work in $\mathbb{R}^2$. Consider two affine mappings:
 
-* $\Phi_1(x) = Ax + a$, with $A = \begin{pmatrix}0&-1\\1&0\end{pmatrix}$ (rotation by 90°) and $a = \begin{pmatrix}1\\0\end{pmatrix}$
-* $\Phi_2(y) = By + b$, with $B = \begin{pmatrix}2&0\\0&1\end{pmatrix}$ (scaling by 2 along $x$) and $b = \begin{pmatrix}0\\3\end{pmatrix}$
+* $\Phi_1(x) = Ax + a$, where $A$ is a rotation by 90° and $a$ a translation;
+* $\Phi_2(y) = By + b$, where $B$ is a scaling by 2 along $x$ and $b$ a translation;
+
+with
+
+$$
+A = \begin{pmatrix}0&-1\cr1&0\end{pmatrix},\quad a = \begin{pmatrix}1\cr0\end{pmatrix},\qquad B = \begin{pmatrix}2&0\cr0&1\end{pmatrix},\quad b = \begin{pmatrix}0\cr3\end{pmatrix}.
+$$
 
 The composition is:
 
 $$
-(\Phi_2\circ\Phi_1)(x) = B(Ax + a) + b = \underbrace{BA}_{\text{linear part}}\,x + \underbrace{Ba + b}_{\text{translation}}
+(\Phi _2\circ\Phi _1)(x) = B(Ax + a) + b = \underbrace{BA} _{\text{linear part}}\ x + \underbrace{Ba + b} _{\text{translation}}
 $$
 
 Numerically:
 
 $$
-BA = \begin{pmatrix}0&-2\\1&0\end{pmatrix},\qquad Ba+b = \begin{pmatrix}2\\0\end{pmatrix}+\begin{pmatrix}0\\3\end{pmatrix} = \begin{pmatrix}2\\3\end{pmatrix}
+BA = \begin{pmatrix}0&-2\cr1&0\end{pmatrix},\qquad Ba+b = \begin{pmatrix}2\cr0\end{pmatrix}+\begin{pmatrix}0\cr3\end{pmatrix} = \begin{pmatrix}2\cr3\end{pmatrix}
 $$
 
 Hence $\Phi_2\circ\Phi_1$ is still affine, with linear part $BA$ (the composition of the linear parts) and translation $Ba+b$.

@@ -30,7 +30,7 @@ $$\delta_k(x) = x \cdot \frac{\mu_k}{\sigma^2} - \frac{\mu_k^2}{2\sigma^2} + \lo
 
 The classifier assigns an observation $x$ to the class $k$ that maximizes $\delta_k(x)$:
 
-$$\hat{y} = \arg\max_{k} \; \delta_k(x)$$
+$$\hat{y} = \arg\max_{k} \  \delta_k(x)$$
 
 Notice that $\delta_k(x)$ is a linear function of $x$, which is exactly why the method is called linear discriminant analysis: the decision boundary between any two classes $k$ and $l$ is obtained by setting $\delta_k(x) = \delta_l(x)$, which results in a linear equation in $x$.
 
@@ -44,7 +44,7 @@ where $n_k$ is the number of training observations belonging to class $k$, and $
 
 2) Estimating the class mean, $\hat{\mu}_k$
 
-$$\hat{\mu}_k = \frac{1}{n_k} \sum_{i: y_i = k} x_i$$
+$$\hat{\mu} _k = \frac{1}{n _k} \sum _{i: y _i = k} x _i$$
 
 This is the average of $x$ over only the observations belonging to class $k$.
 
@@ -62,7 +62,7 @@ The classifier then assigns $x$ to the class $k$ that maximizes $\hat{\delta}_k(
 
 *Please remember*: if we wanted to compare the main structure of the two models, remember that the function we will use for logistic is actually the logistic regression function, in the case of LDA, we are using the discriminant function actually!
 
-##### Linear discriminant analysis with more than one variable ($p>1$)
+##### Linear discriminant analysis with more than one variable ($p\gt1$)
 
 The mathematics becomes slightly complicated in a sense, by the most important part is that variance is substituted by the covariance matrix.
 

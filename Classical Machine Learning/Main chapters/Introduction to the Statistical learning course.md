@@ -6,10 +6,13 @@ Recognising spam emails, recognising handwritten data, etc.
 ##### Notation and definitions
 In both the course and the book, a lot of linear algebra and matrix will be used. Just to make sure, variables will usually be 2-dimensional. *Independent features/variables/predictors* $x_{i,j}$ will be associated with the $i$-th observation and $j$-th feature. Matrix then will have the following notation:
 
-$$A = \begin{pmatrix}
-x_{1,1} & x_{1,2} \\
+$$
+A = \begin{pmatrix}
+x_{1,1} & x_{1,2} \cr
 x_{2,1} & x_{2,2}
-\end{pmatrix}$$
+\end{pmatrix}
+$$
+
 The model will then provide the so-called *response* or *dependent variable*.
 
 There exists multiple Learning frameworks. In the first instance, we will focus on ***Supervised** **Learning***. *Supervised learning* is the stat learning framework in which we train our model to understand an underlying phenomenon to provide the correct response given a new set of input data. In the training phase, each input data has a specific label, which represents the actual realisation of the phenomenon given the input settings (e.g. when predicting wage, we already know the age, degree and gender of the person). 

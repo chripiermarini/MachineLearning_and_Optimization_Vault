@@ -25,7 +25,9 @@ Whatever it is the algorithm that we apply for classification, we still need to 
    
 $$
 \text{F1\_score} = 2 \cdot \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
-$$ It basically represents the harmonic mean applied on the main classification metrics. This metric punishes more bad models, as if one model has high precision but low recall, it will show. This metric is especially useful when classes are unbalanced, where accuracy alone would be misleading (e.g., a model that predicts "negative" for everything can have 99% accuracy on a rare-disease dataset but catches zero cases — F1 would expose this immediately since recall = 0).
+$$
+
+It basically represents the harmonic mean applied on the main classification metrics. This metric punishes more bad models, as if one model has high precision but low recall, it will show. This metric is especially useful when classes are unbalanced, where accuracy alone would be misleading (e.g., a model that predicts "negative" for everything can have 99% accuracy on a rare-disease dataset but catches zero cases — F1 would expose this immediately since recall = 0).
 ##### ROC curve
 
 *ROC curve*: *Receiving Operating Characteristics* curve, it plots in 2D graph the curve which represent of how much specificity of the model we sacrifice in order to have an improvement in the recall/sensitivity. We would like to have curve which is as high as possible. 

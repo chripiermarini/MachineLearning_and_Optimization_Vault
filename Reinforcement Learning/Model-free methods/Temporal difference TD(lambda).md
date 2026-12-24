@@ -5,10 +5,11 @@ So far we have seen the that Temporal Difference learning allows to compute an e
 
 Hence we can consider the so-called *n-Step return*, where n indicates the number of forward looking steps:
 
-$$ \begin{aligned}
-&n= 1 \quad &G_t^{(1)} = R_{t+1} + \gamma V(s_{t+1}) \\
-&n= 2 \quad &G_t^{(2)} = R_{t+1} + \gamma R_{t+2} + \gamma^{2}V(S_{t+2})\\
-&&\dots \\
+$$
+\begin{aligned}
+&n= 1 \quad &G_t^{(1)} = R_{t+1} + \gamma V(s_{t+1}) \cr
+&n= 2 \quad &G_t^{(2)} = R_{t+1} + \gamma R_{t+2} + \gamma^{2}V(S_{t+2})\cr
+&&\dots \cr
 &n= n \quad &G_t^{(n)} = R_{t+1} + \gamma R_{t+2} + \dots + \gamma^{n-1}R_{t+n} + \gamma^{n}V(S_{t+n})
 \end{aligned}
 $$
@@ -20,4 +21,5 @@ Hence, we actually compute a weighted average of the n-step forward rewards, usi
 $$
 G_{t}^{\lambda} = (1- \lambda)\sum_{n=1}^{\infty} \lambda^{n-1}G_t^{(n)}
 $$
+
 (check yourself Forward-view and backward-view of TD(lambda)).

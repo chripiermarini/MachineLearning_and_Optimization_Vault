@@ -13,10 +13,11 @@ Simple refresher on **SGD**: define $J(w)$ a differentiable function of paramete
 $$
 \nabla_w J(\textbf{w}) = \left( dJ/dw_1 \dots dJ/dw_n\right)^T
 $$
+
 We introduced as this is the main method to compute the optimal estimate of the value function, by minimizing the following function:
 
 $$
-J(w) = \mathbb{E}_{\pi}\left[ (v_\pi(S) - \hat{v}(S,w))^2\right].
+J(w) = \mathbb{E} _{\pi}\left[ (v _\pi(S) - \hat{v}(S,w))^2\right].
 $$
 
 Here, we are essentially trying to compute the optimal parameter w which minimize the difference between the true value function and the predicted value function based on $\textbf{w}$.
@@ -27,14 +28,16 @@ We represent the state by a *feature vector*, which is basically the collection 
 We introduced this concept since we want to represent value function by a linear combination of the features:
 
 $$
-\hat{v}(S, \textbf{w}) = x(S)^T\textbf{w} = \sum_{j=1}^{n}x_j(S)w_j 
+\hat{v}(S, \textbf{w}) = x(S)^T\textbf{w} = \sum_{j=1}^{n}x_j(S)w_j
 $$
+
 Through this method, we have an objective function which is quadratic (convex) in parameters $\textbf{w}$ 
 
 
 $$
-J(w) = \mathbb{E}_{\pi}\left[ (v_\pi(S) - x(S)^Tw)^2\right].
+J(w) = \mathbb{E} _{\pi}\left[ (v _\pi(S) - x(S)^Tw)^2\right].
 $$
+
 As we know, local minima are global minima if the function is convex, and the update rule is also quite easy as the derivative w.r.t estimate of the action-state value function is basically just $x(S)$, which is the feature space itself.
 
 The update is juts step size, times the prediction error times the feature space.

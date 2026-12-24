@@ -7,29 +7,24 @@ This chapter focuses then to provide information regarding *multi-objective opti
 The concept of Pareto optimality is mandatory in a multi-objective optimization environment. A point is Pareto optimal if it is not possible to improve one objective function without worsening at least another one. In a multi-objective optimization framework, we have the following standard model:
 
 $$
-\begin{equation}
 \begin{aligned}
-\min_{x} \quad & y = f(x) \\
+\min_{x} \quad & y = f(x) \cr
 \text{s.t.} \quad & g(x) \leq 0
 \end{aligned}
-\end{equation}
 $$
 
-where, in multi-objective settings, we have $y \in \mathbb{R}^{m}$, with $m > 1$. This means that each point $x$ is associated with an objective function value that is a multidimensional vector, not a scalar.
+where, in multi-objective settings, we have $y \in \mathbb{R}^{m}$, with $m \gt 1$. This means that each point $x$ is associated with an objective function value that is a multidimensional vector, not a scalar.
 
 In this settings, it is said that a point $x$ *dominates* another one $x'$  if it is better than the other with respect of some dimensions, and it is not worse with respect of the remaining dimensions. In other words, the following happens:
 
 $$
-\begin{equation}
 \begin{aligned}
-&f_i(x) \leq f_i(x') \quad \text{for $i$ in }1:m  \\
-\\
-
-\text{and  } &f_i(x) < f_i(x') \quad \text{for some $i$}
+&f_i(x) \leq f_i(x') \quad \text{for } i \text{ in } 1:m  \cr
+\cr
+\text{and  } &f_i(x) \lt f_i(x') \quad \text{for some } i
 \end{aligned}
-\end{equation}
-
 $$
+
 A point is said to be *Pareto optimal* if there is no point that dominates it. The set of Pareto optimal points forms the *Pareto frontier*, all these points lie in the image space of the multidimensional objective function. There can be multiple ways to generate the Pareto front, that would be explained in the following sections.
 
 ![Screenshot 2026-08-19 alle 11.52.53|485](../../Pictures/Screenshot%202026-08-19%20alle%2011.52.53.png)
@@ -47,40 +42,35 @@ There exist multiple methods to perform multi-objective optimization and generat
 One one side, we have the *standard constraint method*, for which we basically select $m-1$ objective functions, with only one remaining. We would cap the selected objective functions by a vector $\boldsymbol{c}$ , and minimize with respect to the only objective function remained:
 
 $$
-\begin{equation}
 \begin{aligned}
-\min_{x} \quad & f_1(x) \\
-\text{s.t.} \quad & f_2(x) \leq \textbf{c}_1 \\
-&f_3(x) \leq \textbf{c}_2 \\
-&\vdots \\
-&f_{m}(x) \leq \textbf{c}_{m-1} \\
+\min _{x} \quad & f _1(x) \cr
+\text{s.t.} \quad & f _2(x) \leq \textbf{c} _1 \cr
+&f _3(x) \leq \textbf{c} _2 \cr
+&\vdots \cr
+&f _{m}(x) \leq \textbf{c} _{m-1} \cr
 &x \in \mathcal{X}
 \end{aligned}
-\end{equation}
 $$
 
-On the other side, one can use a *lexicographic method*, which orders all the objective functions based on importance/relevance. The iterative algorithm then takes the most important objective function, and compute the optimal value $y*$ with respect to that (and the original problem constraints). Then, the second most important objective function is computed, using a new constraint $f_1(x) \leq y*$ on the problem. Hence:
+On the other side, one can use a *lexicographic method*, which orders all the objective functions based on importance/relevance. The iterative algorithm then takes the most important objective function, and compute the optimal value $y^{\ast}$ with respect to that (and the original problem constraints). Then, the second most important objective function is computed, using a new constraint $f_1(x) \leq y^{\ast}$ on the problem. Hence:
 
 1st iteration:
 
 $$
-\begin{equation}
 \begin{aligned}
-&\min_{x} \quad & f_1(x) \\
+&\min_{x} \quad & f_1(x) \cr
 &\text{s.t.} &x \in \mathcal{X}
 \end{aligned}
-\end{equation}
 $$
+
 2nd iteration:
 
 $$
-\begin{equation}
 \begin{aligned}
-&\min_{x} \quad & f_2(x) \\
-&\text{s.t.} &x \in \mathcal{X} \\
+&\min_{x} \quad & f_2(x) \cr
+&\text{s.t.} &x \in \mathcal{X} \cr
 & &f_1(x) \leq y^*_1
 \end{aligned}
-\end{equation}
 $$
 
 ![Screenshot 2026-08-19 alle 12.32.36](../../Pictures/Screenshot%202026-08-19%20alle%2012.32.36.png)

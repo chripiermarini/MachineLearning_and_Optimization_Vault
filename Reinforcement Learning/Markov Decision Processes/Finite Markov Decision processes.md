@@ -26,12 +26,13 @@ For example:
 $$
 p(s_{t+1}|a_t, s_t)  = \sum_{r \in \mathcal{R}}p(s_{t+1}, r | a_t, s_t)
 $$
+
 We can also compute the expected rewards for the *state-action pairs* as a two argument function:
 
 $$
 r(s,a) \doteq \mathbb{E}[R_t \mid S_{t-1}=s, A_{t-1}=a] = \sum_{r \in \mathcal{R}} r \sum_{s' \in \mathcal{S}} p(s',r \mid s,a)
-
 $$
+
 And the expected reward given the state-action-next state:
 
 $$

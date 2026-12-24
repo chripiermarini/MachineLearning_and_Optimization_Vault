@@ -6,15 +6,11 @@ In mathematics, a **vector** is an element of a vector space. A **vector space**
 
 1. **Vector addition**
 
-   $$
-   + : V \times V \rightarrow V
-   $$
+   $$+ : V \times V \rightarrow V$$
 
 2. **Scalar multiplication**
 
-   $$
-   \cdot : \mathbb{K} \times V \rightarrow V
-   $$
+   $$\cdot : \mathbb{K} \times V \rightarrow V$$
 
 such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \beta \in \mathbb{K}$, the following axioms hold:
 
@@ -22,8 +18,8 @@ such that, for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all $\alpha, \
 | -------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Associativity of addition              | $(\mathbf{u} + \mathbf{v}) + \mathbf{w} = \mathbf{u} + (\mathbf{v} + \mathbf{w})$            |
 | Commutativity of addition              | $\mathbf{u} + \mathbf{v} = \mathbf{v} + \mathbf{u}$                                          |
-| Additive identity                      | $\exists\, \mathbf{0} \in V : \mathbf{v} + \mathbf{0} = \mathbf{v}$                          |
-| Additive inverse                       | $\exists\, (-\mathbf{v}) \in V : \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$                    |
+| Additive identity                      | $\exists\  \mathbf{0} \in V : \mathbf{v} + \mathbf{0} = \mathbf{v}$                          |
+| Additive inverse                       | $\exists\  (-\mathbf{v}) \in V : \mathbf{v} + (-\mathbf{v}) = \mathbf{0}$                    |
 | Compatibility of scalar multiplication | $\alpha \cdot (\beta \cdot \mathbf{v}) = (\alpha \beta) \cdot \mathbf{v}$                    |
 | Multiplicative identity                | $1 \cdot \mathbf{v} = \mathbf{v}$, where $1$ is the identity of $\mathbb{K}$                 |
 | Distributivity over vector addition    | $\alpha \cdot (\mathbf{u} + \mathbf{v}) = \alpha \cdot \mathbf{u} + \alpha \cdot \mathbf{v}$ |
@@ -33,9 +29,9 @@ In practical terms, a vector is a list of numbers, usually written as a *column 
 
 $$
 x = \begin{pmatrix}
-  x_1 \\
-  x_2 \\
-  x_3
+x_1 \cr
+x_2 \cr
+x_3
 \end{pmatrix}
 $$
 

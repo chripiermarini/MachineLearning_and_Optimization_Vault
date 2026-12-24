@@ -7,6 +7,7 @@ In an k-armed bandit problem, the user is faced by the decision of pulling one a
 $$
 q_*(a) = \mathbb{E}(R_t| A_t = a).
 $$
+
 Hence it is the expected value of the reward taken given a specific action $a$. This problem is simpler as we do not have any state: there is only one, and at each step we just have to pull the lever that maximises the reward.
 
 Related topics:

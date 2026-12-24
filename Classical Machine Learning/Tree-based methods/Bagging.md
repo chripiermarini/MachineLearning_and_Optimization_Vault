@@ -6,9 +6,11 @@ The statistical principle involved is that the variance of the average of a spec
 The bagging methods works as follows: given a training set, we generate $B$ different bootstrap datasets, and we build a tree for each of such dataset. Then we average of the predictions of each tree, and provide the value.
 
 From a mathematical perspective, we will obtain the following 
-$$ 
-\hat{f}_{bag}(x) = \frac{1}{B}\sum_{b=1}^{B}\hat{f}^{*b}(x),
+
 $$
+\hat{f} _{bag}(x) = \frac{1}{B}\sum _{b=1}^{B}\hat{f}^{*b}(x),
+$$
+
 where each single component is the prediction of the tree trained on the $b$-th bootstrapped dataset.
 
 The cleverness of the idea comes form the fact that we don't need to prune the trees when using this technique: by pruning, we might introduce a lot of bias in the prediction as we are trying to reduce the variance. But, using bagging, one can have the 'bushy'/deep trees, and we can reduce the variance by combining the predictions.

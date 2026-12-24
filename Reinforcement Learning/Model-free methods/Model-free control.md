@@ -17,15 +17,19 @@ As we saw in [Dynamic programming](../Dynamic%20programming/Dynamic%20programmin
 The policy iteration is now performed using Monte-Carlo policy evaluation. There then two problems:
 
 1) As we are trying to be model-free, we cannot use the state-value function. Greedy policy improvement over $V(s)$ requires the model of MDP. The alternative is to use $Q(s,a)$. which is model-free, hence:
+
 $$
-\pi'(s) = \arg\max_a Q(S,a) 
+\pi'(s) = \arg\max_a Q(S,a)
 $$
+
 2) There is an exploration issue, for which we do not guarantee to explore all the states. That is because we are acting greedily, hence in a scenario of limited choices, a first correct choice pushes us to choose the same action again. The other actions are never explored then. 
 
 In order to avoid being stuck in the same point, we already saw the **$\epsilon$-Greedy Exploration**, for which all the $m$ actions are tried with non-zero probs, for which with probability $1-\epsilon$ we visit the greedy action, and with prob $\epsilon$ an action at random:
+
 $$
-\pi(a|s) = \epsilon/m + 1- \epsilon \text{ if best action } \epsilon/m \text{ otherwise.} 
+\pi(a|s) = \epsilon/m + 1- \epsilon \text{ if best action } \epsilon/m \text{ otherwise.}
 $$
+
 It can be proven that *we always improve the policy by using the epsilon-greedy exploration* (proof on book).
 
 So, for the Monte-Carlo exploration model, we would use *Monte-Carlo policy evaluation* as evaluation and *epsilon-greedy policy* as policy improvement. Of course, length of training is higher but at least asymptotically we explore each states.
@@ -37,7 +41,7 @@ We need to make sure that policy is improved, but also we need to guarantee some
 1) All state-action pairs are explored infinitely many times, hence $\lim_{k \rightarrow \infty}N_k(s,a) = \infty$ .
 2) The policy converges on a greedy policy, hence $\lim_{k \rightarrow \infty} \pi_k(a|s) = \mathbb{1}(a = \arg \max Q_k(s, a'))$.
 
-*To do this, we can just impose a decaying $\epsilon$ over time.*
+*To do this, we can just impose a decaying* $\epsilon$ *over time.*
 
 In this scenario, the initial value of the *action-state value function* does not matter, but in the future we will see algorithms which are stochastic and hence the starting value actually matters.
 ###### Theorem
@@ -55,6 +59,7 @@ The name comes from the fact that we use/are using all the elements around a rew
 $$
 Q(S,A) \leftarrow Q(S,A) + \alpha(R + \gamma Q(S',A') - Q(S,A))
 $$
+
 For every single time-step, we update the value function by applying one state of SARSA, and then we move to the policy improvement. Pseudocode for SARSA in main book.
 
 Furthermore, it is proved that SARSA converges, given a sequence of stepsizes such that the sum of alphas is infinite but the sum of squared alphas is finite. Still, convergence properties are clearly to the policy employed.
@@ -64,7 +69,7 @@ Just like the previous version of Temporal Difference, we can also employ $n$-st
 
 $$
 \begin{aligned}
-&n = 1 \quad &q_t^{(1)} = R_{t+1} + \gamma Q(S_{t+1}, A_{t+1}) \\
+&n = 1 \quad &q_t^{(1)} = R_{t+1} + \gamma Q(S_{t+1}, A_{t+1}) \cr
 &n = 2 \quad &q_t^{(2)} = R_{t+1} + \gamma R_{t+2} + \gamma^{2}Q(S_{t+2}, A_{t+2})
 \end{aligned}
 $$
@@ -106,6 +111,7 @@ On the other hand, the target policy which appears in Q-learning is the *greedy*
 $$
 q_{\pi}(s,a) = \mathbb{E}[ R + \gamma \max_{a}q_{\pi}(s',a)].
 $$
+
 This is the Bellman's equation: the target policy *is not* the behaviour policy. Hence, Q-learning is considered off-policy.
 
 [[Off-policy vs On-policy]]

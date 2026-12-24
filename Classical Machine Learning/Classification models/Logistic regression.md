@@ -4,14 +4,16 @@ The logistic regression formula comes from a simple transformation of the linear
 $$
 \log\left(\frac{p(x)}{1-p(x)}\right) = \beta_0 + \beta_1x
 $$
+
 The interpretation of the response is simple in a binary response scenario: the logit transformation makes sure that, given an input value x, the model provides the probability of having $Y = 1$ (i.e. x belongs to class 1). 
 
 The closed form of the logistic regression function is the following:
 
 $$
-p(x) = \frac{e^{(\beta_0 + \beta_1x)}}{1 + e^{(\beta_0 + \beta_1x)}} 
+p(x) = \frac{e^{(\beta_0 + \beta_1x)}}{1 + e^{(\beta_0 + \beta_1x)}}
 $$
-From a numerical standpoint, $p(x)$ is actually a probability (i.e. $0 < p(x) < 1$). 
+
+From a numerical standpoint, $p(x)$ is actually a probability (i.e. $0 \lt p(x) \lt 1$). 
 
 Contrary to a common simplification, logistic regression **does** have assumptions — they're just different (and generally weaker) than those of LDA:
 
@@ -42,12 +44,12 @@ Then, the rationale is identical to the regression task setting: each coefficien
 
 In practice, instead of maximizing the likelihood directly, we work with its logarithm. Since $\log$ is monotonically increasing, the maximizer does not change, while the product over observations becomes a sum, which is numerically much more stable. 
 
-Moreover, optimization routines are designed to *minimize*, so we flip the sign and obtain the **negative log-likelihood**. Using the fact that $y_i \in \{0,1\}$, each factor of the likelihood can be written compactly as $p(x_i)^{y_i}\,(1-p(x_i))^{1-y_i}$, hence
+Moreover, optimization routines are designed to *minimize*, so we flip the sign and obtain the **negative log-likelihood**. Using the fact that $y_i \in \lbrace0,1\rbrace$, each factor of the likelihood can be written compactly as $p(x_i)^{y_i}\ (1-p(x_i))^{1-y_i}$, hence
 
 $$
-\mathcal{L}(\beta) = \prod_{i=1}^{n} p(x_i)^{y_i}\,\big(1-p(x_i)\big)^{1-y_i}
+\mathcal{L}(\beta) = \prod_{i=1}^{n} p(x_i)^{y_i}\ \big(1-p(x_i)\big)^{1-y_i}
 \quad\Longrightarrow\quad
--\log \mathcal{L}(\beta) = -\sum_{i=1}^{n}\Big[\, y_i \log p(x_i) + (1-y_i)\log\big(1-p(x_i)\big) \Big].
+-\log \mathcal{L}(\beta) = -\sum_{i=1}^{n}\Big[\  y_i \log p(x_i) + (1-y_i)\log\big(1-p(x_i)\big) \Big].
 $$
 
 This quantity is the **binary cross-entropy** (or log-loss). Minimizing it is equivalent to maximizing the likelihood, and it is convex in $\beta$, but it has no closed-form solution, so it is solved iteratively (e.g. Newton/IRLS or gradient descent).
@@ -77,7 +79,7 @@ $$\sum_{k=1}^{K} p(Y = k \mid X) = 1$$
 
 For K = 2 classes, this formula reduces exactly to the standard logistic regression formula, since one class's coefficients can be fixed at zero as a reference category without loss of generality.
 
-If we wanted to compute the model a multiclass (i.e. $K > 2$) classification model, we might also use the equivalent (baseline) formulation of the *multinomial logistic regression*. For this formulation, we select one class for baseline (e.g. $K$), and we define 
+If we wanted to compute the model a multiclass (i.e. $K \gt 2$) classification model, we might also use the equivalent (baseline) formulation of the *multinomial logistic regression*. For this formulation, we select one class for baseline (e.g. $K$), and we define 
 
 $$p(Y = k \mid X = x) = \frac{e^{\beta_{0,k} + \beta_{1,k} X_1 + \beta_{2,k} X_2 + \dots + \beta_{p,k} X_p}}{1+ \sum_{l=1}^{K-1} e^{\beta_{0,l} + \beta_{1,l} X_1 + \beta_{2,l} X_2 + \dots + \beta_{p,l} X_p}}$$
 for $k = 1, \dots, K - 1$, and 

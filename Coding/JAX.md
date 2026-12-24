@@ -145,7 +145,9 @@ single_pairs(dist)(array, array)
 In this instance, what happens is that we are mapping along the first dimension of y, but we are not mapping along any dimension of x. Hence, when we apply the function, we are going to produce a vector of 3 values, where each value is the sum of the squared of *each single y (one per vector position*, minus the values of x *altogheter*.
 
 Hence, it will compute 
+
 $$
-single\_pairs_i = \sqrt{(x_1 - y_i)^{2} + (x_2 - y_i)^{2} + (x_3 - y_i)^{2}}
+\text{single\_pairs}_i = \sqrt{(x_1 - y_i)^{2} + (x_2 - y_i)^{2} + (x_3 - y_i)^{2}}
 $$
+
 # Tracing and specializing on data values

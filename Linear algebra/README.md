@@ -9,6 +9,7 @@ Notes on linear algebra, from vector spaces to matrix decompositions.
 5) [Rank (Matrices)](Vector%20spaces%20and%20matrices/Rank%20%28Matrices%29.md)
 6) [Image and kernel of matrices](Vector%20spaces%20and%20matrices/Image%20and%20kernel%20of%20matrices.md)
 7) [Affine subspace](Vector%20spaces%20and%20matrices/Affine%20subspace.md)
+8) [Fundamental theorem of linear algebra](Vector%20spaces%20and%20matrices/Fundamental%20theorem%20of%20linear%20algebra.md)
 
 ###### Analytic geometry
 
@@ -27,3 +28,4 @@ Notes on linear algebra, from vector spaces to matrix decompositions.
 3) [Cholesky factorization](Matrix%20decompositions/Cholesky%20factorization.md)
 4) [Eigendecomposition and diagonalization](Matrix%20decompositions/Eigendecomposition%20and%20diagonalization.md)
 5) [Singular Value Decomposition](Matrix%20decompositions/Singular%20Value%20Decomposition.md)
+6) [LU factorization (Gaussian elimination in matrix form)](Matrix%20decompositions/LU%20factorization%20%28Gaussian%20elimination%20in%20matrix%20form%29.md)

@@ -109,9 +109,9 @@ The above equation states that the action of the update is the action chose by t
 On the other hand, the target policy which appears in Q-learning is the *greedy* policy, that is the policy that chooses the action at highest $Q(s,a)$ value:
 
 $$
-q_{\pi}(s,a) = \mathbb{E}[ R + \gamma \max_{a}q_{\pi}(s',a)].
+q_{*}(s,a) = \mathbb{E}[ R + \gamma \max_{a'}q_{*}(s',a')].
 $$
 
 This is the Bellman's equation: the target policy *is not* the behaviour policy. Hence, Q-learning is considered off-policy.
 
-[[Off-policy vs On-policy]]
+[Off-policy vs On-policy](Off-policy%20vs%20On-policy.md)

@@ -13,9 +13,9 @@ Vectors are the standard container object, they have dynamic size and they are w
 
 #### Associative containers 
 
-Associative containers store  data in key-value pairs. *Sets* also save the order in which the elements are inserted, in case the information is important. *Pairs* are also quite important (and we already used them) as they store pair of elements which can also be of different type. We can access both of them through the `.first` or `.second` member. Finally, we have the *maps*, which are easily the most used. Maps work exactly as dictionaries do in Python, saving data in key-value pair. They can be considered as if they were collection of pairs. They allow for easy insertion and deletion, as well as fast lookups if needed.
+Associative containers store  data in key-value pairs. *Sets* store unique elements, and keep them sorted by key (not by insertion order). *Pairs* are also quite important (and we already used them) as they store pair of elements which can also be of different type. We can access both of them through the `.first` or `.second` member. Finally, we have the *maps*, which are easily the most used. Maps work exactly as dictionaries do in Python, saving data in key-value pair. They can be considered as if they were collection of pairs. They allow for easy insertion and deletion, as well as fast lookups if needed.
 
-Important note for *unordered containers*, which are associative containers where the order of insertion is not important. 
+Important note for *unordered containers*, which are associative containers where the elements are not kept in any specific order. 
 
 ### Container adapters
 

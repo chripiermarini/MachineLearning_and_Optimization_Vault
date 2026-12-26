@@ -17,7 +17,7 @@ Hence, *Stochastic Gradient descent* methods usually try to update the weights u
 $$
 \begin{gathered}
 w_{t+1} = w_t - \frac{1}{2} \alpha\nabla[v_{\pi}(S_t) - \hat{v}(s,w)]^2 \cr
-w_{t+1} = w_t -  \alpha[v_{\pi}(S_t) - \hat{v}(s,w)]\nabla\hat{v}(S_t,w_t) \cr
+w_{t+1} = w_t + \alpha[v_{\pi}(S_t) - \hat{v}(s,w)]\nabla\hat{v}(S_t,w_t) \cr
 \end{gathered}
 $$
 

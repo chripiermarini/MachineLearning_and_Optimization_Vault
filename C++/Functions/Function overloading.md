@@ -1,4 +1,4 @@
-C++ feature for which we are able to overwrite an existing function using the same name but different parameters or return type. This is very powerful but needs to be carefully managed as it may be confusing/dangerous.
+C++ feature for which we are able to define multiple functions using the same name but different parameters. The return type can differ as well, but it is not enough on its own: the parameters must be different. This is very powerful but needs to be carefully managed as it may be confusing/dangerous.
 
 ```C++
 #include <iostream>

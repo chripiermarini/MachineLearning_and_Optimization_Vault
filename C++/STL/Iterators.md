@@ -1,6 +1,6 @@
 In the STL, different types of data supports different types of access. Iterators are objects that enable to traverse containers in order, for either reading or writing. Iterators in the C++ STL are defined as templates. 
 
-###### Pointers are not a particular type of iterator.
+###### Pointers are a particular type of (random access) iterator.
 An iterator have different types. We have the following types of iterators:
 
 1) Input iterator;

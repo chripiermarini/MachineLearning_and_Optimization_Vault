@@ -53,6 +53,9 @@ $$
 \forall A \in R^{m\times n}:
 AI_n = I_mA
 $$
+#### Attention
+
+The identity matrix $I$ is, by definition, the matrix such that $AI = A$. This does not mean though that if $AB = B$, then $A= I$ necessarily. In fact, one can choose $B = 0$, and have $AB = B$ for any matrix $A$ for which $AB$ is defined.
 
 # Inverse and Transpose
 
@@ -115,7 +118,6 @@ A = \begin{bmatrix} 1 & -1 \cr -1 & 2 \end{bmatrix}
 $$
 
 is positive definite, since $x^\top A x = (x_1 - x_2)^2 + x_2^2$ vanishes only for $x = 0$. Symmetric positive definite matrices are exactly those that define an inner product through $\langle x, y \rangle = x^\top A y$. Moreover, for any matrix $A$, the matrix $A^\top A$ is always positive semidefinite, and it is positive definite (hence invertible) if and only if $A$ has full column rank.
-
 
 Related topics:
 

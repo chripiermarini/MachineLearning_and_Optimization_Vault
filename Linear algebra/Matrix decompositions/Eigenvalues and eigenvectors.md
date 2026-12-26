@@ -21,7 +21,7 @@ which means that any multiple of an eigenvector is an eigenvector of $A$ (eigenv
 
 # How to compute eigenvectors
 
-Related to the concepts of [Determinant and trace](Determinant%20and%20trace.md), eigenvectors are roots of the characteristic polynomial of a matrix $A$, hence they are roots of $p_A(\lambda) = \det(A - \lambda I) = 0$. We can define the *algebraic multiplicity* of an eigenvalue is the number of times that number has appeared as root of the characteristic polynomial.
+Related to the concepts of [Determinant and trace](Determinant%20and%20trace.md), eigenvalues are roots of the characteristic polynomial of a matrix $A$, hence they are roots of $p_A(\lambda) = \det(A - \lambda I) = 0$. We can define the *algebraic multiplicity* of an eigenvalue is the number of times that number has appeared as root of the characteristic polynomial.
 
 E.g.
 $$
@@ -43,7 +43,7 @@ On the other side, the set of all the eigenvalues is called *eigenspectrum* or j
 
 # General properties 
 
-- Given a matrix $A \in R^{n \times n}$, if we have $n$ distinct eigenvalues, then the $n$ distinct eigenvectors are linearly independent. A matrix is called *defective* if it has less than $n$ distinct eigenvectors. A non defective matrix actually requires $n$ distinct eigenvectors, although it is not required to have $n$ distinct eigenvalues.
+- Given a matrix $A \in R^{n \times n}$, if we have $n$ distinct eigenvalues, then the $n$ distinct eigenvectors are linearly independent. A matrix is called *defective* if it has less than $n$ linearly independent eigenvectors. A non defective matrix actually requires $n$ linearly independent eigenvectors, although it is not required to have $n$ distinct eigenvalues.
 - The matrix determinant $\det(A)$ is the product of its eigenvalues, hence $\det(A) = \prod_{i = 1}^{n}\lambda_i$, where the eigenvalues can be possibly repeated.
 - The matrix trace $tr(A)$ is the sum of its eigenvalues, hence $tr(A) = \sum_{i = 1}^{n}\lambda_i$, where the eigenvalues can be possibly repeated.
 
@@ -54,6 +54,15 @@ There exists an important theorem, which is called *spectral theorem*, for which
 To do so, we start from a first result:
 
 - Given a matrix $A \in R^{m \times n}$, we can always obtain a positive semidefinite and symmetric matrix $S = A^TA \in R^{n \times n}$. 
+##### How it can be proven? 
+
+Consider an $A \in R^{n \times m}$ matrix. If we compute $S = A^TA$, each element of $S$ equal to $s_{i,j}$ is computed as the dot product of $i$-th row of $A^T$ and the $j$-th column of A. 
+
+1) The $i$-th row of $A^{T}$ is equal to the $i$-th column of $A$. This means that $s_{i,i} = \sum_{k = 1}^n a_{ki}^2 = \|a_i\|^2 \geq 0$, hence each element of the diagonal of the matrix is non negative. 
+2) The $S$ matrix is symmetric because $(A^TA)^T = (A)^T(A^T)^T = A^TA$. 
+3) The $S$ matrix is positive semidefinite, because $x^T(A^TA)x = (Ax)^TAx = \|Ax\|^{2}\geq 0$.
+
+--- 
 
 This result is very important because of two reasons:
 

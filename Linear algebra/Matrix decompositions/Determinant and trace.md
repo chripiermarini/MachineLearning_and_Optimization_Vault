@@ -15,7 +15,7 @@ Other properties of the determinant are the following:
 - $\det(A) = \det(A^{T})$.
 - $\det(AB) = \det(A)\det(B)$.
 - $\det(\lambda A) = \lambda^{n}\det(A)$
-- If $A$ is regular/invertible, then $\det(A) = \frac{1}{\det(A)}$
+- If $A$ is regular/invertible, then $\det(A^{-1}) = \frac{1}{\det(A)}$
 - *The determinant is invariant of the choice of basis of a linear mapping*. 
 - *Swapping two rows or two columns of the matrix A changes the sign of $\det(A)$*.
 # Traces
@@ -28,7 +28,7 @@ The properties of the trace are the following:
 
 - $tr(A +B) = tr(A) + tr(B)$.
 - $tr(\lambda A)= \lambda tr(A)$.
-- $tr(AB) = tr(A) tr(B)$.
+- $tr(AB) = tr(BA)$.
 - The trace is completely independent from the basis chosen. 
 # Characteristic polynomial
 

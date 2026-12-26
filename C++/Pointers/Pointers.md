@@ -1,6 +1,6 @@
 Pointers are special variables within a C++ program that contains memory addresses of a specific saved variable. Pointer can point to any data type (int, floats, chars, etc.). 
 
-There are two very special types objects when managing pointers, which are `NULL` and `nullptr`. They are both historically used to have pointers pointing at them (and hence, pointing at nothing!). Main difference is on type safety: NULL is just the 0 integer value, while `nullptr` is actually a special value that has its own type, `reserved`.
+There are two very special types objects when managing pointers, which are `NULL` and `nullptr`. They are both historically used to have pointers pointing at them (and hence, pointing at nothing!). Main difference is on type safety: NULL is just the 0 integer value, while `nullptr` is actually a special value that has its own type, `std::nullptr_t`.
 
 In order access a value pointed by a pointer, we need to dereference the pointer to access its data. Do not dereference pointer pointing at anything, as it will cause undefined behaviour, and then crash.
 

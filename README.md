@@ -22,8 +22,8 @@ See also [How to read a paper](Papers/How%20to%20read%20a%20paper.md) for the pa
 > [!NOTE]
 > A few disclaimers:
 >
-> - These notes are written by hand. The only exception is the script that generates the graph of the Obsidian vault above, which was written with Claude's help. The notes may still contain errors, and I would appreciate any corrections.
-> - The notes cover the topics I wanted to understand *deeply* since I started writing them in June 2026. For example, there are only a few notes on Optimization methods, even though I hold a Ph.D. in that field.
+> - These personal notes are **purposely** written by hand. The only exception is the script that generates the graph of the Obsidian vault above, which was written with Claude's help. The notes may still contain errors, and I would appreciate any corrections.
+> - The notes cover the topics I wanted to understand *deeply* since I started writing them in June 2026. Of course, this does not mean what is written is everything I know. For example, there are only a few notes on Optimization methods, even though I hold a Ph.D. in that field.
 > - **Understanding ≠ knowing how to apply.** This repository only contains the theory. The deliberate practice that goes with it, both additional notes and code (such as Jupyter notebooks implementing these concepts), is kept in seperate private repos in my GitHub, and hence not included here 😄
 
 # Topics

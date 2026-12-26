@@ -96,7 +96,7 @@ $$
 
 When fitting a regression model, it is important to decide which are the most important variables. The most direct approach is to use the *best subsets/all subsets* regression. The main problem is that the number of possible subsets might be extremely big.
 
-There two possible (complementary) methods to select which predictors are the most relevant: the *forward selection* and the *backward selection*, which require starting from the null model (intercept only) and adding parameters until the p-value for he parameters becomes too high.
+There two possible (complementary) methods to select which predictors are the most relevant: the *forward selection*, which starts from the null model (intercept only) and adds parameters until the p-value for the parameters becomes too high, and the *backward selection*, which starts from the full model and removes the parameter with the highest p-value until all the remaining ones are significant.
 
 Of course there are multiple other model selection techniques which are more updated, hence we will skip to them later.
 ##### Other considerations in the Regression model

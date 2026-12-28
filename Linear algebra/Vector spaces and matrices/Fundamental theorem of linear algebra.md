@@ -36,6 +36,8 @@ $$
 $$
 with orthogonal summands.
 
+The above important results comes from the fact that the basis of the two groups (Images and Kernels) are orthogonal within their groups and between the groups themselves. Furthermore, given the first part of the Fundamental Theorem of Linear Algebra, the sum of the dimensions is exactly $r + n/m - r$. Hence, the union of the two basis forms a basis for the outer space.
+
 **Proof (first identity).** $Ax = 0$ means that $x$ is orthogonal to every row of $A$, hence to all their linear combinations, that is, to $\mathrm{Im}(A^T)$. Conversely, a vector orthogonal to $\mathrm{Im}(A^T)$ is orthogonal to every row, so $Ax = 0$.
 #### Consequences
 

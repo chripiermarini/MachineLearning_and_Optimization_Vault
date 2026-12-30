@@ -9,6 +9,7 @@ Below, each area lists its main chapters, with a link to its full index. The boo
 The notes are organized in seven areas, each one with its own folder and README:
 
 - [Linear algebra](Linear%20algebra/README.md)
+- [Vector calculus](Vector%20calculus/README.md)
 - [Classical Machine Learning](Classical%20Machine%20Learning/README.md)
 - [Optimization](Optimization/README.md)
 - [Reinforcement Learning](Reinforcement%20Learning/README.md)
